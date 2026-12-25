@@ -1,0 +1,10 @@
+node_modules
+.next
+.data
+.git
+.agents
+coverage
+tsconfig.tsbuildinfo
+.env
+.env.local
+.env*.local

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#151D2B"/>
+  <rect x="86" y="72" width="628" height="396" rx="14" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="86" y="72" width="628" height="36" rx="14" fill="#F2F4F8"/>
+  <rect x="86" y="96" width="628" height="12" fill="#F2F4F8"/>
+  <text x="400" y="94" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#575B5F">omre.co · +27% CVR · +$15 AOV Uplift</text>
+  <text x="116" y="138" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#151D2B">OMRE</text>
+  <rect x="116" y="160" width="270" height="270" rx="10" fill="#EDF1F7"/>
+  <rect x="206" y="206" width="90" height="168" rx="14" fill="#151D2B"/>
+  <rect x="220" y="186" width="62" height="22" rx="4" fill="#41526E"/>
+  <text x="251" y="294" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">NMN+</text>
+  <text x="412" y="190" font-family="ui-monospace, monospace" font-size="10" fill="#C43205">A/B TESTED BUY BOX · SUBSCRIPTION LIFT</text>
+  <text x="412" y="220" font-family="system-ui, sans-serif" font-size="22" font-weight="600" fill="#111111">Cellular Longevity</text>
+  <rect x="412" y="244" width="128" height="82" rx="10" fill="#0D110D"/>
+  <text x="428" y="276" font-family="ui-monospace, monospace" font-size="22" font-weight="700" fill="#FFB7A1">+27%</text>
+  <text x="428" y="302" font-family="system-ui, sans-serif" font-size="12" fill="#FFFFFF">Conversion rate</text>
+  <rect x="554" y="244" width="128" height="82" rx="10" fill="#0D110D"/>
+  <text x="570" y="276" font-family="ui-monospace, monospace" font-size="22" font-weight="700" fill="#A8F0B6">+$15</text>
+  <text x="570" y="302" font-family="system-ui, sans-serif" font-size="12" fill="#FFFFFF">Average order value</text>
+  <rect x="412" y="344" width="270" height="44" rx="8" fill="#F7F7F5" stroke="#E5E5E0"/>
+  <text x="428" y="371" font-family="system-ui, sans-serif" font-size="12" fill="#111111">2-Month &amp; 3-Month Regimen Selector</text>
+</svg>

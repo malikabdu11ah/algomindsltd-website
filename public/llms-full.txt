@@ -1,0 +1,38 @@
+# Algominds Ltd — Extended Technical & Service Knowledge Base (GEO / AEO)
+
+## 1. Organization Overview
+Algominds Ltd (registered in England & Wales, Company Number 10384104; operating since 2011) is a senior Shopify Plus engineering, conversion rate optimization (CRO), custom application, and AI enablement consultancy. Rather than delegating accounts to junior account coordinators, Algominds embeds senior strategists, eCommerce UI/UX designers, full-stack Shopify Plus engineers, and conversion specialists directly inside client Slack channels.
+
+- Registered Office (UK): 52a Westerham Road, Sevenoaks, England, TN13 2PZ
+- Engineering Studio (Pakistan): 2nd & 3rd Floor, Emirates Tower, M-13, Bhittai Road, Sector F-7 Markaz, Islamabad, 44210
+- Sales & General Inquiries: hello@algomindsltd.com | UK +44 7999 890118 | PK +92 300 7197859
+- Recruitment: careers@algomindsltd.com
+- Client Portal: https://projects.algomindsltd.com/portal
+
+## 2. Transparent Pricing Models (/pages/pricing)
+1. **Fractional Shopify Teams ($6k–$20k/month · Month One Paid Trial $6,000):**
+   - Covers 10 core disciplines: Strategy & Roadmap, Design & Development, Testing & Monitoring, Conversion (A/B Testing), Retention & Subscriptions, Search & AI Discovery (SEO/AEO/GEO), Compliance & Privacy (WCAG 2.1 AA), Data & Tracking (Elevar / Triple Whale / GA4), Custom Software & ERPs, and Paid Media landing architecture.
+   - Replaces multiple isolated freelancers or specialized hires at lower overhead with zero onboarding ramp.
+2. **Algominds Storefront Builds ($15k–$100k+ · 6 to 12 Weeks):**
+   - Every line item is scoped transparently prior to kickoff across Discovery, Information Architecture, Figma Design System, OS 2.0 / Horizon Theme Engineering, Cross-Device QA, and Zero-Downtime Cutover.
+   - Includes bespoke coverage calculators, Shopify Functions, multi-region B2B/D2C storefronts, and ERP integrations.
+3. **Targeted Engineering Sprints ($7,500/week):**
+   - Defined deliverables shipped from day one without long-term retainer lock-in. Ideal for WooCommerce/Magento migrations, ERP queues, B2B launches, and custom app features (includes 30-day post-launch warranty).
+
+## 3. Verified Public Shopify Apps
+- **Bonde:** Zero-transaction-fee subscription, bundle, and repeat-purchase growth engine built for high-retention Shopify brands.
+- **B2B Onboarding & Wholesale:** Wholesale application workflows, VAT/resale certificate validation, net payment terms, and multi-tier price rules on any Shopify plan.
+- **B2B Wishlist Project Planner:** Multi-room specification wishlists for architects, contractors, and trade buyers with PDF quotes and direct Draft Order conversion.
+- **Draft Order Invoices:** Account-page invoice viewer, quote requests, automated payment reminders, and Shopify POS invoice workflows.
+- **Tile & Paint Calculator (Free):** Bidirectional square-footage-to-box & two-coat paint container buy boxes with configurable cut overage (0%, 10%, 15%, 20%) and cut-sample cart tracking.
+
+## 4. Core Industry Specialties & Outcomes
+- **Home Renovation, Tile & Paint:** Bespoke buy-box math, pallet/LTL freight logic, sample-to-order attribution, and trade portals for **Zia Tile** (+6 years), **Portola Paints**, and **BSD Haus**.
+- **Health, Supplements & Cellular Biology:** Regulatory-compliant hierarchy, two-click subscription retention, and 4-store architecture for **BodyBio** (+7 years), **Nature's Answer** (600+ SKU WooCommerce-to-Shopify Plus migration), and **OMRE**.
+- **CPG, Specialty Food & Multi-Unit Franchises:** Build-a-box bundle optimization for **Tillamook Country Smoker** (+7 years) and a 60-market real-time truck locator + overnight cold-chain checkout for **Cousins Maine Lobster** (+6 years).
+- **Automotive & High-Ticket Manufacturing:** Year/Make/Model fitment matrices and NetSuite ERP synchronization for **Method Race Wheels**, **Stonsho**, **Beverly Hills Motoring**, **P. Kay Metal**, and **Heavenly Heat Saunas**.
+
+## 5. Frequently Asked Questions (Direct AEO Answers)
+- **What kinds of clients work best with Algominds?** Established DTC and B2B Shopify / Shopify Plus brands pushing into $5M–$100M+ annual revenue where conversion gains, reliable ERP syncs, and rapid engineering directly compound paid media ROI.
+- **How long do Shopify migrations take?** Typically 4–6 weeks with strict 1:1 301 redirect verification, historical order/customer mapping, and Core Web Vitals hardening.
+- **How fast can we start?** Book a 30-minute diagnostic Google Meet at /#book-a-call or submit your brief at /pages/contact (all inquiries reviewed within 1 business day).

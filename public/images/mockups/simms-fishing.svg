@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#182723"/>
+  <path d="M0 380 Q240 310 480 370 T800 340 L800 540 L0 540 Z" fill="#254039"/>
+  <rect x="86" y="72" width="628" height="396" rx="14" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="86" y="72" width="628" height="36" rx="14" fill="#F2F2F2"/>
+  <rect x="86" y="96" width="628" height="12" fill="#F2F2F2"/>
+  <text x="400" y="94" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#575B5F">simmsfishing.com · Shopify Plus CRO &amp; Merchandising</text>
+  <text x="116" y="138" font-family="system-ui, sans-serif" font-size="15" font-weight="800" letter-spacing="1.5" fill="#182723">SIMMS FISHING</text>
+  <rect x="116" y="160" width="568" height="120" rx="10" fill="#1E312C"/>
+  <text x="142" y="206" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF">G3 Guide™ Waders &amp; Boots</text>
+  <text x="142" y="236" font-family="ui-monospace, monospace" font-size="12" fill="#FFB7A1">36-Size Fit Matrix + Weatherproof PDP Proofing</text>
+  <rect x="116" y="300" width="180" height="130" rx="10" fill="#F7F7F5" stroke="#E5E5E0"/>
+  <text x="134" y="346" font-family="ui-monospace, monospace" font-size="10" fill="#575B5F">PLP FIT FILTER</text>
+  <text x="134" y="372" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#111111">36 Chest × Inseam</text>
+  <text x="134" y="396" font-family="system-ui, sans-serif" font-size="12" fill="#C43205">Instant Size Recommender</text>
+  <rect x="310" y="300" width="180" height="130" rx="10" fill="#F7F7F5" stroke="#E5E5E0"/>
+  <text x="328" y="346" font-family="ui-monospace, monospace" font-size="10" fill="#575B5F">BUNDLE UPLIFT</text>
+  <text x="328" y="372" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#111111">Wader + Boot Kits</text>
+  <text x="328" y="396" font-family="system-ui, sans-serif" font-size="12" fill="#575B5F">Cross-sell inside Buy Box</text>
+  <rect x="504" y="300" width="180" height="130" rx="10" fill="#0D110D"/>
+  <text x="522" y="346" font-family="ui-monospace, monospace" font-size="10" fill="#FFB7A1">CRO RETENTION</text>
+  <text x="522" y="372" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Continuous A/B</text>
+  <text x="522" y="396" font-family="system-ui, sans-serif" font-size="12" fill="#A8F0B6">High-Volume Enterprise</text>
+</svg>

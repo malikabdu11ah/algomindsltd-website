@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#122733"/>
+  <circle cx="640" cy="140" r="180" fill="#1B4256"/>
+  <rect x="86" y="72" width="628" height="396" rx="14" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="86" y="72" width="628" height="36" rx="14" fill="#F4F7F9"/>
+  <rect x="86" y="96" width="628" height="12" fill="#F4F7F9"/>
+  <text x="400" y="94" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#575B5F">bodybio.com · +7 Years Partnered · DTC + Practitioner B2B</text>
+  <text x="116" y="138" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#122733">BODYBIO</text>
+  <!-- Supplement Bottle Graphic -->
+  <g transform="translate(120 172)">
+    <rect width="230" height="248" rx="12" fill="#EBF3F7"/>
+    <rect x="65" y="42" width="100" height="156" rx="12" fill="#163B50"/>
+    <rect x="82" y="22" width="66" height="22" rx="4" fill="#0B1D29"/>
+    <rect x="72" y="78" width="86" height="84" rx="4" fill="#FFFFFF"/>
+    <text x="115" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#122733">PC</text>
+    <text x="115" y="132" text-anchor="middle" font-family="ui-monospace, monospace" font-size="8" fill="#575B5F">LIPOSOMAL</text>
+  </g>
+  <!-- Two-click Subscription Selector -->
+  <text x="380" y="190" font-family="ui-monospace, monospace" font-size="10" fill="#C43205">CELLULAR HEALTH · PRACTITIONER PORTAL</text>
+  <text x="380" y="218" font-family="system-ui, sans-serif" font-size="22" font-weight="600" fill="#111111">BodyBio PC Softgels</text>
+  <rect x="380" y="242" width="294" height="58" rx="10" fill="#F4F7F9" stroke="#122733" stroke-width="2"/>
+  <circle cx="404" cy="271" r="7" fill="#FF4912"/>
+  <text x="424" y="266" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#111111">Subscribe &amp; Save 15% — $56.09</text>
+  <text x="424" y="285" font-family="ui-monospace, monospace" font-size="11" fill="#575B5F">Delivered every 30 days · Skip or cancel anytime</text>
+  <rect x="380" y="312" width="294" height="44" rx="10" fill="#FFFFFF" stroke="#E5E5E0"/>
+  <text x="424" y="339" font-family="system-ui, sans-serif" font-size="13" fill="#575B5F">One-time purchase — $65.99</text>
+  <rect x="380" y="374" width="294" height="42" rx="21" fill="#0D110D"/>
+  <text x="527" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Add Subscription · B2B Wholesale Ready</text>
+</svg>

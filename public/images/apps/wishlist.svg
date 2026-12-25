@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F2F2F2"/>
+  <rect x="44" y="40" width="712" height="420" rx="16" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.12"/>
+  <rect x="44" y="40" width="712" height="42" rx="16" fill="#FAF9F7"/>
+  <text x="72" y="66" font-family="ui-monospace, monospace" font-size="11" fill="#575B5F">B2B Wishlist Project Planner · Spec Boards by Job &amp; Room</text>
+  <rect x="652" y="50" width="84" height="22" rx="11" fill="#0D110D"/>
+  <text x="694" y="65" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#FFB7A1">02 · 1:28</text>
+  <text x="76" y="120" font-family="system-ui, sans-serif" font-size="22" font-weight="600" fill="#111111">Project: Hillside Residence</text>
+  <rect x="76" y="144" width="320" height="128" rx="12" fill="#F7F7F5" stroke="#E5E5E0"/>
+  <text x="98" y="176" font-family="ui-monospace, monospace" font-size="10" fill="#C43205">ROOM 01 · KITCHEN FLOOR + BACKSPLASH</text>
+  <text x="98" y="206" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#111111">Pale Calcite Zellige Hex (12 boxes)</text>
+  <text x="98" y="230" font-family="ui-monospace, monospace" font-size="12" fill="#575B5F">27.6 sq ft · Trade Subtotal $1,152.00</text>
+  <rect x="76" y="286" width="320" height="128" rx="12" fill="#F7F7F5" stroke="#E5E5E0"/>
+  <text x="98" y="318" font-family="ui-monospace, monospace" font-size="10" fill="#575B5F">ROOM 02 · PRIMARY BATHROOM</text>
+  <text x="98" y="348" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#111111">Portola Interior Eggshell Chalk (2 gal)</text>
+  <text x="98" y="372" font-family="ui-monospace, monospace" font-size="12" fill="#575B5F">350 ft² coverage · $148.00</text>
+  <rect x="424" y="144" width="296" height="270" rx="12" fill="#0D110D"/>
+  <text x="448" y="182" font-family="ui-monospace, monospace" font-size="10" fill="#FFB7A1">SHAREABLE CLIENT BOARD &amp; PDF QUOTE</text>
+  <text x="448" y="216" font-family="system-ui, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">$1,300.00</text>
+  <text x="448" y="242" font-family="system-ui, sans-serif" font-size="12" fill="#D0D4D0">Project Subtotal across 2 rooms</text>
+  <rect x="448" y="282" width="248" height="44" rx="22" fill="#FF4912"/>
+  <text x="572" y="309" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#000000">Export Branded PDF Quote</text>
+  <rect x="448" y="340" width="248" height="44" rx="22" fill="none" stroke="#FFFFFF" stroke-opacity="0.3"/>
+  <text x="572" y="367" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="500" fill="#FFFFFF">Request Draft Invoice ↗</text>
+</svg>

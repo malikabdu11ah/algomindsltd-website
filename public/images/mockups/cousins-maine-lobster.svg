@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#9E1920"/>
+  <rect x="0" y="0" width="800" height="540" fill="url(#cmlGrad)" opacity="0.5"/>
+  <defs>
+    <linearGradient id="cmlGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D42A32"/>
+      <stop offset="100%" stop-color="#5E0E13"/>
+    </linearGradient>
+  </defs>
+  <!-- Framed Storefront Overlay -->
+  <rect x="86" y="72" width="628" height="396" rx="14" fill="#FAF7F2" stroke="#000000" stroke-opacity="0.18" stroke-width="2"/>
+  <rect x="86" y="72" width="628" height="36" rx="14" fill="#FFFFFF"/>
+  <rect x="86" y="96" width="628" height="12" fill="#FFFFFF"/>
+  <circle cx="108" cy="90" r="4.5" fill="#9E1920"/>
+  <circle cx="124" cy="90" r="4.5" fill="#0D110D" fill-opacity="0.25"/>
+  <circle cx="140" cy="90" r="4.5" fill="#0D110D" fill-opacity="0.25"/>
+  <text x="400" y="94" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#575B5F">cousinsmainelobster.com · 60-Market Truck Locator</text>
+  <!-- Header -->
+  <text x="116" y="138" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#9E1920">COUSINS MAINE LOBSTER</text>
+  <rect x="116" y="158" width="290" height="270" rx="12" fill="#FFFFFF" stroke="#E5E5E0"/>
+  <text x="136" y="190" font-family="ui-monospace, monospace" font-size="10" fill="#C43205">LIVE 7-DAY SCHEDULE · LOS ANGELES</text>
+  <text x="136" y="218" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#111111">Find a Truck Near You</text>
+  <rect x="136" y="236" width="250" height="36" rx="18" fill="#F2F2F2"/>
+  <text x="152" y="258" font-family="ui-monospace, monospace" font-size="12" fill="#111111">ZIP: 90036 · West Hollywood</text>
+  <!-- Schedule cards -->
+  <rect x="136" y="286" width="250" height="44" rx="8" fill="#F7F7F5" stroke="#E5E5E0"/>
+  <text x="150" y="305" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111111">Today · 11:30 AM – 8:00 PM</text>
+  <text x="150" y="321" font-family="ui-monospace, monospace" font-size="10" fill="#575B5F">Abbot Kinney Blvd · Truck #04</text>
+  <rect x="136" y="340" width="250" height="44" rx="8" fill="#F7F7F5" stroke="#E5E5E0"/>
+  <text x="150" y="359" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111111">Tomorrow · 12:00 PM – 9:00 PM</text>
+  <text x="150" y="375" font-family="ui-monospace, monospace" font-size="10" fill="#575B5F">Grove Drive Pavilion · Preorder Open</text>
+  <!-- Right National CPG Shipping Card -->
+  <rect x="424" y="158" width="260" height="270" rx="12" fill="#0D110D"/>
+  <text x="444" y="190" font-family="ui-monospace, monospace" font-size="10" fill="#FFB7A1">NATIONWIDE COLD-CHAIN</text>
+  <text x="444" y="220" font-family="system-ui, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">Maine Lobster</text>
+  <text x="444" y="246" font-family="system-ui, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">Roll Kit (6-Pack)</text>
+  <rect x="444" y="270" width="220" height="72" rx="10" fill="#1C221D" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <text x="460" y="294" font-family="system-ui, sans-serif" font-size="12" fill="#FFFFFF">Ships overnight · Dry ice</text>
+  <text x="460" y="318" font-family="ui-monospace, monospace" font-size="13" fill="#A8F0B6">$149.95 · Wild-Caught Maine</text>
+  <rect x="444" y="364" width="220" height="42" rx="21" fill="#FF4912"/>
+  <text x="554" y="390" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#000000">Ship Lobster Kit · +6 Yrs</text>
+</svg>

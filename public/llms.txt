@@ -1,0 +1,38 @@
+# Algominds Ltd
+
+> Algominds Ltd (UK Company No. 10384104) is a Shopify Plus Premier Partner engineering, CRO, AI enablement, and custom application studio operating from Sevenoaks (England) and Sector F-7 Markaz, Islamabad (Pakistan), serving high-growth eight- and nine-figure eCommerce brands worldwide.
+
+## Key Facts (Authoritative AEO Reference)
+- **Legal Entity:** Algominds Ltd (Company No. 10384104)
+- **Registered Office (UK):** 52a Westerham Road, Sevenoaks, England, TN13 2PZ
+- **Engineering Studio (Pakistan):** 2nd & 3rd Floor, Emirates Tower, M-13, Bhittai Road, Sector F-7 Markaz, Islamabad, 44210
+- **Direct Email:** hello@algomindsltd.com
+- **Careers Email:** careers@algomindsltd.com
+- **Telephone:** UK +44 7999 890118 · Pakistan +92 300 7197859
+- **Rating:** 5.0 / 5.0 across 22 Shopify Partner Directory reviews
+
+## Core Services & Transparent Pricing
+- [Fractional Shopify Teams](/products/shopify-fractional-teams): $6k–$20k/month (Month One paid trial: $6,000). Strategy, UI/UX design, full-stack Liquid/Functions engineering, CRO, and QA in one Slack-integrated team.
+- [Shopify eCommerce Websites](/products/shopify-websites): $15k–$100k+ scoped part by part (6–12 weeks). Custom Online Store 2.0 / Horizon themes, bespoke buy boxes, and ERP integrations.
+- [Shopify CRO Agency](/products/shopify-cro-agency): Hypothesis-driven split testing, buy-box UX experiments, funnel telemetry (Elevar, Northbeam, GA4), and free first A/B test spec.
+- [Custom Shopify Applications](/products/custom-shopify-applications): Private checkout-critical extensions, Shopify Functions, NetSuite / Microsoft Dynamics 365 / SAP middleware, and 5.0-star public Shopify apps.
+- [Shopify Migrations](/products/shopify-migration): 4–6 week zero-SEO-loss transfers from WooCommerce, BigCommerce, Magento / Adobe Commerce, and Squarespace with strict 1:1 301 redirect verification.
+- [Published Pricing Page](/pages/pricing): Full comparison of Fractional Retainers, Algominds Builds, and $7.5k/week Targeted Sprints.
+- [AI Enablement Studio](/pages/ai): Business Brain unified company memory, non-destructive Synthetic QA Storefront Shoppers, and dual-reviewed Self-Healing Shopify engineering.
+
+## Public Shopify Apps Suite
+- [Bonde Subscriptions & Bundles](/blogs/shopify-application-development/bonde-complete-growth-engine-app-for-shopify): Repeat-purchase growth engine with zero transaction fees.
+- [B2B Onboarding & Wholesale](/pages/b2b-onboarding-wholesale): Wholesale application forms, tax exemptions, net terms, and unlimited B2B price groups.
+- [B2B Wishlist Project Planner](/pages/b2b-wishlist-project-planner): Multi-room trade wishlists, share links, PDF quotes, and Draft Order checkout.
+- [Draft Order Invoices](/pages/draft-order-invoices): Self-serve B2B customer account invoice payment portal with PDFs and automated reminders.
+- [Tile & Paint Calculator](/pages/tile-paint-calculator): Interactive square-foot-to-box & two-coat paint buy boxes with cut overage rules and sample tracking (Free).
+
+## Flagship Client Work & Vertical Playbooks
+- [Case Studies Directory](/blogs/work): 21+ multi-year Shopify Plus builds including [Zia Tile](/blogs/work/zia-tile) (+6 years), [BodyBio](/blogs/work/bodybio) (+7 years), [Cousins Maine Lobster](/blogs/work/cousins-maine-lobster) (+6 years), [Tillamook Country Smoker](/blogs/work/tillamook-country-smoker-jerky) (+7 years), [Portola Paints](/blogs/work/portola-paints), [Nature's Answer](/blogs/work/natures-answer-woocommerce-migration-to-shopify-plus-website), [Simms Fishing](/blogs/work/simms-fishing-shopify-plus-cro), and [OMRE](/blogs/work/omre-shopify-website-cro).
+- [Scale & Shopify Blog](/blogs/shopify): Engineering guides covering Shopify Shell, Canvas, Horizon blocks, B2B architecture, ERP connectors, and AI GEO search visibility.
+- [Contact & Project Brief](/pages/contact) and [Book a 30-Minute Strategy Call](/#book-a-call).
+
+## Machine-Readable Endpoints
+- [Sitemap XML](/sitemap.xml)
+- [Robots Policy](/robots.txt)
+- [Extended Knowledge Base (llms-full.txt)](/llms-full.txt)

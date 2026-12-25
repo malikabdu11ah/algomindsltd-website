@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="algoBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071E54"/>
+      <stop offset="55%" stop-color="#092B7C"/>
+      <stop offset="100%" stop-color="#0A3395"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#algoBg)"/>
+  <circle cx="1040" cy="120" r="180" fill="#60A5FA" fill-opacity="0.16"/>
+  <rect x="90" y="130" width="96" height="96" rx="22" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2"/>
+  <text x="118" y="198" fill="#0A3395" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-style="italic" font-weight="800">a</text>
+  <text x="210" y="205" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="84" font-style="italic" font-weight="700" letter-spacing="-3">algominds</text>
+  <text x="90" y="310" fill="#93C5FD" font-family="monospace" font-size="22" letter-spacing="2">SHOPIFY PLUS ENGINEERING · UK &amp; ISLAMABAD</text>
+  <text x="90" y="395" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="28">hello@algomindsltd.com · +44 7999 890118 · +92 300 7197859</text>
+  <text x="90" y="450" fill="#DBEAFE" font-family="system-ui, -apple-system, sans-serif" font-size="22">52a Westerham Road, Sevenoaks, England (Co. 10384104) · Emirates Tower, F-7 Markaz, Islamabad</text>
+</svg>

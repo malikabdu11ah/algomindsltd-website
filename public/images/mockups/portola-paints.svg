@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#DED7CB"/>
+  <!-- Architectural Plaster Backdrop -->
+  <rect x="0" y="0" width="280" height="540" fill="#C9BEB0"/>
+  <rect x="540" y="0" width="260" height="540" fill="#B5A897"/>
+  <!-- Framed Storefront Window -->
+  <rect x="86" y="72" width="628" height="396" rx="14" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.15" stroke-width="2"/>
+  <rect x="86" y="72" width="628" height="36" rx="14" fill="#F2F2F2"/>
+  <rect x="86" y="96" width="628" height="12" fill="#F2F2F2"/>
+  <text x="400" y="94" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#575B5F">portolapaints.com · Paint Coverage &amp; Finish Selector</text>
+  <!-- Portola Paint Gallery & Buy Box -->
+  <text x="116" y="138" font-family="system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="1.2" fill="#111111">PORTOLA PAINTS</text>
+  <g transform="translate(116 158)">
+    <rect width="128" height="124" rx="8" fill="#E8DFD1"/>
+    <text x="12" y="108" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#111111">Roman Clay</text>
+    <rect x="140" width="128" height="124" rx="8" fill="#7C776D"/>
+    <text x="152" y="108" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Lime Wash</text>
+    <rect y="136" width="128" height="124" rx="8" fill="#B56D52"/>
+    <text x="12" y="244" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Canyon Clay</text>
+    <rect x="140" y="136" width="128" height="124" rx="8" fill="#43534A"/>
+    <text x="152" y="244" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Piazza Olive</text>
+  </g>
+  <!-- Right Buy Box -->
+  <text x="412" y="176" font-family="ui-monospace, monospace" font-size="10" fill="#575B5F">INTERIOR EGGSHELL · CHALK</text>
+  <text x="412" y="204" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#111111">Chalk — Two-Coat Kit</text>
+  <rect x="412" y="224" width="270" height="40" rx="8" fill="#F7F7F5" stroke="#E5E5E0"/>
+  <text x="426" y="249" font-family="system-ui, sans-serif" font-size="12" fill="#111111">1 Quart · 0 · 0 ft²</text>
+  <text x="668" y="249" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#111111">$0.00</text>
+  <rect x="412" y="272" width="270" height="40" rx="8" fill="#F7F7F5" stroke="#0D110D"/>
+  <text x="426" y="297" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#111111">1 Gallon · - 2 + · 350 ft²</text>
+  <text x="668" y="297" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#111111">$148.00</text>
+  <rect x="412" y="320" width="270" height="40" rx="8" fill="#F7F7F5" stroke="#E5E5E0"/>
+  <text x="426" y="345" font-family="system-ui, sans-serif" font-size="12" fill="#111111">5 Gallon · 0 · 0 ft²</text>
+  <text x="668" y="345" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" fill="#111111">$0.00</text>
+  <rect x="412" y="380" width="270" height="40" rx="20" fill="#0D110D"/>
+  <text x="547" y="405" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Add to cart · 350 ft² ($148.00)</text>
+</svg>
