@@ -316,7 +316,7 @@ export function SiteHeader() {
                   ? "/images/brand/algominds-conspire-white.svg"
                   : "/images/brand/algominds-conspire-blue.svg"
               }
-              alt="ALGOMINDS"
+              alt="AlgoMinds logo"
               width={568}
               height={78}
               className={`w-auto object-contain object-right transition-[max-height,height] duration-200 ease-out ${
@@ -521,7 +521,7 @@ export function SiteHeader() {
               </button>
               <img
                 src="/images/brand/algominds-conspire-blue.svg"
-                alt="ALGOMINDS"
+                alt="AlgoMinds mobile navigation logo"
                 width={568}
                 height={78}
                 className="h-6 w-auto object-contain"

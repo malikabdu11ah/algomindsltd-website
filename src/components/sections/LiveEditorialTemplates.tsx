@@ -290,7 +290,7 @@ export function LiveArticleView({
                   >
                     <img
                       src={heroMedia}
-                      alt={spec.h1}
+                      alt={`${spec.h1} storefront showcase`}
                       className="w-full h-full object-cover block"
                     />
                   </div>
@@ -449,7 +449,7 @@ export function LiveCaseView({
                 ) : heroMedia ? (
                   <img
                     src={heroMedia}
-                    alt={spec.h1}
+                    alt={`${spec.h1} featured ecommerce storefront`}
                     className="w-full h-full object-cover block"
                   />
                 ) : (
@@ -594,13 +594,13 @@ export function LiveVerticalHubView({
             {/* 3-Card Staggered Visual Collage Stage */}
             <div className="lg:col-span-5 relative aspect-[5/4] w-full max-w-[540px] mx-auto">
               <div className="absolute left-0 top-0 w-[62%] aspect-[4/5] rounded-xl overflow-hidden shadow-2xl border border-white/15">
-                <img src={img1} alt="" className="w-full h-full object-cover" />
+                <img src={img1} alt={`${title} vertical storefront preview 1`} className="w-full h-full object-cover" />
               </div>
               <div className="absolute right-0 top-[20%] w-[52%] aspect-[4/5] rounded-xl overflow-hidden shadow-2xl border border-white/15 z-10">
-                <img src={img2} alt="" className="w-full h-full object-cover" />
+                <img src={img2} alt={`${title} vertical storefront preview 2`} className="w-full h-full object-cover" />
               </div>
               <div className="absolute left-[14%] bottom-0 w-[50%] aspect-[5/4] rounded-xl overflow-hidden shadow-2xl border border-white/15 z-20">
-                <img src={img3} alt="" className="w-full h-full object-cover" />
+                <img src={img3} alt={`${title} vertical storefront preview 3`} className="w-full h-full object-cover" />
               </div>
             </div>
           </div>
@@ -706,7 +706,7 @@ export function LiveStudioAndMarketView({
                 <div className="aspect-[684/500] overflow-hidden bg-white/5 rounded-sm">
                   <img
                     src={row.image}
-                    alt="Algominds Shopify Plus showcase"
+                    alt={`${row.num} — AlgoMinds Shopify Plus engineering capability showcase`}
                     className="w-full h-full object-cover"
                     loading="lazy"
                   />

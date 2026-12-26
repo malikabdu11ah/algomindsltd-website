@@ -5,6 +5,7 @@ import { CASE_STUDIES, getAppDevCaseBySlug } from "@/content/case-studies";
 import { BLOG_POSTS } from "@/content/blog";
 import { getLivePageSpec } from "@/content/live-editorial-registry";
 import { buildArticleJsonLd, buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { CaseStudyTemplate } from "@/components/sections/CaseStudyTemplate";
 import { LiveArticleView } from "@/components/sections/LiveEditorialTemplates";
 
@@ -26,22 +27,26 @@ export async function generateMetadata({
   const study = getAppDevCaseBySlug(slug);
   if (study) {
     return buildPageMetadata({
-      title: `${study.client} — Shopify Application Case Study | Algominds`,
-      description: study.summary,
+      ...getSeoForRoute(study.route, {
+        title: `${study.client} — Shopify App Case Study | AlgoMinds`,
+        description: study.summary,
+      }),
       path: study.route,
     });
   }
   const spec = getLivePageSpec(`/blogs/shopify-application-development/${slug}`);
   if (spec) {
     return buildPageMetadata({
-      title: spec.title,
-      description: spec.description,
+      ...getSeoForRoute(spec.route, {
+        title: spec.title,
+        description: spec.description,
+      }),
       path: spec.route,
     });
   }
   return buildPageMetadata({
-    title: "Shopify Application Development | Algominds",
-    description: "Custom Shopify application architecture.",
+    title: "Shopify Application Development | AlgoMinds",
+    description: "Custom Shopify application architecture and integrations by AlgoMinds.",
     path: "/products/custom-shopify-applications",
   });
 }
@@ -76,7 +81,7 @@ export default async function AppDevStudyPage({
               headline: spec.h1,
               description: spec.description || spec.summary,
               path: spec.route,
-              author: "Algominds",
+              author: "AlgoMinds",
             })
           ),
         }}

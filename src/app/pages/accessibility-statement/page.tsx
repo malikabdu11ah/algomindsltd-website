@@ -2,11 +2,10 @@ import React from "react";
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/content/site";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Accessibility Statement | Algominds",
-  description:
-    "Algominds Ltd commitment to WCAG 2.1 Level AA web accessibility, native assistive controls, and dedicated accessibility support.",
+  ...getSeoForRoute("/pages/accessibility-statement"),
   path: "/pages/accessibility-statement",
 });
 

@@ -3,7 +3,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CAREER_ROLES, getCareerRoleBySlug } from "@/content/careers";
-import { buildPageMetadata } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildJobPostingJsonLd, buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { LiveEditorialBodyBlock } from "@/components/sections/LiveEditorialTemplates";
 import { PillButton } from "@/components/ui/PillButton";
 
@@ -20,14 +21,16 @@ export async function generateMetadata({
   const role = getCareerRoleBySlug(slug);
   if (!role) {
     return buildPageMetadata({
-      title: "Careers | Algominds",
-      description: "Algominds Ltd careers.",
+      title: "Careers | AlgoMinds",
+      description: "Explore senior Shopify Plus design and engineering careers at AlgoMinds.",
       path: "/blogs/careers",
     });
   }
   return buildPageMetadata({
-    title: `${role.title} | Algominds`,
-    description: role.summary,
+    ...getSeoForRoute(role.route, {
+      title: `${role.title} | AlgoMinds`,
+      description: role.summary,
+    }),
     path: role.route,
   });
 }
@@ -43,6 +46,24 @@ export default async function CareerRoleDetailPage({
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(buildJobPostingJsonLd(role)),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Careers", path: "/blogs/careers" },
+              { name: role.title, path: role.route },
+            ])
+          ),
+        }}
+      />
       <header className="bg-white text-[#071B47] py-14 md:py-24 border-b border-[#D8E2F0]/80">
         <div className="ca-inner">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">

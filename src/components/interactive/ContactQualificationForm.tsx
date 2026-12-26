@@ -638,7 +638,7 @@ export function ContactQualificationForm() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src="/images/live/pages/zia-tile-card.jpg"
-                    alt="Zia Tile"
+                    alt="Zia Tile bespoke tile storefront showcase by AlgoMinds"
                     className="w-full h-full object-cover block"
                   />
                 </div>

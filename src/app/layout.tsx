@@ -10,27 +10,35 @@ import { AccessibilityDrawer } from "@/components/layout/AccessibilityDrawer";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 import { SITE_CONFIG } from "@/content/site";
 import { buildOrganizationJsonLd, buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
+
+const homeSeo = getSeoForRoute("/");
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0A3395",
+  themeColor: "#06349A",
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   ...buildPageMetadata({
-    title: "Shopify Website Design & Development Agency | Algominds",
-    description:
-      "Algominds Ltd — Shopify Plus design, custom engineering, CRO, AI enablement, and enterprise eCommerce support from Sevenoaks (UK) and Islamabad (Pakistan).",
+    title: homeSeo.title,
+    description: homeSeo.description,
     path: "/",
+    ogImage: homeSeo.ogImage,
   }),
   icons: {
     icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+      { url: "/icon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/icon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/icon-192x192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512x512.png", sizes: "512x512", type: "image/png" },
       { url: "/icon.svg", type: "image/svg+xml" },
-      { url: "/images/brand/algominds-official-logo.png", type: "image/png" },
     ],
-    apple: "/images/brand/algominds-official-logo.png",
+    shortcut: [{ url: "/favicon.ico" }],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
 };
 

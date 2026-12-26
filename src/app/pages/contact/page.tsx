@@ -2,15 +2,14 @@ import React from "react";
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/content/site";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { ContactQualificationForm } from "@/components/interactive/ContactQualificationForm";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Contact Algominds | Start a Shopify Plus Website Project",
-  description:
-    "Reach Algominds Ltd (hello@algomindsltd.com · +44 7999 890118 · +92 300 7197859). Sevenoaks UK & F-7 Markaz Islamabad. Share your brief or book a 30-min call.",
+  ...getSeoForRoute("/pages/contact"),
   path: "/pages/contact",
   keywords: [
-    "Contact Algominds",
+    "Contact AlgoMinds",
     "Shopify Plus Agency Contact",
     "Hire Shopify Plus Developers UK",
     "Shopify Agency Islamabad",
@@ -22,10 +21,10 @@ export default function ContactPage() {
   const contactLd = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    name: "Contact Algominds Ltd",
+    name: "Contact AlgoMinds",
     url: `${SITE_CONFIG.url}/pages/contact`,
     description:
-      "Start a Shopify Plus build, migration, CRO program, custom app, or AI system with Algominds Ltd across Sevenoaks UK and Islamabad.",
+      "Start a Shopify Plus build, migration, CRO program, custom app, or AI system with AlgoMinds across Sevenoaks UK and Islamabad.",
     mainEntity: {
       "@id": `${SITE_CONFIG.url}/#organization`,
     },

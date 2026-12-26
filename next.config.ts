@@ -5,6 +5,35 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [
+      {
+        source: "/blogs/shopify-experts",
+        destination: "/blogs/shopify",
+        statusCode: 301,
+      },
+      {
+        source: "/blogs/shopify/shopify-shell",
+        destination: "/blogs/shopify/shopify-shell-enterprise-storefront-architecture",
+        statusCode: 301,
+      },
+      {
+        source: "/blogs/shopify/shopify-canvas",
+        destination: "/blogs/shopify/shopify-canvas-modular-campaign-pages",
+        statusCode: 301,
+      },
+      {
+        source: "/blogs/shopify/hire-someone-to-run-your-shopify-store",
+        destination: "/blogs/shopify/hiring-someone-to-run-your-shopify-store",
+        statusCode: 301,
+      },
+      {
+        source: "/blogs/work/conspire-agency-website",
+        destination: "/blogs/work",
+        statusCode: 301,
+      },
+    ];
+  },
   async headers() {
     return [
       {

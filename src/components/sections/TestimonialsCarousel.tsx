@@ -55,7 +55,7 @@ export function TestimonialsCarousel({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={current.logo}
-                alt={current.client}
+                alt={`${current.client} brand logo`}
                 width={current.logoWidth}
                 height={current.logoHeight}
                 className="w-auto h-auto max-h-[clamp(48px,6vw,72px)] max-w-[clamp(120px,18vw,200px)] object-contain"

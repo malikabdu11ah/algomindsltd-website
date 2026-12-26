@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { PRICING_CAPABILITIES, SPRINT_BUILT_FOR } from "@/content/site";
 import { LIVE_PARTNER_CLIENTS } from "@/content/live-media";
 import { buildBreadcrumbJsonLd, buildFaqJsonLd, buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { PillButton } from "@/components/ui/PillButton";
 import { TestimonialsCarousel } from "@/components/sections/TestimonialsCarousel";
 import { StrategyCallSection } from "@/components/sections/StrategyCallSection";
@@ -14,9 +15,7 @@ import {
 } from "@/components/sections/LiveSubpageBlocks";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Pricing For Shopify Website Growth & Support Teams | Algominds",
-  description:
-    "Transparent pricing for Fractional Shopify Teams ($6k–$20k/mo with $6k Month One trial), Algominds Builds ($15k–$100k+, 6–12 weeks), and Targeted Sprints ($7.5k/wk).",
+  ...getSeoForRoute("/pages/pricing"),
   path: "/pages/pricing",
 });
 
@@ -50,21 +49,7 @@ export default function PricingPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            buildFaqJsonLd([
-              ...PRICING_FIT_FAQS,
-              {
-                question: "How much does an Algominds Fractional Shopify Team cost?",
-                answer:
-                  "Fractional Shopify Teams range from $6,000 to $20,000 per month on 6- or 12-month terms, starting with a $6,000 paid Month One trial covering audit, fixes, and a 6-month roadmap.",
-              },
-              {
-                question: "What is the price range for custom Shopify Plus builds and sprints?",
-                answer:
-                  "Custom Shopify Plus Builds start at $15,000 and run up to $100,000+ across 6–12 weeks, scoped line by line. Targeted Engineering Sprints are $7,500 per week.",
-              },
-            ])
-          ),
+          __html: JSON.stringify(buildFaqJsonLd(PRICING_FIT_FAQS)),
         }}
       />
       {/* 1. Pricing Hero + Live Square-Corner Marquee */}

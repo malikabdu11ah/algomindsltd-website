@@ -1,21 +1,46 @@
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/content/site";
-import type { FaqItem } from "@/content/types";
+import type { CareerRoleItem, FaqItem } from "@/content/types";
+
+const BRAND_NAME = "AlgoMinds";
 
 const DEFAULT_KEYWORDS = [
-  "Algominds Ltd",
+  "AlgoMinds",
+  "Shopify agency London",
   "Shopify Plus agency",
-  "Shopify Plus Premier Partner",
+  "Shopify development services UK",
   "Shopify CRO agency",
   "Shopify migration agency",
-  "Fractional Shopify development team",
+  "Fractional Shopify team",
   "Custom Shopify apps",
-  "NetSuite Shopify integration",
   "Shopify B2B wholesale",
-  "AI enablement ecommerce",
-  "UK Shopify Plus agency",
-  "Islamabad Shopify engineers",
+  "AI agents for ecommerce",
 ];
+
+function toIsoDate(value?: string): string | undefined {
+  if (!value) return undefined;
+  const parsed = Date.parse(value);
+  if (Number.isNaN(parsed)) return undefined;
+  return new Date(parsed).toISOString().slice(0, 10);
+}
+
+export function normalizeBrandSpelling(input: string): string {
+  return input
+    .replace(/\bAlgominds Ltd\b/g, BRAND_NAME)
+    .replace(/\bAlgominds\b/g, BRAND_NAME);
+}
+
+export function resolveOgImage(path: string, explicitOgImage?: string): string {
+  if (explicitOgImage) return explicitOgImage;
+  if (path === "/") return "/og/home.png";
+  if (path === "/collections/services" || path.startsWith("/products/")) return "/og/services.png";
+  if (path === "/pages/pricing") return "/og/pricing.png";
+  if (path === "/pages/ai") return "/og/ai.png";
+  if (path === "/blogs/work" || path.startsWith("/blogs/work/")) return "/og/work.png";
+  if (path === "/pages/contact") return "/og/contact.png";
+  if (path === "/blogs/careers" || path.startsWith("/blogs/careers/")) return "/og/careers.png";
+  return "/og/default.png";
+}
 
 export function buildPageMetadata({
   title,
@@ -23,6 +48,9 @@ export function buildPageMetadata({
   path,
   keywords,
   ogType = "website",
+  ogImage,
+  ogAlt,
+  noIndex = false,
   publishedTime,
 }: {
   title: string;
@@ -30,58 +58,77 @@ export function buildPageMetadata({
   path: string;
   keywords?: string[];
   ogType?: "website" | "article";
+  ogImage?: string;
+  ogAlt?: string;
+  noIndex?: boolean;
   publishedTime?: string;
 }): Metadata {
-  const canonicalUrl = `${SITE_CONFIG.url}${path === "/" ? "" : path}`;
-  const fullTitle = title.includes("Algominds") ? title : `${title} | Algominds`;
-  const ogImageUrl = `${SITE_CONFIG.url}/images/og-algominds.svg`;
+  const canonicalUrl = `${SITE_CONFIG.url}${path === "/" ? "/" : path}`;
+  const cleanTitle = normalizeBrandSpelling(title);
+  const fullTitle = cleanTitle.includes(`| ${BRAND_NAME}`)
+    ? cleanTitle
+    : `${cleanTitle} | ${BRAND_NAME}`;
+  const cleanDescription = normalizeBrandSpelling(description);
+  const relOgImage = resolveOgImage(path, ogImage);
+  const ogImageUrl = `${SITE_CONFIG.url}${relOgImage}`;
+  const resolvedOgAlt = ogAlt || `${fullTitle} — AlgoMinds`;
+  const isoPublished = toIsoDate(publishedTime);
 
   return {
     title: fullTitle,
-    description,
+    description: cleanDescription,
     keywords: keywords ? [...keywords, ...DEFAULT_KEYWORDS.slice(0, 6)] : DEFAULT_KEYWORDS,
-    authors: [{ name: SITE_CONFIG.legalName, url: SITE_CONFIG.url }],
-    creator: SITE_CONFIG.legalName,
-    publisher: SITE_CONFIG.legalName,
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-video-preview": -1,
-        "max-image-preview": "large",
-        "max-snippet": -1,
-      },
-    },
+    authors: [{ name: BRAND_NAME, url: `${SITE_CONFIG.url}/` }],
+    creator: BRAND_NAME,
+    publisher: BRAND_NAME,
+    robots: noIndex
+      ? {
+          index: false,
+          follow: true,
+          googleBot: {
+            index: false,
+            follow: true,
+          },
+        }
+      : {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-video-preview": -1,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+          },
+        },
     alternates: {
       canonical: canonicalUrl,
     },
     openGraph: {
       title: fullTitle,
-      description,
+      description: cleanDescription,
       url: canonicalUrl,
-      siteName: SITE_CONFIG.legalName,
+      siteName: BRAND_NAME,
       locale: "en_GB",
       type: ogType,
-      ...(ogType === "article" && publishedTime ? { publishedTime } : {}),
+      ...(ogType === "article" && isoPublished ? { publishedTime: isoPublished } : {}),
       images: [
         {
           url: ogImageUrl,
           width: 1200,
           height: 630,
-          alt: "Algominds Ltd — Shopify Plus Engineering, CRO & AI Enablement",
+          alt: resolvedOgAlt,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
-      description,
+      description: cleanDescription,
       images: [ogImageUrl],
     },
     other: {
-      "citation-brand": SITE_CONFIG.legalName,
+      "citation-brand": BRAND_NAME,
       "llms-txt": `${SITE_CONFIG.url}/llms.txt`,
     },
   };
@@ -91,46 +138,33 @@ export function buildOrganizationJsonLd() {
   const orgId = `${SITE_CONFIG.url}/#organization`;
   const siteId = `${SITE_CONFIG.url}/#website`;
 
+  // Only social profile URLs explicitly present in codebase (`src/content/site.ts`)
+  const verifiedSocialUrls = [
+    SITE_CONFIG.social.linkedin,
+    SITE_CONFIG.social.instagram,
+    SITE_CONFIG.social.youtube,
+  ].filter(Boolean);
+
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["Organization", "ProfessionalService"],
+        "@type": "Organization",
         "@id": orgId,
-        name: SITE_CONFIG.legalName,
-        alternateName: "Algominds",
-        url: SITE_CONFIG.url,
+        name: BRAND_NAME,
+        url: `${SITE_CONFIG.url}/`,
         logo: {
           "@type": "ImageObject",
-          url: `${SITE_CONFIG.url}/images/brand/algominds-official-logo.png`,
+          url: `${SITE_CONFIG.url}/icon-512x512.png`,
           width: 512,
           height: 512,
         },
-        image: `${SITE_CONFIG.url}/images/og-algominds.svg`,
+        image: `${SITE_CONFIG.url}/og/default.png`,
         email: SITE_CONFIG.email,
         telephone: SITE_CONFIG.phone,
         taxID: SITE_CONFIG.companyNumber,
-        foundingDate: String(SITE_CONFIG.foundedYear),
-        priceRange: "$$$",
         description:
-          "Algominds Ltd (Company No. 10384104) is a Shopify Plus engineering, CRO, AI automation, B2B software, and enterprise eCommerce agency operating from Sevenoaks (UK) and Islamabad (Pakistan).",
-        knowsAbout: [
-          "Shopify Plus Development",
-          "Shopify Conversion Rate Optimization",
-          "Enterprise eCommerce Migrations",
-          "Custom Shopify Applications & Shopify Functions",
-          "Shopify B2B & Wholesale Portals",
-          "NetSuite & Microsoft Dynamics 365 ERP Integrations",
-          "AI Business Intelligence & Synthetic Storefront QA",
-          "Answer Engine Optimization (AEO) & Generative Engine Optimization (GEO)",
-          "WCAG 2.1 AA Accessibility Engineering",
-        ],
-        areaServed: [
-          { "@type": "Country", name: "United Kingdom" },
-          { "@type": "Country", name: "United States" },
-          { "@type": "Country", name: "Pakistan" },
-          { "@type": "Place", name: "Worldwide" },
-        ],
+          "AlgoMinds is a Shopify Plus design, development, migration, CRO, custom application, and AI enablement agency operating across Sevenoaks (UK) and Islamabad.",
         address: [
           {
             "@type": "PostalAddress",
@@ -171,68 +205,16 @@ export function buildOrganizationJsonLd() {
             telephone: SITE_CONFIG.phonePk,
           },
         ],
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: "5.0",
-          reviewCount: "22",
-          bestRating: "5",
-        },
-        sameAs: [
-          SITE_CONFIG.social.instagram,
-          SITE_CONFIG.social.youtube,
-          SITE_CONFIG.social.linkedin,
-          SITE_CONFIG.portals.partnerDirectory,
-        ],
-      },
-      {
-        "@type": "LocalBusiness",
-        "@id": `${SITE_CONFIG.url}/#uk-office`,
-        name: "Algominds Ltd — UK Registered Office",
-        parentOrganization: { "@id": orgId },
-        url: SITE_CONFIG.url,
-        telephone: SITE_CONFIG.phone,
-        email: SITE_CONFIG.email,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: SITE_CONFIG.locations.uk.address,
-          addressLocality: "Sevenoaks",
-          addressRegion: "England",
-          postalCode: "TN13 2PZ",
-          addressCountry: "GB",
-        },
-      },
-      {
-        "@type": "LocalBusiness",
-        "@id": `${SITE_CONFIG.url}/#islamabad-studio`,
-        name: "Algominds Ltd — Islamabad Engineering Studio",
-        parentOrganization: { "@id": orgId },
-        url: SITE_CONFIG.url,
-        telephone: SITE_CONFIG.phonePk,
-        email: SITE_CONFIG.email,
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: SITE_CONFIG.locations.islamabad.address,
-          addressLocality: "Islamabad",
-          addressRegion: "ICT",
-          postalCode: "44210",
-          addressCountry: "PK",
-        },
+        sameAs: verifiedSocialUrls,
       },
       {
         "@type": "WebSite",
         "@id": siteId,
-        name: SITE_CONFIG.legalName,
-        url: SITE_CONFIG.url,
+        name: BRAND_NAME,
+        alternateName: ["Algominds", "algomindsltd.com"],
+        url: `${SITE_CONFIG.url}/`,
         publisher: { "@id": orgId },
         inLanguage: "en-GB",
-        potentialAction: {
-          "@type": "SearchAction",
-          target: {
-            "@type": "EntryPoint",
-            urlTemplate: `${SITE_CONFIG.url}/?s={search_term_string}`,
-          },
-          "query-input": "required name=search_term_string",
-        },
       },
     ],
   };
@@ -246,29 +228,33 @@ export function buildServiceJsonLd({
 }: {
   name: string;
   description: string;
-  priceUsd: number;
+  priceUsd?: number;
   path: string;
 }) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    name,
-    description,
+    name: normalizeBrandSpelling(name),
+    description: normalizeBrandSpelling(description),
     serviceType: "Shopify Plus eCommerce Engineering & Optimization",
     url: `${SITE_CONFIG.url}${path}`,
     provider: {
       "@type": "Organization",
       "@id": `${SITE_CONFIG.url}/#organization`,
-      name: SITE_CONFIG.legalName,
-      url: SITE_CONFIG.url,
+      name: BRAND_NAME,
+      url: `${SITE_CONFIG.url}/`,
     },
     areaServed: "Worldwide",
-    offers: {
-      "@type": "Offer",
-      price: String(priceUsd),
-      priceCurrency: "USD",
-      availability: "https://schema.org/InStock",
-    },
+    ...(typeof priceUsd === "number" && priceUsd > 0
+      ? {
+          offers: {
+            "@type": "Offer",
+            price: String(priceUsd),
+            priceCurrency: "USD",
+            availability: "https://schema.org/InStock",
+          },
+        }
+      : {}),
   };
 }
 
@@ -276,45 +262,33 @@ export function buildSoftwareAppJsonLd({
   name,
   description,
   priceLabel,
-  rating,
-  reviewCount,
   path,
 }: {
   name: string;
   description: string;
   priceLabel: string;
-  rating: string;
-  reviewCount: number;
+  rating?: string;
+  reviewCount?: number;
   path: string;
 }) {
-  const numericRating = rating.replace(/[^\d.]/g, "") || "5.0";
   return {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name,
     applicationCategory: "BusinessApplication",
     operatingSystem: "Shopify Web",
-    description,
+    description: normalizeBrandSpelling(description),
     url: `${SITE_CONFIG.url}${path}`,
     publisher: {
       "@type": "Organization",
       "@id": `${SITE_CONFIG.url}/#organization`,
-      name: SITE_CONFIG.legalName,
+      name: BRAND_NAME,
     },
     offers: {
       "@type": "Offer",
       price: priceLabel.toLowerCase().includes("free") ? "0" : "29.00",
       priceCurrency: "USD",
     },
-    aggregateRating:
-      reviewCount > 0
-        ? {
-            "@type": "AggregateRating",
-            ratingValue: numericRating,
-            reviewCount: String(reviewCount),
-            bestRating: "5",
-          }
-        : undefined,
   };
 }
 
@@ -346,33 +320,93 @@ export function buildArticleJsonLd({
   author: string;
   datePublished?: string;
 }) {
+  const isoDate = toIsoDate(datePublished);
   return {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline,
-    description,
+    headline: normalizeBrandSpelling(headline),
+    description: normalizeBrandSpelling(description),
     url: `${SITE_CONFIG.url}${path}`,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `${SITE_CONFIG.url}${path}`,
     },
-    image: `${SITE_CONFIG.url}/images/og-algominds.svg`,
+    image: `${SITE_CONFIG.url}${resolveOgImage(path)}`,
     author: {
       "@type": "Organization",
-      name: author || SITE_CONFIG.legalName,
+      name: author ? normalizeBrandSpelling(author) : BRAND_NAME,
     },
     publisher: {
       "@type": "Organization",
       "@id": `${SITE_CONFIG.url}/#organization`,
-      name: SITE_CONFIG.legalName,
-      url: SITE_CONFIG.url,
+      name: BRAND_NAME,
+      url: `${SITE_CONFIG.url}/`,
       logo: {
         "@type": "ImageObject",
-        url: `${SITE_CONFIG.url}/images/brand/algominds-official-logo.png`,
+        url: `${SITE_CONFIG.url}/icon-512x512.png`,
+        width: 512,
+        height: 512,
       },
     },
-    datePublished: datePublished || "2026-12-01",
-    dateModified: "2026-12-25",
+    ...(isoDate ? { datePublished: isoDate, dateModified: isoDate } : {}),
+  };
+}
+
+export function buildJobPostingJsonLd(role: CareerRoleItem) {
+  const locLower = role.location.toLowerCase();
+  const jobLocations = [];
+
+  if (locLower.includes("sevenoaks") || locLower.includes("uk")) {
+    jobLocations.push({
+      "@type": "Place",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: SITE_CONFIG.locations.uk.address,
+        addressLocality: "Sevenoaks",
+        addressRegion: "England",
+        postalCode: "TN13 2PZ",
+        addressCountry: "GB",
+      },
+    });
+  }
+
+  if (locLower.includes("islamabad") || locLower.includes("pakistan")) {
+    jobLocations.push({
+      "@type": "Place",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: SITE_CONFIG.locations.islamabad.address,
+        addressLocality: "Islamabad",
+        addressRegion: "ICT",
+        postalCode: "44210",
+        addressCountry: "PK",
+      },
+    });
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "JobPosting",
+    title: role.title,
+    description: [
+      role.summary,
+      "Responsibilities: " + role.responsibilities.join(" "),
+      "Qualifications: " + role.qualifications.join(" "),
+    ].join(" "),
+    employmentType: "FULL_TIME",
+    url: `${SITE_CONFIG.url}${role.route}`,
+    hiringOrganization: {
+      "@type": "Organization",
+      "@id": `${SITE_CONFIG.url}/#organization`,
+      name: BRAND_NAME,
+      sameAs: `${SITE_CONFIG.url}/`,
+      logo: `${SITE_CONFIG.url}/icon-512x512.png`,
+    },
+    ...(jobLocations.length === 1
+      ? { jobLocation: jobLocations[0] }
+      : jobLocations.length > 1
+      ? { jobLocation: jobLocations }
+      : {}),
   };
 }
 
@@ -383,8 +417,8 @@ export function buildBreadcrumbJsonLd(items: Array<{ name: string; path: string 
     itemListElement: items.map((crumb, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      name: crumb.name,
-      item: `${SITE_CONFIG.url}${crumb.path}`,
+      name: normalizeBrandSpelling(crumb.name),
+      item: `${SITE_CONFIG.url}${crumb.path === "/" ? "/" : crumb.path}`,
     })),
   };
 }

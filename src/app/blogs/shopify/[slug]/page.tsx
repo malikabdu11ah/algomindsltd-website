@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { BLOG_POSTS, getBlogPostBySlug } from "@/content/blog";
 import { getLivePageSpec } from "@/content/live-editorial-registry";
 import { buildArticleJsonLd, buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { LiveArticleView } from "@/components/sections/LiveEditorialTemplates";
 
 export async function generateStaticParams() {
@@ -19,14 +20,17 @@ export async function generateMetadata({
   const post = getBlogPostBySlug(slug);
   if (!post) {
     return buildPageMetadata({
-      title: "Shopify Growth Blog | Algominds",
-      description: "Algominds engineering & growth articles.",
+      title: "Shopify Growth Blog | AlgoMinds",
+      description: "AlgoMinds engineering and growth guides for Shopify Plus brands.",
       path: "/blogs/shopify",
     });
   }
   return buildPageMetadata({
-    title: `${post.title} | Algominds`,
-    description: post.excerpt,
+    ...getSeoForRoute(post.route, {
+      title: `${post.title} | AlgoMinds`,
+      description: post.excerpt,
+      ogType: "article",
+    }),
     path: post.route,
     ogType: "article",
     publishedTime: post.date,

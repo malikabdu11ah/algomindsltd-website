@@ -1,15 +1,14 @@
 import React from "react";
 import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { BLOG_POSTS, getAllBlogTags } from "@/content/blog";
 import { LivePageIntro } from "@/components/sections/LiveSubpageBlocks";
 import { BlogDirectoryInteractive } from "@/components/sections/BlogDirectoryInteractive";
 import { StrategyCallSection } from "@/components/sections/StrategyCallSection";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Scaling & Shopify Blog | Algominds",
-  description:
-    "Original engineering notes, platform architecture analyses, Shopify Editions breakdowns, B2B strategies, and AI SEO guides written by Algominds senior strategists.",
+  ...getSeoForRoute("/blogs/shopify"),
   path: "/blogs/shopify",
 });
 

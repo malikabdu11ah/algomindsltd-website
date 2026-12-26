@@ -189,7 +189,7 @@ export function SiteFooter() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/brand/algominds-official-logo.png"
-                alt="Algominds official blue logo"
+                alt="AlgoMinds blue square logo mark"
                 width={48}
                 height={48}
                 className="h-12 w-12 rounded-xl object-cover border border-white/30 shadow-lg block"
@@ -219,7 +219,7 @@ export function SiteFooter() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/brand/algominds-conspire-white.svg"
-            alt="ALGOMINDS"
+            alt="AlgoMinds white footer wordmark"
             width={568}
             height={78}
             className="w-full max-w-[1220px] h-auto block mx-auto"

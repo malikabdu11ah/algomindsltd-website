@@ -4,12 +4,11 @@ import Link from "next/link";
 import { SERVICES } from "@/content/services";
 import { SHOPIFY_APPS } from "@/content/apps";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { StrategyCallSection } from "@/components/sections/StrategyCallSection";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Catalog — Services & Shopify Apps | Algominds",
-  description:
-    "Browse the complete Algominds service catalog and public Shopify Plus B2B & conversion app suite.",
+  ...getSeoForRoute("/collections/all"),
   path: "/collections/all",
 });
 

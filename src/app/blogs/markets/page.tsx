@@ -3,13 +3,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { MARKET_CITIES } from "@/content/markets";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { PillButton } from "@/components/ui/PillButton";
 import { StrategyCallSection } from "@/components/sections/StrategyCallSection";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Global Shopify Plus Markets — UK, Pakistan & 25 US Hubs | Algominds",
-  description:
-    "Algominds Ltd operates from Sevenoaks (UK) and Islamabad (Pakistan), serving Shopify Plus brands across 25 core North American metro hubs including New York City, Los Angeles, Dallas, Chicago, and Seattle.",
+  ...getSeoForRoute("/blogs/markets"),
   path: "/blogs/markets",
 });
 

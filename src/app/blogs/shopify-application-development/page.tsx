@@ -2,14 +2,13 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { CASE_STUDIES } from "@/content/case-studies";
 import { LivePageIntro, LiveServicesMatrixSection } from "@/components/sections/LiveSubpageBlocks";
 import { StrategyCallSection } from "@/components/sections/StrategyCallSection";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Shopify Application Development Case Studies | Algominds",
-  description:
-    "Production Shopify Admin apps, Checkout Extensibility extensions, ERP bridges, and SaaS platforms built by Algominds Ltd.",
+  ...getSeoForRoute("/blogs/shopify-application-development"),
   path: "/blogs/shopify-application-development",
 });
 
@@ -54,7 +53,7 @@ export default function ShopifyAppDevIndexPage() {
                   <div className="aspect-[16/9] overflow-hidden rounded-sm bg-[#EDF3FC]">
                     <img
                       src={card.image}
-                      alt={card.title}
+                      alt={`${card.title} Shopify app case study preview`}
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
                   </div>

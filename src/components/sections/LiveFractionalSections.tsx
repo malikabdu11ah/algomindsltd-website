@@ -258,7 +258,7 @@ export function FractionalArchitectureFlow() {
           <div className="lg:col-span-4 flex flex-col items-center justify-center p-8 rounded-2xl border border-white/25 bg-[#0A3395] text-center space-y-3 shadow-[0_16px_44px_rgba(7,30,84,0.45)]">
             <img
               src="/images/brand/algominds-conspire-white.svg"
-              alt="ALGOMINDS"
+              alt="AlgoMinds white wordmark"
               width={568}
               height={78}
               className="h-7 w-auto object-contain"

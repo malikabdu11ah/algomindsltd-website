@@ -123,7 +123,7 @@ const LIVE_BLOG_CARDS = [
     artBg: "",
     image: "/images/live/blog/blog-fallback-3.jpg",
     imageAlt:
-      "Hiring Someone to Run Your Shopify Store: Freelancers, a Generalist Agency or a Senior Shopify Team",
+      "Dedicated senior Shopify Plus engineering team collaboration preview for store management",
   },
 ] as const;
 

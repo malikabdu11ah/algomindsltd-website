@@ -1,26 +1,30 @@
 import type { MetadataRoute } from "next";
-import { SITE_CONFIG } from "@/content/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${SITE_CONFIG.legalName} — Shopify Plus Engineering & AI Studio`,
-    short_name: "Algominds",
+    name: "AlgoMinds",
+    short_name: "AlgoMinds",
     description:
-      "Shopify Plus engineering, CRO, AI business intelligence, custom applications, and zero-SEO-loss migrations across the UK and Islamabad.",
+      "AlgoMinds is a UK Shopify agency delivering custom Shopify Plus builds, migrations, CRO, custom apps, and AI agents.",
     start_url: "/",
     display: "standalone",
     background_color: "#F8FBFF",
-    theme_color: "#0A3395",
+    theme_color: "#06349A",
     icons: [
+      {
+        src: "/icon-192x192.png",
+        sizes: "192x192",
+        type: "image/png",
+      },
+      {
+        src: "/icon-512x512.png",
+        sizes: "512x512",
+        type: "image/png",
+      },
       {
         src: "/icon.svg",
         sizes: "any",
         type: "image/svg+xml",
-      },
-      {
-        src: "/images/brand/algominds-official-logo.png",
-        sizes: "512x512",
-        type: "image/png",
       },
     ],
   };

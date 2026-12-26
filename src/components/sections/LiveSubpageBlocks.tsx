@@ -99,7 +99,7 @@ export function LiveMarqueeHero({
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={card.image}
-                        alt={loopIdx === 1 ? "" : card.client}
+                        alt={loopIdx === 1 ? "" : `${card.client} Shopify storefront preview — ${card.tag}`}
                         loading="eager"
                         decoding="sync"
                         className="ca-brand-card__bg"
@@ -107,7 +107,7 @@ export function LiveMarqueeHero({
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={card.logo}
-                        alt={loopIdx === 1 ? "" : `${card.client} logo`}
+                        alt={loopIdx === 1 ? "" : `${card.client} brand logo`}
                         loading="eager"
                         decoding="sync"
                         className="ca-brand-card__logo"
@@ -293,7 +293,7 @@ export function LiveWorkStaggeredGrid({
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={card.backdropImage}
-                    alt={card.name}
+                    alt={`${card.name} backdrop preview`}
                     loading="eager"
                     decoding="sync"
                     className="w-full h-full object-cover block"
@@ -323,7 +323,7 @@ export function LiveWorkStaggeredGrid({
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={card.revealSrc}
-                        alt={`${card.name} storefront`}
+                        alt={`${card.name} live desktop storefront`}
                         className="w-full h-full object-cover ca-work-scroll-img block"
                       />
                     </div>
@@ -591,7 +591,7 @@ export function LivePartnerClientsSection({
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={client.backdropImage}
-                    alt={client.name}
+                    alt={`${client.name} partner backdrop`}
                     className="w-full h-full object-cover block"
                   />
                 </div>
@@ -617,7 +617,7 @@ export function LivePartnerClientsSection({
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={client.revealSrc}
-                        alt={`${client.name} PDP`}
+                        alt={`${client.name} product detail page preview`}
                         className="w-full h-full object-cover ca-work-scroll-img block"
                       />
                     </div>

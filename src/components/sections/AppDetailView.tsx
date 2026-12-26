@@ -78,8 +78,6 @@ export function AppDetailView({
               name: app.name,
               description: app.summary,
               priceLabel: app.pricingBadge,
-              rating: app.rating,
-              reviewCount: app.reviewCount,
               path: app.route,
             })
           ),
@@ -135,7 +133,7 @@ export function AppDetailView({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={resolvedTourImg}
-                alt={`${app.name} product tour preview`}
+                alt={`${app.name} Shopify Admin and storefront tour preview`}
                 className="w-full h-auto block"
               />
               <div className="px-5 py-3.5 bg-[#0C276B] border-t border-white/12 flex items-center justify-between text-xs font-mono-tech text-[#EAF1FF]">

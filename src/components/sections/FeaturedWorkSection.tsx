@@ -24,7 +24,7 @@ const LIVE_FEATURED_WORK: LiveWorkRow[] = [
     route: "/blogs/work/zia-tile",
     years: "+6",
     defaultImage: "/images/live/marquee/zia-tile-bg.jpg",
-    defaultAlt: "Zia Tile",
+    defaultAlt: "Zia Tile architectural tile photography and Shopify Plus storefront showcase",
     revealType: "video",
     revealMedia: "/videos/zia-tile-reveal.mp4",
     revealPoster: "/images/live/work/zia-tile-reveal-poster.jpg",
@@ -45,7 +45,7 @@ const LIVE_FEATURED_WORK: LiveWorkRow[] = [
     route: "/blogs/work/cousins-maine-lobster",
     years: "+6",
     defaultImage: "/images/live/marquee/cml-bg.jpg",
-    defaultAlt: "Cousins Maine Lobster",
+    defaultAlt: "Cousins Maine Lobster nationwide food franchise Shopify Plus showcase",
     revealType: "video",
     revealMedia: "/videos/cml-reveal.mp4",
     revealPoster: "/images/live/work/cml-reveal-poster.jpg",
@@ -63,7 +63,7 @@ const LIVE_FEATURED_WORK: LiveWorkRow[] = [
     name: "Nature's Answer",
     route: "/blogs/work/natures-answer-woocommerce-migration-to-shopify-plus-website",
     defaultImage: "/images/live/marquee/natures-answer-bg.jpg",
-    defaultAlt: "Nature's Answer",
+    defaultAlt: "Nature's Answer botanical supplements Shopify Plus storefront showcase",
     revealType: "video",
     revealMedia: "/videos/natures-answer-reveal.mp4",
     revealPoster: "/images/live/work/natures-answer-reveal-poster.jpg",
@@ -83,7 +83,7 @@ const LIVE_FEATURED_WORK: LiveWorkRow[] = [
     name: "Kinto",
     route: "/blogs/work/kinto",
     defaultImage: "/images/live/marquee/kinto-bg.jpg",
-    defaultAlt: "Kinto",
+    defaultAlt: "Kinto Japanese drinkware and minimalist tableware Shopify showcase",
     revealType: "scroll-image",
     revealMedia: "/images/live/work/kinto-site-capture.jpg",
     services: [
@@ -220,7 +220,7 @@ export function FeaturedWorkSection() {
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={row.revealMedia}
-                          alt={`${row.name} Shopify store`}
+                          alt={`${row.name} desktop Shopify storefront design`}
                           className="w-full h-full object-cover ca-work-scroll-img block"
                         />
                       </div>

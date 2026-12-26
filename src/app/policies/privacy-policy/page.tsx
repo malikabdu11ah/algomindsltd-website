@@ -2,11 +2,10 @@ import React from "react";
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/content/site";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Privacy Policy | Algominds",
-  description:
-    "Algominds Ltd privacy policy covering UK GDPR, Data Protection, CCPA/CPRA, Global Privacy Control (GPC), and merchant Shopify application sub-processors (effective December 1, 2026).",
+  ...getSeoForRoute("/policies/privacy-policy"),
   path: "/policies/privacy-policy",
 });
 

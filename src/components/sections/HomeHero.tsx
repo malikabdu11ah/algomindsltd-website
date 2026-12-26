@@ -52,7 +52,7 @@ export function HomeHero() {
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={card.image}
-                          alt={loopIdx === 1 ? "" : card.client}
+                          alt={loopIdx === 1 ? "" : `${card.client} Shopify Plus project — ${card.tag}`}
                           loading="eager"
                           decoding="sync"
                           className="ca-brand-card__bg"
@@ -60,7 +60,7 @@ export function HomeHero() {
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={card.logo}
-                          alt={loopIdx === 1 ? "" : `${card.client} logo`}
+                          alt={loopIdx === 1 ? "" : `${card.client} brand logo`}
                           loading="eager"
                           decoding="sync"
                           className="ca-brand-card__logo"

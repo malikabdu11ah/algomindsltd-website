@@ -1,14 +1,13 @@
 import React from "react";
 import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { LIVE_WORK_GRID_CARDS } from "@/content/live-media";
 import { getLivePageSpec } from "@/content/live-editorial-registry";
 import { LiveStudioAndMarketView } from "@/components/sections/LiveEditorialTemplates";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Shopify Plus Engineering Studio: Design & Development | Algominds",
-  description:
-    "Algominds Ltd — Shopify Plus Premier Partner serving high-growth commerce brands from Sevenoaks (UK) and Islamabad (Pakistan).",
+  ...getSeoForRoute("/pages/los-angeles-shopify-agency"),
   path: "/pages/los-angeles-shopify-agency",
 });
 

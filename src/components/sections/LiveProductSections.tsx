@@ -230,7 +230,7 @@ export function CroApproachesSection() {
                 <div className="rounded-t-md overflow-hidden border-t border-x border-white/15 bg-[#04143D]/55 aspect-[16/10]">
                   <img
                     src={card.image}
-                    alt={card.title}
+                    alt={`${card.title} engineering workflow preview`}
                     className="w-full h-full object-cover"
                     loading="lazy"
                   />
@@ -629,7 +629,7 @@ export function CustomClientAppsSection() {
                 <div className="aspect-[16/10] rounded-lg overflow-hidden bg-[#EBF1FA]">
                   <img
                     src={client.image}
-                    alt={client.name}
+                    alt={`${client.name} storefront preview`}
                     className="w-full h-full object-cover"
                     loading="lazy"
                   />

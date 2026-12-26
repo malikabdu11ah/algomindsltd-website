@@ -85,7 +85,7 @@ export function WorkDirectoryInteractive({ cases, verticals }: WorkDirectoryInte
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={item.image}
-                      alt={item.client}
+                      alt={`${item.client} case study thumbnail`}
                       loading="eager"
                       decoding="sync"
                       className="w-16 h-12 rounded-lg object-cover border border-[#D8E2F0] lg:hidden shrink-0"
@@ -145,7 +145,7 @@ export function WorkDirectoryInteractive({ cases, verticals }: WorkDirectoryInte
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={activePreview.image}
-                      alt={`${activePreview.client} storefront`}
+                      alt={`${activePreview.client} full storefront view`}
                       className="w-full h-full object-cover transition-opacity duration-300"
                     />
                     {activePreview.hoverImage && (

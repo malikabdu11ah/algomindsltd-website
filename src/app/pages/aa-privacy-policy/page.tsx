@@ -1,15 +1,14 @@
 import React from "react";
 import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { getLivePageSpec } from "@/content/live-editorial-registry";
 import { LiveLegalPolicyView } from "@/components/sections/LiveEditorialTemplates";
 
 const ROUTE = "/pages/aa-privacy-policy";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Affiliate eCommerce Analytics Privacy Policy | Algominds",
-  description:
-    "Algominds Ltd Affiliate eCommerce Analytics Privacy Policy covering order tracking, consent, UK GDPR, and merchant data retention.",
+  ...getSeoForRoute(ROUTE),
   path: ROUTE,
 });
 

@@ -6,6 +6,7 @@ import { VERTICAL_HUBS, getVerticalHubBySlug } from "@/content/verticals";
 import { LIVE_WORK_GRID_CARDS, EXTRA_WORK_GRID_CARDS } from "@/content/live-media";
 import { getLivePageSpec } from "@/content/live-editorial-registry";
 import { buildBreadcrumbJsonLd, buildFaqJsonLd, buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { TilePaintCalculator } from "@/components/interactive/TilePaintCalculator";
 import { CaseStudyTemplate } from "@/components/sections/CaseStudyTemplate";
 import { LiveVerticalHubView } from "@/components/sections/LiveEditorialTemplates";
@@ -45,30 +46,36 @@ export async function generateMetadata({
   const hub = getVerticalHubBySlug(slug);
   if (hub) {
     return buildPageMetadata({
-      title: `${hub.title} | Algominds`,
-      description: hub.heroSubhead,
+      ...getSeoForRoute(hub.route, {
+        title: `${hub.title} | AlgoMinds`,
+        description: hub.heroSubhead,
+      }),
       path: hub.route,
     });
   }
   const cs = getWorkCaseBySlug(slug);
   if (cs) {
     return buildPageMetadata({
-      title: `${cs.client}: ${cs.vertical} Shopify Case Study | Algominds`,
-      description: cs.summary,
+      ...getSeoForRoute(cs.route, {
+        title: `${cs.client}: ${cs.vertical} Shopify Case Study | AlgoMinds`,
+        description: cs.summary,
+      }),
       path: cs.route,
     });
   }
   const spec = getLivePageSpec(`/blogs/work/${slug}`);
   if (spec) {
     return buildPageMetadata({
-      title: spec.title || `${spec.h1} | Algominds`,
-      description: spec.description || spec.summary,
+      ...getSeoForRoute(spec.route, {
+        title: spec.title || `${spec.h1} | AlgoMinds`,
+        description: spec.description || spec.summary,
+      }),
       path: spec.route,
     });
   }
   return buildPageMetadata({
-    title: "Work Case Study | Algominds",
-    description: "Algominds Shopify Plus work.",
+    title: "Work Case Study | AlgoMinds",
+    description: "Explore Shopify Plus client builds and case studies engineered by AlgoMinds.",
     path: "/blogs/work",
   });
 }

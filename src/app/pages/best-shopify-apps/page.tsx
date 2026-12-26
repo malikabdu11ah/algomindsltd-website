@@ -3,15 +3,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SHOPIFY_APPS } from "@/content/apps";
 import { buildPageMetadata, buildSoftwareAppJsonLd } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { PillButton } from "@/components/ui/PillButton";
 import { LiveLeftFaqSection } from "@/components/sections/LiveSubpageBlocks";
 import { LiveValuesGrid } from "@/components/sections/LiveProductSections";
 import { StrategyCallSection } from "@/components/sections/StrategyCallSection";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Best B2B & Wholesale Apps for Shopify Stores | Algominds",
-  description:
-    "Four apps, one trade workflow (Onboarding & Wholesale, Wishlist Project Planner, Draft Order Invoices, Free Tile & Paint Calculator) plus Bonde Subscriptions — all 5.0★ rated.",
+  ...getSeoForRoute("/pages/best-shopify-apps"),
   path: "/pages/best-shopify-apps",
 });
 
@@ -51,8 +50,6 @@ export default function BestShopifyAppsHubPage() {
                 name: app.name,
                 description: app.summary,
                 priceLabel: app.pricingBadge,
-                rating: app.rating,
-                reviewCount: app.reviewCount,
                 path: app.route,
               })
             ),
@@ -87,7 +84,7 @@ export default function BestShopifyAppsHubPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/live/all/ca-apps-brand-via-motif.jpg"
-                alt="Shopify Plus B2B App Suite"
+                alt="AlgoMinds Shopify Plus B2B application suite hero showcase"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -151,7 +148,7 @@ export default function BestShopifyAppsHubPage() {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={tour.image}
-                      alt={`${app.name} walkthrough preview`}
+                      alt={`${app.name} interactive Shopify tour preview`}
                       className="w-full h-auto block transition-transform duration-500 group-hover:scale-[1.02]"
                     />
                     <div className="px-5 py-3.5 bg-white border-t border-[#D8E2F0] flex items-center justify-between text-xs font-mono-tech">
@@ -226,7 +223,7 @@ export default function BestShopifyAppsHubPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/mockups/bonde.svg"
-              alt="Bonde Subscriptions & Bundles overview"
+              alt="Bonde Subscriptions & Bundles Shopify app interface overview"
               className="w-full h-auto rounded-xl border border-white/15"
             />
           </div>

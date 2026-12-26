@@ -1,21 +1,40 @@
 import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { buildPageMetadata } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildJobPostingJsonLd, buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { CAREER_ROLES } from "@/content/careers";
 import { LivePageIntro } from "@/components/sections/LiveSubpageBlocks";
 import { PillButton } from "@/components/ui/PillButton";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Careers at Algominds | Senior Shopify Plus Team",
-  description:
-    "Join Algominds Ltd — senior Shopify Plus design, strategy, and implementation team operating from Sevenoaks (UK) and Sector F-7 Markaz, Islamabad.",
+  ...getSeoForRoute("/blogs/careers"),
   path: "/blogs/careers",
 });
 
 export default function CareersPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Careers", path: "/blogs/careers" },
+            ])
+          ),
+        }}
+      />
+      {CAREER_ROLES.map((role) => (
+        <script
+          key={role.slug}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(buildJobPostingJsonLd(role)),
+          }}
+        />
+      ))}
       <LivePageIntro
         eyebrow="Our careers"
         title="Join our team and help ambitious brands become household names"

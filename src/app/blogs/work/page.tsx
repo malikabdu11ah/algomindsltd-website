@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { CASE_STUDIES } from "@/content/case-studies";
 import { VERTICAL_HUBS } from "@/content/verticals";
 import { LIVE_WORK_GRID_CARDS } from "@/content/live-media";
@@ -13,9 +14,7 @@ import {
 import { StrategyCallSection } from "@/components/sections/StrategyCallSection";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Shopify Work & Case Studies | Algominds",
-  description:
-    "21 Shopify Plus flagship builds, ERP integrations, custom calculators, migrations, and fractional retainers across Zia Tile, BodyBio, Cousins Maine Lobster, Portola Paints, Simms, and OMRE.",
+  ...getSeoForRoute("/blogs/work"),
   path: "/blogs/work",
 });
 

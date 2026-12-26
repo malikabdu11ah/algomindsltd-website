@@ -3,12 +3,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAppBySlug } from "@/content/apps";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { AppDetailView } from "@/components/sections/AppDetailView";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "B2B Wishlist Project Planner — Shopify Wishlist App | Algominds",
-  description:
-    "Trade buyers save products by job name and room subgroup, export branded PDF quotes, and convert lists cleanly into Draft Orders ($29–$99/mo).",
+  ...getSeoForRoute("/pages/b2b-wishlist-project-planner"),
   path: "/pages/b2b-wishlist-project-planner",
 });
 

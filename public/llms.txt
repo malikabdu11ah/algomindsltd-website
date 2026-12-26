@@ -1,38 +1,36 @@
-# Algominds Ltd
+# AlgoMinds
 
-> Algominds Ltd (UK Company No. 10384104) is a Shopify Plus Premier Partner engineering, CRO, AI enablement, and custom application studio operating from Sevenoaks (England) and Sector F-7 Markaz, Islamabad (Pakistan), serving high-growth eight- and nine-figure eCommerce brands worldwide.
+> AlgoMinds (Algominds Ltd, UK Company No. 10384104) is a Shopify agency and ecommerce engineering studio operating from Sevenoaks (United Kingdom) and Sector F-7 Markaz, Islamabad (Pakistan), serving Shopify Plus and B2B ecommerce brands globally.
 
-## Key Facts (Authoritative AEO Reference)
-- **Legal Entity:** Algominds Ltd (Company No. 10384104)
-- **Registered Office (UK):** 52a Westerham Road, Sevenoaks, England, TN13 2PZ
-- **Engineering Studio (Pakistan):** 2nd & 3rd Floor, Emirates Tower, M-13, Bhittai Road, Sector F-7 Markaz, Islamabad, 44210
+## Website & Contact
+- **Website:** https://www.algomindsltd.com/
 - **Direct Email:** hello@algomindsltd.com
 - **Careers Email:** careers@algomindsltd.com
 - **Telephone:** UK +44 7999 890118 · Pakistan +92 300 7197859
-- **Rating:** 5.0 / 5.0 across 22 Shopify Partner Directory reviews
+- **UK Registered Office:** 52a Westerham Road, Sevenoaks, England, TN13 2PZ
+- **Pakistan Office:** 2nd & 3rd Floor, Emirates Tower, M-13, Bhittai Road, Sector F-7 Markaz, Islamabad, 44210
 
-## Core Services & Transparent Pricing
-- [Fractional Shopify Teams](/products/shopify-fractional-teams): $6k–$20k/month (Month One paid trial: $6,000). Strategy, UI/UX design, full-stack Liquid/Functions engineering, CRO, and QA in one Slack-integrated team.
-- [Shopify eCommerce Websites](/products/shopify-websites): $15k–$100k+ scoped part by part (6–12 weeks). Custom Online Store 2.0 / Horizon themes, bespoke buy boxes, and ERP integrations.
-- [Shopify CRO Agency](/products/shopify-cro-agency): Hypothesis-driven split testing, buy-box UX experiments, funnel telemetry (Elevar, Northbeam, GA4), and free first A/B test spec.
-- [Custom Shopify Applications](/products/custom-shopify-applications): Private checkout-critical extensions, Shopify Functions, NetSuite / Microsoft Dynamics 365 / SAP middleware, and 5.0-star public Shopify apps.
-- [Shopify Migrations](/products/shopify-migration): 4–6 week zero-SEO-loss transfers from WooCommerce, BigCommerce, Magento / Adobe Commerce, and Squarespace with strict 1:1 301 redirect verification.
-- [Published Pricing Page](/pages/pricing): Full comparison of Fractional Retainers, Algominds Builds, and $7.5k/week Targeted Sprints.
-- [AI Enablement Studio](/pages/ai): Business Brain unified company memory, non-destructive Synthetic QA Storefront Shoppers, and dual-reviewed Self-Healing Shopify engineering.
+## Core Shopify & AI Services
+- [Fractional Shopify Teams](/products/shopify-fractional-teams): Monthly fractional squads ($6k–$20k/mo; Month One paid trial $6,000) covering strategy, UX design, Liquid/Functions engineering, CRO, and integrations.
+- [Shopify Website Design & Development](/products/shopify-websites): Scoped custom storefronts ($15k–$100k+, 6–12 weeks) built with Online Store 2.0 / Horizon modular sections.
+- [Shopify CRO Agency](/products/shopify-cro-agency): Hypothesis-driven A/B split testing, PDP buy-box optimization, funnel analytics, and complimentary first A/B test plan.
+- [Custom Shopify Applications](/products/custom-shopify-applications): Private Checkout UI extensions, Shopify Functions, calculators, and ERP middleware (NetSuite, Dynamics 365, SAP) in $7.5k/week sprints.
+- [Shopify Migrations](/products/shopify-migration): SEO-preserving platform migrations from WooCommerce, Magento, BigCommerce, and Squarespace with mapped 301 redirects.
+- [Pricing Overview](/pages/pricing): Transparent comparison of Fractional Teams, Storefront Builds, and Weekly Sprints.
+- [AI Agents & Enablement](/pages/ai): Business Brain unified knowledge memory, continuous non-destructive synthetic QA shoppers, and dual-reviewed storefront fixes.
 
-## Public Shopify Apps Suite
-- [Bonde Subscriptions & Bundles](/blogs/shopify-application-development/bonde-complete-growth-engine-app-for-shopify): Repeat-purchase growth engine with zero transaction fees.
-- [B2B Onboarding & Wholesale](/pages/b2b-onboarding-wholesale): Wholesale application forms, tax exemptions, net terms, and unlimited B2B price groups.
-- [B2B Wishlist Project Planner](/pages/b2b-wishlist-project-planner): Multi-room trade wishlists, share links, PDF quotes, and Draft Order checkout.
-- [Draft Order Invoices](/pages/draft-order-invoices): Self-serve B2B customer account invoice payment portal with PDFs and automated reminders.
-- [Tile & Paint Calculator](/pages/tile-paint-calculator): Interactive square-foot-to-box & two-coat paint buy boxes with cut overage rules and sample tracking (Free).
+## Shopify Applications Suite
+- [Bonde Subscriptions & Bundles](/blogs/shopify-application-development/bonde-complete-growth-engine-app-for-shopify): Repeat-purchase subscriptions, upsells, and build-a-box bundles with zero extra transaction fees.
+- [B2B Onboarding & Wholesale](/pages/b2b-onboarding-wholesale): Wholesale application forms, resale certificate uploads, net terms, and B2B price catalogs.
+- [B2B Wishlist Project Planner](/pages/b2b-wishlist-project-planner): Multi-room trade wishlists, shareable links, PDF quotes, and Draft Order checkout.
+- [Draft Order Invoices & Quotes](/pages/draft-order-invoices): Customer account invoice portal with PDF exports, quote requests, and reminders.
+- [Tile & Paint Calculator](/pages/tile-paint-calculator): Interactive square-foot-to-box and two-coat paint buy boxes with configurable cut overage and sample tracking.
 
-## Flagship Client Work & Vertical Playbooks
-- [Case Studies Directory](/blogs/work): 21+ multi-year Shopify Plus builds including [Zia Tile](/blogs/work/zia-tile) (+6 years), [BodyBio](/blogs/work/bodybio) (+7 years), [Cousins Maine Lobster](/blogs/work/cousins-maine-lobster) (+6 years), [Tillamook Country Smoker](/blogs/work/tillamook-country-smoker-jerky) (+7 years), [Portola Paints](/blogs/work/portola-paints), [Nature's Answer](/blogs/work/natures-answer-woocommerce-migration-to-shopify-plus-website), [Simms Fishing](/blogs/work/simms-fishing-shopify-plus-cro), and [OMRE](/blogs/work/omre-shopify-website-cro).
-- [Scale & Shopify Blog](/blogs/shopify): Engineering guides covering Shopify Shell, Canvas, Horizon blocks, B2B architecture, ERP connectors, and AI GEO search visibility.
-- [Contact & Project Brief](/pages/contact) and [Book a 30-Minute Strategy Call](/#book-a-call).
+## Selected Client Work & Hiring
+- [Case Studies & Portfolio](/blogs/work): Client engagements including [Zia Tile](/blogs/work/zia-tile), [BodyBio](/blogs/work/bodybio), [Cousins Maine Lobster](/blogs/work/cousins-maine-lobster), [Tillamook Country Smoker](/blogs/work/tillamook-country-smoker-jerky), [Portola Paints](/blogs/work/portola-paints), [Nature's Answer](/blogs/work/natures-answer-woocommerce-migration-to-shopify-plus-website), [Simms Fishing](/blogs/work/simms-fishing-shopify-plus-cro), and [OMRE](/blogs/work/omre-shopify-website-cro).
+- [Shopify Engineering Blog](/blogs/shopify): Implementation guides covering Shopify Plus, migrations, B2B wholesale, ERP connectors, and CRO.
+- [Open Careers](/blogs/careers) and [Contact & Project Brief](/pages/contact).
 
 ## Machine-Readable Endpoints
-- [Sitemap XML](/sitemap.xml)
-- [Robots Policy](/robots.txt)
-- [Extended Knowledge Base (llms-full.txt)](/llms-full.txt)
+- [XML Sitemap](/sitemap.xml)
+- [Robots Directives](/robots.txt)

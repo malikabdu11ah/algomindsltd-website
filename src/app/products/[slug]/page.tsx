@@ -11,6 +11,7 @@ import {
 } from "@/content/live-media";
 import type { FaqItem } from "@/content/types";
 import { buildFaqJsonLd, buildPageMetadata, buildServiceJsonLd } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import {
   LiveBuildSpectrumSection,
   LiveFitSection,
@@ -58,8 +59,10 @@ export async function generateMetadata({
   const service = getServiceBySlug(slug);
   if (!service) return {};
   return buildPageMetadata({
-    title: service.title,
-    description: service.description,
+    ...getSeoForRoute(service.route, {
+      title: `${service.title} | AlgoMinds`,
+      description: service.description,
+    }),
     path: service.route,
   });
 }
@@ -744,7 +747,7 @@ export default async function ProductServiceDetailPage({
                       <div key={`${loopIdx}-${i}`} className="ca-brands__item">
                         <img
                           src={card.image}
-                          alt={card.client}
+                          alt={loopIdx === 1 ? "" : `${card.client} migration launch preview — ${card.tag}`}
                           className="ca-brands__img"
                           loading={loopIdx === 0 && i < 4 ? "eager" : "lazy"}
                         />

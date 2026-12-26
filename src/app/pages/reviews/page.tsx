@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import { LIVE_PARTNER_CLIENTS, LIVE_REVIEWS_FULL } from "@/content/live-media";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { TestimonialsCarousel } from "@/components/sections/TestimonialsCarousel";
 import { StrategyCallSection } from "@/components/sections/StrategyCallSection";
 import {
@@ -10,9 +11,7 @@ import {
 } from "@/components/sections/LiveSubpageBlocks";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Algominds Reviews: What Shopify Brands Say About Us | Algominds",
-  description:
-    "What Shopify brands say about working with Algominds. Long-term partners in their own words — BodyBio, Cousins Maine Lobster, Tillamook Country Smoker, Simms, and BSD Haus.",
+  ...getSeoForRoute("/pages/reviews"),
   path: "/pages/reviews",
 });
 

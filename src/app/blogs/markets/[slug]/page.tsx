@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { MARKET_CITIES, getMarketCityBySlug } from "@/content/markets";
 import { LIVE_WORK_GRID_CARDS } from "@/content/live-media";
 import { buildBreadcrumbJsonLd, buildFaqJsonLd, buildPageMetadata } from "@/lib/seo";
+import { getCityMarketSeo } from "@/lib/seo-meta";
 import { LiveStudioAndMarketView } from "@/components/sections/LiveEditorialTemplates";
 
 export async function generateStaticParams() {
@@ -19,14 +20,13 @@ export async function generateMetadata({
   const city = getMarketCityBySlug(slug);
   if (!city) {
     return buildPageMetadata({
-      title: "Global Shopify Plus Markets | Algominds",
+      title: "Global Shopify Plus Markets | AlgoMinds",
       description: "Shopify Plus agency serving high-growth commerce brands worldwide.",
       path: "/blogs/markets",
     });
   }
   return buildPageMetadata({
-    title: `Shopify Plus Agency in ${city.city}, ${city.stateAbbr} | Algominds`,
-    description: `Dedicated senior Shopify Plus builds, migrations, CRO, fractional teams & NetSuite ERP integrations for ${city.city}, ${city.state} eCommerce brands.`,
+    ...getCityMarketSeo(city.city, city.state, city.stateAbbr),
     path: city.route,
   });
 }

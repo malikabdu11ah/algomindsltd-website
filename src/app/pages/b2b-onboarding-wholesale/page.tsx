@@ -3,12 +3,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getAppBySlug } from "@/content/apps";
 import { buildPageMetadata } from "@/lib/seo";
+import { getSeoForRoute } from "@/lib/seo-meta";
 import { AppDetailView } from "@/components/sections/AppDetailView";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "B2B Onboarding & Wholesale — Shopify Wholesale App | Algominds",
-  description:
-    "Branded trade account applications with resale certificate upload and one-click Shopify B2B Company & Catalog provisioning ($29–$79/mo).",
+  ...getSeoForRoute("/pages/b2b-onboarding-wholesale"),
   path: "/pages/b2b-onboarding-wholesale",
 });
 
