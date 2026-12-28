@@ -161,7 +161,7 @@ function getImagesForRoute(route: string): string[] {
     );
   } else if (route === "/campus-ambassador") {
     candidates.push(
-      "/images/live/all/portfolio-loop-poster.jpg",
+      "/images/live/work/portfolio-loop-poster.jpg",
       "/images/live/all/ca-apps-brand-hero-window.jpg",
       "/images/live/all/Screenshot_2026-01-06_at_3.09.50_PM.png"
     );

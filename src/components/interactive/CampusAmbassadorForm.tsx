@@ -4,8 +4,11 @@ import React, { useState } from "react";
 import { CAMPUS_AVAILABILITY_OPTIONS } from "@/lib/contact-schema";
 import { SITE_CONFIG } from "@/content/site";
 
-const FIELD_CLASS =
-  "w-full min-h-[46px] px-4 py-2.5 bg-white border border-[#C5D4EB] rounded-lg text-[1rem] text-[#071B47] placeholder:text-[#516891]/70 focus:outline-none focus:border-[#06349A] focus:ring-2 focus:ring-[#06349A]/20";
+const UNDERLINE_INPUT =
+  "w-full min-h-[48px] pb-3 bg-transparent border-0 border-b border-white/25 focus:border-white text-[1.125rem] text-white placeholder:text-[#93C5FD]/80 outline-none rounded-none transition-colors";
+
+const UNDERLINE_SELECT =
+  "w-full min-h-[48px] pb-3 bg-[#071E54] border-0 border-b border-white/25 focus:border-white text-[1.125rem] text-white outline-none rounded-none cursor-pointer";
 
 export function CampusAmbassadorForm() {
   const [name, setName] = useState("");
@@ -87,100 +90,80 @@ export function CampusAmbassadorForm() {
   };
 
   return (
-    <section
-      id="apply"
-      className="bg-gradient-to-br from-[#071E54] via-[#071E54] to-[#06349A] text-white py-16 md:py-24"
-    >
+    <section id="apply" className="bg-[#071E54] text-white py-14 md:py-24">
       <div className="ca-inner">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          {/* Left Program Overview Callout */}
-          <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-28">
-            <div className="inline-flex items-center gap-3 px-3.5 py-2 rounded-full bg-[#06349A] border border-white/25">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/images/brand/algominds-official-wordmark.png"
-                alt="AlgoMinds white lowercase italic wordmark"
-                width={96}
-                height={20}
-                className="h-4 w-auto object-contain block"
-              />
-              <span className="text-[0.6875rem] font-mono-tech uppercase tracking-[0.06em] text-[#DBEAFE]">
-                Campus Intake
-              </span>
-            </div>
+        {/* Conspire `.ca-contact__head` */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start mb-12 md:mb-16">
+          <h2 className="lg:col-span-8 text-[2rem] md:text-[3rem] leading-[1.1] tracking-[-0.03em] text-[#BFDBFE] max-w-[920px] m-0">
+            <strong className="font-normal text-white">Represent AlgoMinds.</strong> Lead builder
+            communities on your campus.
+          </h2>
+          <p className="ca-eyebrow lg:col-span-4 lg:pt-1.5 lg:text-right text-[#EAF1FF] order-first lg:order-none m-0">
+            Become an Ambassador
+          </p>
+        </div>
 
-            <p className="ca-eyebrow text-[#93C5FD] m-0">Become an ambassador</p>
-            <h2 className="ca-heading-2 text-white m-0">
-              Represent AlgoMinds on your campus.
-            </h2>
-            <p className="text-[1.0625rem] leading-relaxed text-[#E2ECFF] m-0">
-              Apply to lead AlgoMinds technical workshops, Figma sessions, and student builder
-              communities across your university. All applications are reviewed by our Islamabad &amp;
-              UK team at{" "}
+        {/* Conspire `.ca-contact__grid`: Left 7 cols underline form / Right 5 cols studio card */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-start">
+          <div className="lg:col-span-7">
+            <div className="flex flex-wrap items-baseline justify-between gap-4 pb-4 mb-10 border-b border-white/20">
+              <p className="ca-eyebrow text-[#93C5FD] m-0">Campus Ambassador Application</p>
               <a
                 href={`mailto:${SITE_CONFIG.email}`}
-                className="text-white underline underline-offset-4 hover:text-[#93C5FD]"
+                className="inline-flex items-center gap-2 text-white underline underline-offset-4 decoration-1 hover:decoration-2"
               >
-                {SITE_CONFIG.email}
+                <span>{SITE_CONFIG.email}</span>
+                <span aria-hidden="true">↗</span>
               </a>
-              .
-            </p>
-            <ul className="space-y-2.5 m-0 p-0 list-none text-sm text-[#DBEAFE]">
-              <li>✓ Direct mentorship from AlgoMinds engineering &amp; design leads</li>
-              <li>✓ Official ambassador completion letter &amp; hackathon backing</li>
-              <li>✓ Priority interview track for paid summer internships</li>
-            </ul>
-          </div>
-
-          {/* Right 9-Field Application Card */}
-          <div className="lg:col-span-7 bg-white text-[#071B47] rounded-2xl p-6 sm:p-8 md:p-10 shadow-2xl border border-[#D8E2F0]">
-            <h3 className="text-[1.5rem] font-medium tracking-[-0.02em] text-[#071B47] mb-6 m-0">
-              Campus Ambassador Application
-            </h3>
+            </div>
 
             {submitted ? (
               <div
                 role="status"
-                className="rounded-xl bg-[#EDF3FC] border border-[#06349A]/25 p-6 space-y-4"
+                className="p-8 border border-[#7DE8C7]/40 bg-[#0C276B] space-y-5"
               >
-                <span className="inline-block px-3 py-1 rounded-full bg-[#06349A] text-white font-mono-tech text-xs font-semibold uppercase tracking-[0.06em]">
+                <span className="inline-block px-3 py-1 bg-[#7DE8C7] text-[#071B47] font-mono-tech text-xs font-bold uppercase">
                   Application Received ·{" "}
                   {submitted.delivery === "sent" ? "Emailed to Campus Desk" : "Queued in Intake Log"}
                 </span>
-                <h4 className="text-2xl font-medium tracking-[-0.02em] text-[#071B47] m-0">
+                <h3 className="ca-heading-2 text-white m-0">
                   Thanks for applying, {submitted.name}!
-                </h4>
-                <p className="text-[1rem] leading-relaxed text-[#1E335C] m-0">
-                  We have recorded your Campus Ambassador application for{" "}
-                  <strong>{submitted.university}</strong> ({submitted.email}) routed toward{" "}
-                  <strong>{SITE_CONFIG.email}</strong>.
+                </h3>
+                <p className="text-[#EAF1FF] leading-relaxed m-0">
+                  Your Campus Ambassador application for{" "}
+                  <strong className="text-white">{submitted.university}</strong> ({submitted.email})
+                  has been logged for review at{" "}
+                  <strong className="text-white">{SITE_CONFIG.email}</strong>.
                 </p>
                 {submitted.delivery === "stored" && (
-                  <p className="text-sm text-[#071B47] bg-white border border-[#C5D4EB] rounded-lg p-3.5 m-0">
-                    Note: Outbound email forwarding (<code>RESEND_API_KEY</code>) is not yet
-                    configured on this server, so your application is saved safely in the server log.
-                    You can also{" "}
+                  <p className="text-sm text-[#DBEAFE] bg-[#04143D]/70 border border-white/20 p-4 m-0">
+                    Note: Outbound email forwarding (<code>RESEND_API_KEY</code>) is not yet enabled on
+                    this server, so your submission is safely stored in our server intake log. You can
+                    also{" "}
                     <a
                       href={`mailto:${SITE_CONFIG.email}?subject=${encodeURIComponent(
                         `Campus Ambassador Application — ${submitted.name} (${submitted.university})`
                       )}`}
-                      className="text-[#06349A] font-medium underline underline-offset-4"
+                      className="text-white font-medium underline underline-offset-4"
                     >
                       email {SITE_CONFIG.email} directly
-                    </a>{" "}
-                    anytime.
+                    </a>
+                    .
                   </p>
                 )}
                 <button
                   type="button"
                   onClick={() => setSubmitted(null)}
-                  className="inline-flex items-center min-h-[44px] px-5 rounded-full border border-[#06349A] text-sm font-medium text-[#06349A] hover:bg-[#06349A] hover:text-white transition-colors cursor-pointer"
+                  className="min-h-[44px] px-5 border border-white/30 text-sm text-white hover:border-white rounded-full cursor-pointer"
                 >
                   Submit another response
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-4">
+              <form
+                onSubmit={handleSubmit}
+                className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-8"
+              >
                 <input
                   type="text"
                   tabIndex={-1}
@@ -191,167 +174,214 @@ export function CampusAmbassadorForm() {
                   aria-hidden="true"
                 />
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <label className="block space-y-1.5">
-                    <span className="text-sm font-medium text-[#071B47]">
-                      Full Name <span className="text-[#06349A]">*</span>
-                    </span>
-                    <input
-                      type="text"
-                      name="name"
-                      required
-                      value={name}
-                      onChange={(e) => setName(e.target.value)}
-                      placeholder="e.g. Ayesha Khan"
-                      className={FIELD_CLASS}
-                    />
+                <div className="flex flex-col gap-3">
+                  <label htmlFor="campus-name" className="text-[1rem] text-white">
+                    Full Name *
                   </label>
-                  <label className="block space-y-1.5">
-                    <span className="text-sm font-medium text-[#071B47]">
-                      Email Address <span className="text-[#06349A]">*</span>
-                    </span>
-                    <input
-                      type="email"
-                      name="email"
-                      required
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      placeholder="you@university.edu.pk"
-                      className={FIELD_CLASS}
-                    />
-                  </label>
+                  <input
+                    id="campus-name"
+                    type="text"
+                    name="name"
+                    required
+                    value={name}
+                    onChange={(e) => setName(e.target.value)}
+                    placeholder="Ayesha Khan"
+                    className={UNDERLINE_INPUT}
+                  />
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <label className="block space-y-1.5">
-                    <span className="text-sm font-medium text-[#071B47]">
-                      WhatsApp Number <span className="text-[#06349A]">*</span>
-                    </span>
-                    <input
-                      type="tel"
-                      name="whatsapp"
-                      required
-                      value={whatsapp}
-                      onChange={(e) => setWhatsapp(e.target.value)}
-                      placeholder="+92 300 0000000"
-                      className={FIELD_CLASS}
-                    />
+                <div className="flex flex-col gap-3">
+                  <label htmlFor="campus-email" className="text-[1rem] text-white">
+                    Email *
                   </label>
-                  <label className="block space-y-1.5">
-                    <span className="text-sm font-medium text-[#071B47]">
-                      City <span className="text-[#06349A]">*</span>
-                    </span>
-                    <input
-                      type="text"
-                      name="city"
-                      required
-                      value={city}
-                      onChange={(e) => setCity(e.target.value)}
-                      placeholder="e.g. Islamabad, Lahore, London"
-                      className={FIELD_CLASS}
-                    />
-                  </label>
+                  <input
+                    id="campus-email"
+                    type="email"
+                    name="email"
+                    required
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
+                    placeholder="you@university.edu.pk"
+                    className={UNDERLINE_INPUT}
+                  />
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <label className="block space-y-1.5">
-                    <span className="text-sm font-medium text-[#071B47]">
-                      University <span className="text-[#06349A]">*</span>
-                    </span>
-                    <input
-                      type="text"
-                      name="university"
-                      required
-                      value={university}
-                      onChange={(e) => setUniversity(e.target.value)}
-                      placeholder="e.g. NUST, FAST-NUCES, LUMS"
-                      className={FIELD_CLASS}
-                    />
+                <div className="flex flex-col gap-3">
+                  <label htmlFor="campus-whatsapp" className="text-[1rem] text-white">
+                    WhatsApp *
                   </label>
-                  <label className="block space-y-1.5">
-                    <span className="text-sm font-medium text-[#071B47]">
-                      Degree &amp; Current Semester <span className="text-[#06349A]">*</span>
-                    </span>
-                    <input
-                      type="text"
-                      name="degreeSemester"
-                      required
-                      value={degreeSemester}
-                      onChange={(e) => setDegreeSemester(e.target.value)}
-                      placeholder="e.g. BS Computer Science · 6th Semester"
-                      className={FIELD_CLASS}
-                    />
-                  </label>
+                  <input
+                    id="campus-whatsapp"
+                    type="tel"
+                    name="whatsapp"
+                    required
+                    value={whatsapp}
+                    onChange={(e) => setWhatsapp(e.target.value)}
+                    placeholder="+92 300 0000000"
+                    className={UNDERLINE_INPUT}
+                  />
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <label className="block space-y-1.5">
-                    <span className="text-sm font-medium text-[#071B47]">
-                      LinkedIn Profile URL <span className="text-[#06349A]">*</span>
-                    </span>
-                    <input
-                      type="url"
-                      name="linkedin"
-                      required
-                      value={linkedin}
-                      onChange={(e) => setLinkedin(e.target.value)}
-                      placeholder="https://linkedin.com/in/yourprofile"
-                      className={FIELD_CLASS}
-                    />
+                <div className="flex flex-col gap-3">
+                  <label htmlFor="campus-city" className="text-[1rem] text-white">
+                    City *
                   </label>
-                  <label className="block space-y-1.5">
-                    <span className="text-sm font-medium text-[#071B47]">
-                      Weekly Availability <span className="text-[#06349A]">*</span>
-                    </span>
-                    <select
-                      name="weeklyAvailability"
-                      required
-                      value={weeklyAvailability}
-                      onChange={(e) => setWeeklyAvailability(e.target.value)}
-                      className={FIELD_CLASS}
-                    >
-                      {CAMPUS_AVAILABILITY_OPTIONS.map((opt) => (
-                        <option key={opt} value={opt}>
-                          {opt}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
+                  <input
+                    id="campus-city"
+                    type="text"
+                    name="city"
+                    required
+                    value={city}
+                    onChange={(e) => setCity(e.target.value)}
+                    placeholder="Islamabad, Lahore, Karachi, London"
+                    className={UNDERLINE_INPUT}
+                  />
                 </div>
 
-                <label className="block space-y-1.5">
-                  <span className="text-sm font-medium text-[#071B47]">
-                    Relevant Experience &amp; Campus Societies <span className="text-[#06349A]">*</span>
-                  </span>
+                <div className="flex flex-col gap-3">
+                  <label htmlFor="campus-university" className="text-[1rem] text-white">
+                    University *
+                  </label>
+                  <input
+                    id="campus-university"
+                    type="text"
+                    name="university"
+                    required
+                    value={university}
+                    onChange={(e) => setUniversity(e.target.value)}
+                    placeholder="NUST, FAST-NUCES, LUMS..."
+                    className={UNDERLINE_INPUT}
+                  />
+                </div>
+
+                <div className="flex flex-col gap-3">
+                  <label htmlFor="campus-degree" className="text-[1rem] text-white">
+                    Degree / Semester *
+                  </label>
+                  <input
+                    id="campus-degree"
+                    type="text"
+                    name="degreeSemester"
+                    required
+                    value={degreeSemester}
+                    onChange={(e) => setDegreeSemester(e.target.value)}
+                    placeholder="BS Computer Science · 6th Semester"
+                    className={UNDERLINE_INPUT}
+                  />
+                </div>
+
+                <div className="flex flex-col gap-3">
+                  <label htmlFor="campus-linkedin" className="text-[1rem] text-white">
+                    LinkedIn *
+                  </label>
+                  <input
+                    id="campus-linkedin"
+                    type="url"
+                    name="linkedin"
+                    required
+                    value={linkedin}
+                    onChange={(e) => setLinkedin(e.target.value)}
+                    placeholder="https://linkedin.com/in/yourprofile"
+                    className={UNDERLINE_INPUT}
+                  />
+                </div>
+
+                <div className="flex flex-col gap-3">
+                  <label htmlFor="campus-availability" className="text-[1rem] text-white">
+                    Weekly Availability *
+                  </label>
+                  <select
+                    id="campus-availability"
+                    name="weeklyAvailability"
+                    required
+                    value={weeklyAvailability}
+                    onChange={(e) => setWeeklyAvailability(e.target.value)}
+                    className={UNDERLINE_SELECT}
+                  >
+                    {CAMPUS_AVAILABILITY_OPTIONS.map((opt) => (
+                      <option key={opt} value={opt}>
+                        {opt}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <div className="md:col-span-2 flex flex-col gap-3">
+                  <label htmlFor="campus-experience" className="text-[1rem] text-white">
+                    Experience &amp; Campus Societies *
+                  </label>
                   <textarea
+                    id="campus-experience"
                     name="experience"
                     required
                     rows={3}
                     value={experience}
                     onChange={(e) => setExperience(e.target.value)}
-                    placeholder="Share technical projects, coding/design societies, or campus events you have organized"
-                    className={`${FIELD_CLASS} min-h-[104px]`}
+                    placeholder="Share technical projects, student societies, or workshops you have organized"
+                    className={`${UNDERLINE_INPUT} min-h-[104px]`}
                   />
-                </label>
+                </div>
 
                 {errorMsg && (
-                  <p role="alert" className="text-sm text-[#B91C1C] bg-red-50 border border-red-200 rounded-lg px-3.5 py-2.5 m-0">
+                  <p role="alert" className="md:col-span-2 text-sm text-[#FF8F7D] m-0">
                     {errorMsg}
                   </p>
                 )}
 
-                <button
-                  type="submit"
-                  disabled={submitting}
-                  className="w-full min-h-[52px] inline-flex items-center justify-center gap-3 px-6 rounded-full bg-[#06349A] hover:bg-[#071E54] disabled:opacity-50 text-white text-base font-medium transition-colors cursor-pointer"
-                >
-                  <span>
-                    {submitting ? "Submitting..." : "Submit Ambassador Application"}
-                  </span>
-                  <span aria-hidden="true">→</span>
-                </button>
+                <div className="md:col-span-2 pt-2">
+                  <button
+                    type="submit"
+                    disabled={submitting}
+                    className="inline-flex items-center gap-4 min-h-[52px] py-[6px] pl-6 pr-[6px] rounded-full bg-white text-[#071E54] hover:bg-[#EDF3FC] disabled:opacity-50 text-base font-medium transition-colors cursor-pointer"
+                  >
+                    <span>
+                      {submitting ? "Submitting..." : "Submit Ambassador Application"}
+                    </span>
+                    <span className="w-10 h-10 rounded-full bg-[#06349A] text-white inline-flex items-center justify-center">
+                      ↗
+                    </span>
+                  </button>
+                </div>
               </form>
             )}
+          </div>
+
+          {/* Right 5 Columns: Sticky Conspire editorial studio panel */}
+          <div className="lg:col-span-5 lg:sticky lg:top-28 border border-white/15 bg-[#06349A] p-6 md:p-8 space-y-6">
+            <div className="flex items-center justify-between gap-3 pb-4 border-b border-white/20">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/brand/algominds-official-wordmark.png"
+                alt="AlgoMinds white lowercase italic wordmark"
+                width={112}
+                height={24}
+                className="h-5 w-auto object-contain block"
+              />
+              <span className="text-xs font-mono-tech uppercase text-[#DBEAFE]">
+                Campus Intake
+              </span>
+            </div>
+
+            <div className="aspect-[7/5] overflow-hidden bg-[#04143D]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/live/work/portfolio-loop-poster.jpg"
+                alt="AlgoMinds campus workshop and product engineering showcase"
+                className="w-full h-full object-cover block"
+              />
+            </div>
+
+            <div className="space-y-3 text-[1rem] text-[#EAF1FF]">
+              <p className="m-0">
+                All Campus Ambassador applications route directly to our Islamabad &amp; UK studio
+                team at <strong className="text-white">{SITE_CONFIG.email}</strong>.
+              </p>
+              <ul className="space-y-2 m-0 p-0 list-none text-sm text-[#DBEAFE] border-t border-white/20 pt-4">
+                <li>✓ Direct mentorship from AlgoMinds engineering &amp; design leads</li>
+                <li>✓ Official ambassador completion letter &amp; campus event support</li>
+                <li>✓ Priority interviews for summer internships and associate squads</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>

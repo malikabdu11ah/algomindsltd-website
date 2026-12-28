@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { HERO_COLLAGE_CARDS } from "@/content/site";
 import { StoreUrlReviewer } from "@/components/interactive/StoreUrlReviewer";
+import { AlgoMindsSquadOrb } from "@/components/sections/AlgoMindsSquadOrb";
 import { Reveal } from "@/components/ui/Reveal";
 
 const HEADLINE_LINES = ["We know Shopify.", "Your growth partner."];
@@ -151,18 +152,7 @@ export function HomeHero() {
                 className="group flex flex-col gap-6 text-inherit no-underline"
               >
                 <div className="relative block aspect-[11/10] bg-[#071E54] overflow-hidden">
-                  <video
-                    src="/videos/fractional-loop.mp4"
-                    poster="/images/live/work/fractional-loop-poster.jpg"
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
-                    preload="metadata"
-                    aria-hidden="true"
-                    tabIndex={-1}
-                    className="w-full h-full object-cover"
-                  />
+                  <AlgoMindsSquadOrb />
                   <span
                     aria-hidden="true"
                     className="absolute right-3 bottom-3 md:right-8 md:bottom-8 w-10 h-10 md:w-[72px] md:h-[72px] rounded-full bg-[#EDF3FC] text-[#071B47] flex items-center justify-center md:opacity-0 md:group-hover:opacity-100 md:group-focus-visible:opacity-100 transition-opacity duration-300"

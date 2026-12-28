@@ -9,6 +9,7 @@ import {
   AFFILIATE_HERO_BULLETS,
   AFFILIATE_PROCESS,
 } from "@/content/partners";
+import { PillButton } from "@/components/ui/PillButton";
 import {
   PartnerCrossNavBand,
   PartnerFaqAccordionBand,
@@ -55,54 +56,57 @@ export default function ShopifyAffiliatePartnerPage() {
         primaryCtaLabel="Apply as an affiliate"
       />
 
-      {/* 2. Apps in the Affiliate Program */}
-      <section className="bg-[#EDF3FC] text-[#071B47] py-16 md:py-24 border-b border-[#D8E2F0]">
-        <div className="ca-inner space-y-10 md:space-y-12">
-          <div className="max-w-[780px] space-y-3">
-            <p className="ca-eyebrow text-[#06349A] m-0">What you&apos;re promoting</p>
-            <h2 className="ca-heading-2 text-[#071B47] m-0">Apps in the affiliate program</h2>
+      {/* 2. Apps in the Affiliate Program (Conspire Staggered Editorial Showcase) */}
+      <section className="bg-[#EDF3FC] text-[#071B47] py-14 md:py-24 border-b border-[#D8E2F0]">
+        <div className="ca-inner space-y-12 md:space-y-16">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <p className="ca-eyebrow text-[#06349A] lg:col-span-4 lg:pt-2 m-0">
+              What you&apos;re promoting
+            </p>
+            <h2 className="lg:col-span-8 text-[2rem] md:text-[3rem] leading-[1.1] tracking-[-0.03em] md:indent-[1.78em] text-[#071B47] m-0">
+              Apps in the affiliate program
+            </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {AFFILIATE_APPS.map((app) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:items-start">
+            {AFFILIATE_APPS.map((app, idx) => (
               <article
                 key={app.name}
-                className="bg-white rounded-2xl border border-[#D8E2F0] overflow-hidden flex flex-col justify-between shadow-sm"
+                className={`flex flex-col border-t border-[#C5D4EB] pt-6 ${
+                  idx % 2 === 1 ? "md:mt-16" : ""
+                }`}
               >
-                <div className="aspect-[16/10] overflow-hidden bg-[#F8FBFF] border-b border-[#D8E2F0]">
+                <div className="aspect-[16/10] overflow-hidden bg-white border border-[#C5D4EB]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={app.image}
                     alt={`${app.name} Shopify application interface preview by AlgoMinds`}
-                    className="w-full h-full object-cover object-top"
+                    className="w-full h-full object-cover object-top block"
                     loading="lazy"
                   />
                 </div>
 
-                <div className="p-6 md:p-8 flex-1 flex flex-col justify-between gap-6">
-                  <div className="space-y-2.5">
-                    <div className="flex items-center justify-between gap-3">
-                      <h3 className="text-[1.375rem] font-medium text-[#071B47] m-0">{app.name}</h3>
-                      <span className="px-3 py-1 rounded-full bg-[#EDF3FC] text-[#06349A] font-mono-tech text-xs font-semibold">
-                        {app.price}
-                      </span>
-                    </div>
-                    <p className="text-[0.95rem] leading-relaxed text-[#1E335C] m-0">
-                      {app.description}
-                    </p>
+                <div className="pt-5 space-y-4">
+                  <div className="flex items-baseline justify-between gap-4">
+                    <h3 className="text-[1.625rem] md:text-[2rem] leading-[1.1] tracking-[-0.03em] font-normal text-[#071B47] m-0">
+                      {app.name}
+                    </h3>
+                    <span className="px-3 py-1 bg-[#06349A] text-white font-mono-tech text-xs font-medium shrink-0">
+                      {app.price}
+                    </span>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-3 pt-2">
-                    <a
-                      href="#apply"
-                      className="inline-flex items-center gap-2 min-h-[44px] px-5 rounded-full bg-[#06349A] hover:bg-[#071E54] text-white text-sm font-medium transition-colors"
-                    >
-                      <span>Join program</span>
-                      <span aria-hidden="true">→</span>
-                    </a>
+                  <p className="text-[1rem] leading-[1.5] text-[#1E335C] m-0">
+                    {app.description}
+                  </p>
+
+                  <div className="flex flex-wrap items-center gap-3 pt-1">
+                    <PillButton href="#apply" variant="dark" size="sm">
+                      Join program
+                    </PillButton>
                     <Link
                       href={app.detailHref}
-                      className="inline-flex items-center gap-1.5 min-h-[44px] px-4 rounded-full border border-[#C5D4EB] text-sm font-medium text-[#071B47] hover:border-[#06349A] transition-colors"
+                      className="inline-flex items-center gap-1.5 min-h-[40px] px-4 border border-[#C5D4EB] rounded-full text-sm font-medium text-[#071B47] hover:border-[#06349A] transition-colors"
                     >
                       <span>View app details</span>
                       <span aria-hidden="true">↗</span>
@@ -138,7 +142,7 @@ export default function ShopifyAffiliatePartnerPage() {
         variant="affiliate"
         defaultModel="App affiliate"
         eyebrow="Sign up"
-        heading="Tell us who your merchants are"
+        heading="Tell us who your merchants are."
         formHeading="Affiliate partner application"
         intro={
           <p className="m-0">
