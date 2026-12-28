@@ -12,8 +12,8 @@ export function SiteFooter() {
     <footer id="ca-footer" className="bg-gradient-to-b from-[#0A3395] to-[#061E5C] text-white py-16 md:py-20 border-t border-white/15">
       <div className="ca-inner flex flex-col gap-12 md:gap-[60px]">
         <div className="flex flex-col-reverse md:flex-row items-start justify-between gap-8 md:gap-10">
-          {/* 3 Columns matching live `algomindsltd.com` footer */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 md:gap-10 w-full max-w-[920px] flex-1">
+          {/* 4 Columns across Services, Information, Programs & Offices */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-8 md:gap-8 w-full max-w-[1040px] flex-1">
             <div>
               <h2 className="ca-eyebrow text-white mb-6">Services</h2>
               <ul className="flex flex-col gap-3 m-0 p-0 list-none text-[1rem]">
@@ -114,6 +114,60 @@ export function SiteFooter() {
                   >
                     Payment Portal
                   </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h2 className="ca-eyebrow text-white mb-6">Programs</h2>
+              <ul className="flex flex-col gap-3 m-0 p-0 list-none text-[1rem]">
+                <li>
+                  <Link
+                    href="/partners"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Partner Program
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/partners/reseller"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Reseller Partner
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/partners/white-label"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    White-Label Delivery
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/partners/referral"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Referral Partner
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/partners/shopify-affiliate"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Shopify App Affiliate
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/campus-ambassador"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Campus Ambassador
+                  </Link>
                 </li>
               </ul>
             </div>

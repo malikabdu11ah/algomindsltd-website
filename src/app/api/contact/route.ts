@@ -1,7 +1,11 @@
 import { randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { contactFormSchema } from "@/lib/contact-schema";
+import {
+  campusAmbassadorSchema,
+  contactFormSchema,
+  partnerApplicationSchema,
+} from "@/lib/contact-schema";
 import { deliverLead, type LeadKind } from "@/lib/lead-delivery";
 import { isRateLimited } from "@/lib/rate-limit";
 
@@ -31,10 +35,12 @@ const SCHEMAS = {
   brief: contactFormSchema,
   call: callLeadSchema,
   blueprint: blueprintLeadSchema,
+  partner: partnerApplicationSchema,
+  campus: campusAmbassadorSchema,
 } as const;
 
 function isLeadKind(v: unknown): v is LeadKind {
-  return v === "brief" || v === "call" || v === "blueprint";
+  return v === "brief" || v === "call" || v === "blueprint" || v === "partner" || v === "campus";
 }
 
 function reply(
@@ -102,9 +108,15 @@ export async function POST(request: Request) {
   }
 
   const cleanFields = Object.fromEntries(
-    Object.entries(parsed.data).filter(
-      ([key, val]) => key !== "companyWebsiteBotTrap" && val !== undefined && val !== ""
-    )
+    Object.entries(parsed.data)
+      .filter(
+        ([key, val]) =>
+          key !== "companyWebsiteBotTrap" &&
+          val !== undefined &&
+          val !== "" &&
+          (!Array.isArray(val) || val.length > 0)
+      )
+      .map(([key, val]) => [key, Array.isArray(val) ? val.join(", ") : val])
   ) as Record<string, string | number | boolean>;
 
   try {

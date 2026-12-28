@@ -2,7 +2,7 @@ import { appendFile, mkdir } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 
-export type LeadKind = "brief" | "call" | "blueprint";
+export type LeadKind = "brief" | "call" | "blueprint" | "partner" | "campus";
 
 export interface LeadRecord {
   id: string;
@@ -14,9 +14,11 @@ export interface LeadRecord {
 const TIMEOUT_MS = 8_000;
 
 const SUBJECTS: Record<LeadKind, string> = {
-  brief: "New Algominds project brief",
+  brief: "New AlgoMinds project brief",
   call: "Strategy call reservation",
   blueprint: "QA blueprint / store review inquiry",
+  partner: "New AlgoMinds Partner Program application",
+  campus: "New AlgoMinds Campus Ambassador application",
 };
 
 const singleLine = (v: unknown) => String(v ?? "").replace(/[\r\n]+/g, " ").trim();
@@ -29,10 +31,15 @@ export function formatLeadText(lead: LeadRecord): string {
 }
 
 async function sendViaResend(lead: LeadRecord, apiKey: string, to: string, from: string) {
-  const who = singleLine(lead.fields.fullName ?? lead.fields.storeUrl ?? lead.fields.workEmail).slice(
-    0,
-    80
-  );
+  const who = singleLine(
+    lead.fields.fullName ??
+      lead.fields.name ??
+      (lead.fields.firstName ? `${lead.fields.firstName} ${lead.fields.lastName ?? ""}` : undefined) ??
+      lead.fields.storeUrl ??
+      lead.fields.workEmail ??
+      lead.fields.email
+  ).slice(0, 80);
+  const replyEmail = lead.fields.workEmail ?? lead.fields.email;
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
@@ -43,7 +50,7 @@ async function sendViaResend(lead: LeadRecord, apiKey: string, to: string, from:
     body: JSON.stringify({
       from,
       to: to.split(",").map((addr) => addr.trim()),
-      reply_to: lead.fields.workEmail ? singleLine(lead.fields.workEmail) : undefined,
+      reply_to: replyEmail ? singleLine(replyEmail) : undefined,
       subject: `${SUBJECTS[lead.kind]}: ${who}`,
       text: formatLeadText(lead),
     }),
@@ -84,8 +91,9 @@ export async function deliverLead(lead: LeadRecord): Promise<"sent" | "stored"> 
   const channels: Array<Promise<void>> = [];
 
   if (RESEND_API_KEY) {
-    if (CONTACT_TO_EMAIL && CONTACT_FROM_EMAIL) {
-      channels.push(sendViaResend(lead, RESEND_API_KEY, CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL));
+    const recipient = CONTACT_TO_EMAIL || "hello@algomindsltd.com";
+    if (CONTACT_FROM_EMAIL) {
+      channels.push(sendViaResend(lead, RESEND_API_KEY, recipient, CONTACT_FROM_EMAIL));
     } else {
       channels.push(
         Promise.reject(new Error("RESEND_API_KEY requires CONTACT_TO_EMAIL and CONTACT_FROM_EMAIL"))

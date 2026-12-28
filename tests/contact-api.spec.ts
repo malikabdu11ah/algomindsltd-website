@@ -115,6 +115,36 @@ describe("POST /api/contact", () => {
     expect(savedLeads().map((l) => l.kind)).toEqual(["call", "blueprint"]);
   });
 
+  it("accepts Partner Program and Campus Ambassador applications", async () => {
+    const partnerRes = await post({
+      kind: "partner",
+      model: "Reseller",
+      firstName: "Sam",
+      lastName: "Taylor",
+      workEmail: "sam@agency.example",
+      company: "Taylor Digital",
+      countryMarket: "United Kingdom",
+      notes: "We advise UK Shopify Plus brands.",
+      consentProcess: true,
+    });
+    expect(partnerRes.status).toBe(200);
+
+    const campusRes = await post({
+      kind: "campus",
+      name: "Ayesha Khan",
+      email: "ayesha@nust.edu.pk",
+      whatsapp: "+923001234567",
+      university: "NUST",
+      city: "Islamabad",
+      degreeSemester: "BS CS 6th Semester",
+      linkedin: "https://www.linkedin.com/in/ayesha-khan",
+      experience: "Organized two campus hackathons and Shopify workshops.",
+      weeklyAvailability: "6-8 hours / week",
+    });
+    expect(campusRes.status).toBe(200);
+    expect(savedLeads().map((l) => l.kind)).toEqual(["partner", "campus"]);
+  });
+
   it("rejects malformed JSON and non-JSON content types cleanly", async () => {
     expect((await post("{broken")).status).toBe(400);
     expect((await post("[]")).status).toBe(400);

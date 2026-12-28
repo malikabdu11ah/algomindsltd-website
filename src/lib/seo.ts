@@ -39,6 +39,12 @@ export function resolveOgImage(path: string, explicitOgImage?: string): string {
   if (path === "/blogs/work" || path.startsWith("/blogs/work/")) return "/og/work.png";
   if (path === "/pages/contact") return "/og/contact.png";
   if (path === "/blogs/careers" || path.startsWith("/blogs/careers/")) return "/og/careers.png";
+  if (path === "/partners") return "/og/partners.png";
+  if (path === "/partners/reseller") return "/og/reseller.png";
+  if (path === "/partners/white-label") return "/og/white-label.png";
+  if (path === "/partners/referral") return "/og/referral.png";
+  if (path === "/partners/shopify-affiliate") return "/og/shopify-affiliate.png";
+  if (path === "/campus-ambassador") return "/og/campus-ambassador.png";
   return "/og/default.png";
 }
 

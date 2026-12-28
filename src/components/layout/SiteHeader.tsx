@@ -25,9 +25,10 @@ export function SiteHeader() {
   const { setA11yOpen } = useSite();
   const reduced = usePrefersReducedMotion();
   const [scrolled, setScrolled] = useState(false);
-  const [openMenu, setOpenMenu] = useState<"services" | "work" | null>(null);
+  const [openMenu, setOpenMenu] = useState<"services" | "work" | "partners" | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(true);
+  const [mobilePartnersOpen, setMobilePartnersOpen] = useState(false);
   const [mobileSpecialtiesOpen, setMobileSpecialtiesOpen] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const menuOpenedViaRef = useRef<"hover" | "click" | null>(null);
@@ -41,6 +42,9 @@ export function SiteHeader() {
     pathname === "/pages/b2b-wishlist-project-planner" ||
     pathname === "/pages/draft-order-invoices" ||
     pathname === "/pages/tile-paint-calculator" ||
+    pathname === "/partners" ||
+    pathname?.startsWith("/partners/") ||
+    pathname === "/campus-ambassador" ||
     pathname === "/blogs/work" ||
     pathname?.startsWith("/blogs/work/") ||
     pathname?.startsWith("/blogs/shopify/") ||
@@ -53,6 +57,15 @@ export function SiteHeader() {
 
   const ctaHref = pathname === "/blogs/careers" ? "/#book-a-call" : "#book-a-call";
 
+  const PARTNERS_DROPDOWN_LINKS = [
+    { label: "Partner Program", tag: "Four ways in", href: "/partners" },
+    { label: "Reseller Partner", tag: "Sell in region", href: "/partners/reseller" },
+    { label: "White-Label Delivery", tag: "Your brand", href: "/partners/white-label" },
+    { label: "Referral Partner", tag: "Finder's fee", href: "/partners/referral" },
+    { label: "App Affiliate (Shopify)", tag: "Recurring share", href: "/partners/shopify-affiliate" },
+    { label: "Campus Ambassador", tag: "Student network", href: "/campus-ambassador" },
+  ];
+
   const cancelHoverClose = () => {
     if (closeTimerRef.current !== undefined) {
       window.clearTimeout(closeTimerRef.current);
@@ -60,7 +73,7 @@ export function SiteHeader() {
     }
   };
 
-  const openMenuViaHover = (menu: "services" | "work") => {
+  const openMenuViaHover = (menu: "services" | "work" | "partners") => {
     cancelHoverClose();
     if (openMenu !== menu) {
       menuOpenedViaRef.current = "hover";
@@ -77,7 +90,7 @@ export function SiteHeader() {
     }, 140);
   };
 
-  const handleMenuButtonClick = (menu: "services" | "work") => {
+  const handleMenuButtonClick = (menu: "services" | "work" | "partners") => {
     cancelHoverClose();
     if (openMenu === menu && menuOpenedViaRef.current === "hover") {
       menuOpenedViaRef.current = "click";
@@ -174,10 +187,10 @@ export function SiteHeader() {
             </button>
           </div>
 
-          {/* Desktop Left Primary Navigation — exact live 4-item cadence: Services, Our Work, Pricing, Book a call */}
+          {/* Desktop Left Primary Navigation */}
           <div className="hidden md:flex items-center gap-6">
             <nav aria-label="Primary navigation">
-              <ul className="flex items-center gap-10 lg:gap-16 m-0 p-0 list-none">
+              <ul className="flex items-center gap-7 lg:gap-10 xl:gap-12 m-0 p-0 list-none">
                 <li
                   className="flex items-center relative"
                   onMouseEnter={() => openMenuViaHover("services")}
@@ -290,6 +303,69 @@ export function SiteHeader() {
                   >
                     Pricing
                   </Link>
+                </li>
+
+                <li
+                  className="flex items-center relative"
+                  onMouseEnter={() => openMenuViaHover("partners")}
+                  onMouseLeave={leaveHoverMenu}
+                >
+                  <button
+                    type="button"
+                    aria-expanded={openMenu === "partners"}
+                    aria-controls="desktop-partners-dropdown"
+                    onClick={() => handleMenuButtonClick("partners")}
+                    className="font-accent inline-flex items-center gap-1 min-h-[44px] text-[1.125rem] xl:text-[1.25rem] font-medium uppercase tracking-[-0.02em] leading-none text-current hover:opacity-60 transition-opacity cursor-pointer whitespace-nowrap"
+                  >
+                    <span>Partners</span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 14 14"
+                      fill="none"
+                      aria-hidden="true"
+                      className={`opacity-55 transition-transform duration-200 ${
+                        openMenu === "partners" ? "rotate-180 opacity-100" : ""
+                      }`}
+                    >
+                      <path
+                        d="M3.5 5.25L7 8.75L10.5 5.25"
+                        stroke="currentColor"
+                        strokeWidth="1.5"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
+                  </button>
+
+                  <AnimatePresence>
+                    {openMenu === "partners" && (
+                      <m.div
+                        id="desktop-partners-dropdown"
+                        initial={reduced ? false : { opacity: 0, y: 6 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={reduced ? { opacity: 0 } : { opacity: 0, y: 4 }}
+                        transition={{ duration: reduced ? 0 : 0.2, ease: EASE }}
+                        onMouseEnter={() => openMenuViaHover("partners")}
+                        onMouseLeave={leaveHoverMenu}
+                        className="absolute left-0 top-full pt-3 w-80 z-50"
+                      >
+                        <div className="bg-white text-[#071B47] border border-[#D8E2F0] shadow-[0_32px_48px_-24px_rgba(0,0,0,0.22)] p-3">
+                          {PARTNERS_DROPDOWN_LINKS.map((item) => (
+                            <Link
+                              key={item.href}
+                              href={item.href}
+                              onClick={() => setOpenMenu(null)}
+                              className="flex items-center justify-between min-h-[44px] px-3 py-2 border-b border-[#D8E2F0] last:border-b-0 text-[0.95rem] font-medium hover:pl-4 transition-all"
+                            >
+                              <span>{item.label}</span>
+                              <span className="text-xs text-[#516891]">{item.tag}</span>
+                            </Link>
+                          ))}
+                        </div>
+                      </m.div>
+                    )}
+                  </AnimatePresence>
                 </li>
               </ul>
             </nav>
@@ -601,6 +677,32 @@ export function SiteHeader() {
               >
                 AI Enablement
               </Link>
+              <div>
+                <button
+                  type="button"
+                  aria-expanded={mobilePartnersOpen}
+                  onClick={() => setMobilePartnersOpen((prev) => !prev)}
+                  className="w-full min-h-[44px] flex items-center justify-between font-accent text-2xl uppercase font-medium cursor-pointer"
+                >
+                  <span>Partners</span>
+                  <span>{mobilePartnersOpen ? "−" : "+"}</span>
+                </button>
+                {mobilePartnersOpen && (
+                  <div className="mt-2 divide-y divide-[#D8E2F0] border-t border-b border-[#D8E2F0]">
+                    {PARTNERS_DROPDOWN_LINKS.map((item) => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        className="flex items-center justify-between min-h-[44px] py-2 text-[1.0625rem] text-[#071B47]"
+                      >
+                        <span>{item.label}</span>
+                        <span className="text-xs text-[#516891]">{item.tag}</span>
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
             </div>
 
             <div className="pt-4 border-t border-[#D8E2F0] space-y-3">

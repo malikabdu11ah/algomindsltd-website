@@ -118,6 +118,90 @@ export const contactFormSchema = z.object({
 
 export type ContactFormValues = z.infer<typeof contactFormSchema>;
 
+export const PARTNER_MODEL_OPTIONS = [
+  "Reseller",
+  "White label delivery",
+  "Referral",
+  "App affiliate",
+  "Not sure yet",
+] as const;
+
+export const AFFILIATE_APP_OPTIONS = [
+  "B2B Onboarding & Wholesale",
+  "B2B Wishlist Project Planner",
+  "Draft Order Invoices & Quotes",
+  "Bonde Subscriptions & Bundles",
+] as const;
+
+export const AFFILIATE_AUDIENCE_OPTIONS = [
+  "Agency",
+  "Developer",
+  "Consultant",
+  "Content Creator / Influencer",
+  "Other",
+] as const;
+
+export const AFFILIATE_MERCHANT_RANGES = [
+  "1-10",
+  "11-50",
+  "51-200",
+  "200+",
+] as const;
+
+export const CAMPUS_AVAILABILITY_OPTIONS = [
+  "4-6 hours / week",
+  "6-8 hours / week",
+  "8-10 hours / week",
+  "10+ hours / week",
+] as const;
+
+export const partnerApplicationSchema = z.object({
+  model: z.enum(PARTNER_MODEL_OPTIONS, {
+    errorMap: () => ({ message: "Please choose a partnership model." }),
+  }),
+  firstName: z.string().trim().min(2, "Please enter your first name."),
+  lastName: z.string().trim().min(2, "Please enter your last name."),
+  workEmail: z.string().trim().email("Please enter a valid work email address."),
+  company: z.string().trim().min(2, "Please enter your company or agency name."),
+  countryMarket: z.string().trim().min(2, "Please enter your country or market.").optional(),
+  websiteOrLinkedin: z.string().trim().optional(),
+  interestedApps: z.array(z.string()).optional(),
+  audienceType: z.string().trim().optional(),
+  merchantsRange: z.string().trim().optional(),
+  notes: z.string().trim().optional(),
+  consentProcess: z.boolean().optional(),
+  consentComms: z.boolean().optional(),
+  companyWebsiteBotTrap: z.string().max(0, "Spam check failed.").optional(),
+});
+
+export type PartnerApplicationValues = z.infer<typeof partnerApplicationSchema>;
+
+export const campusAmbassadorSchema = z.object({
+  name: z.string().trim().min(2, "Please enter your full name."),
+  email: z.string().trim().email("Please enter a valid email address."),
+  whatsapp: z.string().trim().min(7, "Please enter a valid WhatsApp number."),
+  university: z.string().trim().min(2, "Please enter your university name."),
+  city: z.string().trim().min(2, "Please enter your city."),
+  degreeSemester: z.string().trim().min(2, "Please enter your degree and semester."),
+  linkedin: z
+    .string()
+    .trim()
+    .refine(
+      (val) => /^(https?:\/\/)?(www\.)?linkedin\.com\/.+/i.test(val),
+      "Enter a valid LinkedIn profile URL (e.g., https://linkedin.com/in/your-name)."
+    ),
+  experience: z
+    .string()
+    .trim()
+    .min(10, "Please summarize your experience or student society involvement."),
+  weeklyAvailability: z.enum(CAMPUS_AVAILABILITY_OPTIONS, {
+    errorMap: () => ({ message: "Please select your weekly availability." }),
+  }),
+  companyWebsiteBotTrap: z.string().max(0, "Spam check failed.").optional(),
+});
+
+export type CampusAmbassadorValues = z.infer<typeof campusAmbassadorSchema>;
+
 export function normalizeStoreDomain(raw: string): string | null {
   const cleaned = raw.trim().replace(/^https?:\/\//i, "").replace(/\/+$/, "");
   if (!/^([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(\/.*)?$/.test(cleaned)) {

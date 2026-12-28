@@ -70,6 +70,42 @@ export const ROUTE_SEO_META: Record<string, RouteSeoEntry> = {
       "Join AlgoMinds as a senior Shopify engineer, designer, or CRO strategist across our Sevenoaks UK and Islamabad hybrid studios. Apply directly online now.",
     ogImage: "/og/careers.png",
   },
+  "/partners": {
+    title: "Shopify Plus Partner Program — UK & Global | AlgoMinds",
+    description:
+      "Join the AlgoMinds Partner Program across reseller, white-label delivery, referral, and Shopify app affiliate models with clear commercial terms. Apply now.",
+    ogImage: "/og/partners.png",
+  },
+  "/partners/reseller": {
+    title: "Shopify Reseller Partner Program Worldwide | AlgoMinds",
+    description:
+      "Resell AlgoMinds Shopify Plus builds, CRO, and B2B apps in your region with protected deal registration, pre-sales support, and territory margin. Apply now.",
+    ogImage: "/og/reseller.png",
+  },
+  "/partners/white-label": {
+    title: "White-Label Shopify Development Agency Pods | AlgoMinds",
+    description:
+      "Scale your studio with invisible white-label Shopify Plus engineering pods under your mutual NDA, Slack, and repos with clean IP handover. Apply today now.",
+    ogImage: "/og/white-label.png",
+  },
+  "/partners/referral": {
+    title: "Shopify Referral Partner Program & Payouts | AlgoMinds",
+    description:
+      "Refer ecommerce brands needing senior Shopify Plus development to AlgoMinds with 12-month deal protection, zero quotas, and closed-deal fees. Refer today.",
+    ogImage: "/og/referral.png",
+  },
+  "/partners/shopify-affiliate": {
+    title: "Shopify App Affiliate Program & Commission | AlgoMinds",
+    description:
+      "Recommend AlgoMinds B2B Wholesale, Wishlist Planner, Draft Order Invoices, and Bonde Shopify apps to earn recurring revenue share with joint setup. Join now.",
+    ogImage: "/og/shopify-affiliate.png",
+  },
+  "/campus-ambassador": {
+    title: "Campus Ambassador Program — Student Network | AlgoMinds",
+    description:
+      "Join the AlgoMinds Campus Ambassador Program across Pakistan and UK universities to lead tech workshops, hackathons, and career mentorship. Apply online.",
+    ogImage: "/og/campus-ambassador.png",
+  },
   "/pages/reviews": {
     title: "Shopify Client Reviews & Testimonials UK | AlgoMinds",
     description:

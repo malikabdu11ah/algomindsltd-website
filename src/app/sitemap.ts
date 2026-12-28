@@ -75,6 +75,12 @@ const CURATED_ROUTE_DATES: Record<string, Date> = {
   "/blogs/shopify-application-development": isoDay(2026, 12, 16, 14),
   "/blogs/careers": isoDay(2026, 12, 21, 9),
   "/blogs/markets": isoDay(2026, 12, 14, 11),
+  "/partners": isoDay(2026, 12, 28, 12),
+  "/partners/reseller": isoDay(2026, 12, 28, 11),
+  "/partners/white-label": isoDay(2026, 12, 28, 10),
+  "/partners/referral": isoDay(2026, 12, 28, 9),
+  "/partners/shopify-affiliate": isoDay(2026, 12, 28, 8),
+  "/campus-ambassador": isoDay(2026, 12, 28, 14),
 };
 
 function getLastModifiedForRoute(route: string): Date {
@@ -141,6 +147,24 @@ function getImagesForRoute(route: string): string[] {
       if (card.revealType !== "video") candidates.push(card.revealSrc);
       if (card.revealPoster) candidates.push(card.revealPoster);
     }
+  } else if (route === "/partners") {
+    candidates.push(
+      "/images/live/all/Screenshot_2026-01-06_at_3.09.50_PM.png",
+      "/images/partners/b2b-onboarding-preview.png"
+    );
+  } else if (route === "/partners/shopify-affiliate") {
+    candidates.push(
+      "/images/partners/b2b-onboarding-preview.png",
+      "/images/live/all/ca-app-wishlist-tour.jpg",
+      "/images/live/all/ca-app-drafts-tour.jpg",
+      "/images/mockups/bonde-complete-growth-engine-app-for-shopify-desktop.webp"
+    );
+  } else if (route === "/campus-ambassador") {
+    candidates.push(
+      "/images/live/all/portfolio-loop-poster.jpg",
+      "/images/live/all/ca-apps-brand-hero-window.jpg",
+      "/images/live/all/Screenshot_2026-01-06_at_3.09.50_PM.png"
+    );
   } else {
     const study = CASE_STUDIES.find((c) => c.route === route);
     if (study) {
@@ -166,6 +190,8 @@ function getChangeFrequency(route: string): MetadataRoute.Sitemap[number]["chang
     route === "/collections/services" ||
     route === "/pages/pricing" ||
     route === "/pages/ai" ||
+    route === "/partners" ||
+    route === "/campus-ambassador" ||
     route === "/blogs/careers" ||
     route.startsWith("/blogs/careers/")
   ) {
@@ -181,12 +207,15 @@ function getPriority(route: string): number {
     route === "/pages/pricing" ||
     route === "/pages/ai" ||
     route === "/pages/contact" ||
+    route === "/partners" ||
+    route === "/campus-ambassador" ||
     route === "/blogs/work"
   ) {
     return 0.9;
   }
   if (
     route.startsWith("/products/") ||
+    route.startsWith("/partners/") ||
     route === "/pages/reviews" ||
     route === "/blogs/careers" ||
     route.startsWith("/blogs/careers/") ||

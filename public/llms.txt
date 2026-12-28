@@ -26,8 +26,10 @@
 - [Draft Order Invoices & Quotes](/pages/draft-order-invoices): Customer account invoice portal with PDF exports, quote requests, and reminders.
 - [Tile & Paint Calculator](/pages/tile-paint-calculator): Interactive square-foot-to-box and two-coat paint buy boxes with configurable cut overage and sample tracking.
 
-## Selected Client Work & Hiring
+## Selected Client Work, Programs & Hiring
 - [Case Studies & Portfolio](/blogs/work): Client engagements including [Zia Tile](/blogs/work/zia-tile), [BodyBio](/blogs/work/bodybio), [Cousins Maine Lobster](/blogs/work/cousins-maine-lobster), [Tillamook Country Smoker](/blogs/work/tillamook-country-smoker-jerky), [Portola Paints](/blogs/work/portola-paints), [Nature's Answer](/blogs/work/natures-answer-woocommerce-migration-to-shopify-plus-website), [Simms Fishing](/blogs/work/simms-fishing-shopify-plus-cro), and [OMRE](/blogs/work/omre-shopify-website-cro).
+- [Partner Program](/partners): [Reseller Partner](/partners/reseller), [White-Label Delivery](/partners/white-label), [Referral Partner](/partners/referral), and [Shopify App Affiliate](/partners/shopify-affiliate) tracks.
+- [Campus Ambassador Program](/campus-ambassador): University student network linking Pakistan & UK campuses with AlgoMinds engineering squads.
 - [Shopify Engineering Blog](/blogs/shopify): Implementation guides covering Shopify Plus, migrations, B2B wholesale, ERP connectors, and CRO.
 - [Open Careers](/blogs/careers) and [Contact & Project Brief](/pages/contact).
 
