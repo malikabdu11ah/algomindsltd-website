@@ -209,7 +209,7 @@ export function SiteFooter() {
                 </li>
                 <li className="pt-1 text-xs leading-relaxed text-white/65">
                   <strong className="text-white/90 font-medium block">
-                    Registered Office (Co. No. {SITE_CONFIG.companyNumber})
+                    Registered Office (UK)
                   </strong>
                   {SITE_CONFIG.locations.uk.address}, {SITE_CONFIG.locations.uk.cityStateZip}
                 </li>
@@ -283,7 +283,7 @@ export function SiteFooter() {
         {/* Bottom Legal Row */}
         <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-[#DBEAFE]/85">
           <span>
-            © 2026 {SITE_CONFIG.legalName} · Company No. {SITE_CONFIG.companyNumber}
+            © 2026 {SITE_CONFIG.legalName}
           </span>
           <Link href="/policies/privacy-policy" className="text-[#93C5FD] hover:text-white">
             Privacy policy
