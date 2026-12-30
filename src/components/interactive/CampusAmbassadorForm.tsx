@@ -352,9 +352,10 @@ export function CampusAmbassadorForm() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/brand/algominds-official-wordmark.png"
-                alt="AlgoMinds white lowercase italic wordmark"
+                alt="AlgoMinds campus ambassador form studio mark"
                 width={112}
                 height={24}
+                loading="lazy"
                 className="h-5 w-auto object-contain block"
               />
               <span className="text-xs font-mono-tech uppercase text-[#DBEAFE]">
@@ -366,7 +367,10 @@ export function CampusAmbassadorForm() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/live/work/portfolio-loop-poster.jpg"
-                alt="AlgoMinds campus workshop and product engineering showcase"
+                alt="AlgoMinds Pakistan university campus workshop and engineering preview"
+                width={980}
+                height={700}
+                loading="lazy"
                 className="w-full h-full object-cover block"
               />
             </div>

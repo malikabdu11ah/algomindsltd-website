@@ -485,9 +485,10 @@ export function PartnerApplicationForm({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/brand/algominds-official-wordmark.png"
-                alt="AlgoMinds white lowercase italic wordmark"
+                alt="AlgoMinds partner application studio header logo"
                 width={112}
                 height={24}
+                loading="lazy"
                 className="h-5 w-auto object-contain block"
               />
               <span className="text-xs font-mono-tech uppercase text-[#DBEAFE]">
@@ -499,7 +500,10 @@ export function PartnerApplicationForm({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/live/all/ca-apps-brand-hero-window.jpg"
-                alt="AlgoMinds partner engineering and digital strategy environment"
+                alt="AlgoMinds partner engineering and digital strategy workspace"
+                width={980}
+                height={700}
+                loading="lazy"
                 className="w-full h-full object-cover block"
               />
             </div>

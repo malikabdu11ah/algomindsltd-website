@@ -19,6 +19,14 @@ export function SiteFooter() {
               <ul className="flex flex-col gap-3 m-0 p-0 list-none text-[1rem]">
                 <li>
                   <Link
+                    href="/collections/services"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Shopify Development Services
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     href="/products/shopify-cro-agency"
                     className="text-[#EAF1FF] hover:text-white transition-colors"
                   >
@@ -49,6 +57,14 @@ export function SiteFooter() {
                     Migrate to Shopify
                   </Link>
                 </li>
+                <li>
+                  <Link
+                    href="/pages/ai"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    AI Agent Development UK
+                  </Link>
+                </li>
               </ul>
             </div>
 
@@ -57,10 +73,26 @@ export function SiteFooter() {
               <ul className="flex flex-col gap-3 m-0 p-0 list-none text-[1rem]">
                 <li>
                   <Link
-                    href="/pages/los-angeles-shopify-agency"
+                    href="/pages/pricing"
                     className="text-[#EAF1FF] hover:text-white transition-colors"
                   >
-                    Our Shopify Plus Studio
+                    Shopify Agency Pricing UK
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/pages/contact"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Hire Shopify Agency
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/blogs/work"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Shopify Case Studies
                   </Link>
                 </li>
                 <li>
@@ -68,7 +100,31 @@ export function SiteFooter() {
                     href="/pages/best-shopify-apps"
                     className="text-[#EAF1FF] hover:text-white transition-colors"
                   >
-                    Best B2B Shopify Apps
+                    Best Shopify Apps
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/collections/all"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Full Services &amp; Apps Catalog
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/blogs/shopify-application-development"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Custom Shopify App Studies
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/pages/reviews"
+                    className="text-[#EAF1FF] hover:text-white transition-colors"
+                  >
+                    Client Reviews
                   </Link>
                 </li>
                 <li>

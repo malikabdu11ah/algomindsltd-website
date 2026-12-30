@@ -33,7 +33,21 @@ export function normalizeBrandSpelling(input: string): string {
 export function resolveOgImage(path: string, explicitOgImage?: string): string {
   if (explicitOgImage) return explicitOgImage;
   if (path === "/") return "/og/home.png";
-  if (path === "/collections/services" || path.startsWith("/products/")) return "/og/services.png";
+  if (path === "/collections/services" || path === "/collections/all") return "/og/services.png";
+  if (path === "/products/shopify-fractional-teams") return "/og/service-fractional.png";
+  if (path === "/products/shopify-websites") return "/og/service-websites.png";
+  if (path === "/products/shopify-migration") return "/og/service-migration.png";
+  if (path === "/products/custom-shopify-applications") return "/og/service-apps.png";
+  if (path === "/products/shopify-cro-agency") return "/og/service-cro.png";
+  if (path.startsWith("/products/")) return "/og/services.png";
+  if (path === "/pages/best-shopify-apps") return "/og/best-shopify-apps.png";
+  if (path === "/pages/b2b-onboarding-wholesale") return "/og/b2b-wholesale-app.png";
+  if (path === "/pages/b2b-wishlist-project-planner") return "/og/wishlist-app.png";
+  if (path === "/pages/draft-order-invoices") return "/og/draft-order-invoice-app.png";
+  if (path === "/pages/tile-paint-calculator") return "/og/tile-calculator-app.png";
+  if (path === "/blogs/shopify-application-development/bonde-complete-growth-engine-app-for-shopify") {
+    return "/og/bonde-app.png";
+  }
   if (path === "/pages/pricing") return "/og/pricing.png";
   if (path === "/pages/ai") return "/og/ai.png";
   if (path === "/blogs/work" || path.startsWith("/blogs/work/")) return "/og/work.png";
@@ -168,7 +182,6 @@ export function buildOrganizationJsonLd() {
         image: `${SITE_CONFIG.url}/og/default.png`,
         email: SITE_CONFIG.email,
         telephone: SITE_CONFIG.phone,
-        taxID: SITE_CONFIG.companyNumber,
         description:
           "AlgoMinds is a Shopify Plus design, development, migration, CRO, custom application, and AI enablement agency operating across Sevenoaks (UK) and Islamabad.",
         address: [
@@ -229,7 +242,6 @@ export function buildOrganizationJsonLd() {
 export function buildServiceJsonLd({
   name,
   description,
-  priceUsd,
   path,
 }: {
   name: string;
@@ -251,16 +263,6 @@ export function buildServiceJsonLd({
       url: `${SITE_CONFIG.url}/`,
     },
     areaServed: "Worldwide",
-    ...(typeof priceUsd === "number" && priceUsd > 0
-      ? {
-          offers: {
-            "@type": "Offer",
-            price: String(priceUsd),
-            priceCurrency: "USD",
-            availability: "https://schema.org/InStock",
-          },
-        }
-      : {}),
   };
 }
 
@@ -277,6 +279,7 @@ export function buildSoftwareAppJsonLd({
   reviewCount?: number;
   path: string;
 }) {
+  const isFree = priceLabel.toLowerCase().includes("free");
   return {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -290,11 +293,15 @@ export function buildSoftwareAppJsonLd({
       "@id": `${SITE_CONFIG.url}/#organization`,
       name: BRAND_NAME,
     },
-    offers: {
-      "@type": "Offer",
-      price: priceLabel.toLowerCase().includes("free") ? "0" : "29.00",
-      priceCurrency: "USD",
-    },
+    ...(isFree
+      ? {
+          offers: {
+            "@type": "Offer",
+            price: "0",
+            priceCurrency: "USD",
+          },
+        }
+      : {}),
   };
 }
 
@@ -304,10 +311,10 @@ export function buildFaqJsonLd(faqs: FaqItem[]) {
     "@type": "FAQPage",
     mainEntity: faqs.map((item) => ({
       "@type": "Question",
-      name: item.question,
+      name: normalizeBrandSpelling(item.question),
       acceptedAnswer: {
         "@type": "Answer",
-        text: item.answer,
+        text: normalizeBrandSpelling(item.answer),
       },
     })),
   };
@@ -394,11 +401,14 @@ export function buildJobPostingJsonLd(role: CareerRoleItem) {
     "@context": "https://schema.org",
     "@type": "JobPosting",
     title: role.title,
-    description: [
-      role.summary,
-      "Responsibilities: " + role.responsibilities.join(" "),
-      "Qualifications: " + role.qualifications.join(" "),
-    ].join(" "),
+    description: normalizeBrandSpelling(
+      [
+        role.summary,
+        "Responsibilities: " + role.responsibilities.join(" "),
+        "Qualifications: " + role.qualifications.join(" "),
+      ].join(" ")
+    ),
+    ...(role.datePosted ? { datePosted: role.datePosted } : {}),
     employmentType: "FULL_TIME",
     url: `${SITE_CONFIG.url}${role.route}`,
     hiringOrganization: {

@@ -54,7 +54,7 @@ export default function PricingPage() {
       />
       {/* 1. Pricing Hero + Live Square-Corner Marquee */}
       <LiveMarqueeHero
-        title="Three ways to work with us."
+        title="Shopify Agency Pricing UK. Three ways to work."
         description="We work with established Shopify brands that need their website to perform at a higher level. Our model replaces fragmented execution with one accountable team - through conversion-focused rebuilds & migrations, fractional web ownership, and targeted sprints that unlock momentum."
         ctaLabel="Schedule a Call"
         ctaHref="#book-a-call"

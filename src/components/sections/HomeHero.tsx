@@ -7,7 +7,7 @@ import { StoreUrlReviewer } from "@/components/interactive/StoreUrlReviewer";
 import { AlgoMindsSquadOrb } from "@/components/sections/AlgoMindsSquadOrb";
 import { Reveal } from "@/components/ui/Reveal";
 
-const HEADLINE_LINES = ["We know Shopify.", "Your growth partner."];
+const HEADLINE_LINES = ["Shopify Agency London.", "Your growth partner."];
 
 export function HomeHero() {
   return (
@@ -31,9 +31,8 @@ export function HomeHero() {
 
             <div className="flex flex-col gap-6 w-full md:w-[448px]">
               <p className="text-[1rem] leading-[1.5] tracking-[-0.02em] text-[#1E335C]">
-                Algominds Ltd — Shopify Plus design and development agency across the UK and
-                Islamabad. Trusted for high-growth eCommerce strategic builds, CRO, and long-term
-                support.
+                AlgoMinds is a UK software and Shopify agency building custom Shopify Plus
+                storefronts, CRO programs, and AI-enabled commerce systems for ambitious brands.
               </p>
             </div>
 
@@ -53,17 +52,23 @@ export function HomeHero() {
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={card.image}
-                          alt={loopIdx === 1 ? "" : `${card.client} Shopify Plus project — ${card.tag}`}
-                          loading="eager"
-                          decoding="sync"
+                          alt={loopIdx === 1 ? "" : `${card.client} Shopify agency showcase — ${card.tag}`}
+                          aria-hidden={loopIdx === 1 ? "true" : undefined}
+                          width={640}
+                          height={480}
+                          loading={loopIdx === 1 ? "lazy" : "eager"}
+                          decoding={loopIdx === 1 ? "async" : "sync"}
                           className="ca-brand-card__bg"
                         />
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={card.logo}
-                          alt={loopIdx === 1 ? "" : `${card.client} brand logo`}
-                          loading="eager"
-                          decoding="sync"
+                          alt={loopIdx === 1 ? "" : `${card.client} ecommerce partner logo`}
+                          aria-hidden={loopIdx === 1 ? "true" : undefined}
+                          width={180}
+                          height={60}
+                          loading={loopIdx === 1 ? "lazy" : "eager"}
+                          decoding={loopIdx === 1 ? "async" : "sync"}
                           className="ca-brand-card__logo"
                         />
                       </div>
@@ -97,11 +102,11 @@ export function HomeHero() {
         <div className="ca-inner">
           <Reveal className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-4 md:gap-10 items-start mb-10 md:mb-16">
             <p className="ca-eyebrow text-[#0A3395] md:pt-2">
-              Shopify Agency Ecommerce Website Development
+              Shopify Agency &amp; Custom Software Engineering
             </p>
             <h2 className="ca-heading-2 text-[#071B47] md:indent-[8vw]">
-              Trusted by the largest brands for high converting websites. We employ strategies to
-              get the most out of your traffic and unlock scale.
+              Built for high-converting stores and measurable revenue scale. Every design, sprint,
+              and migration is engineered to turn traffic into customers.
             </h2>
           </Reveal>
 

@@ -9,7 +9,7 @@ import { SearchOverlay } from "@/components/layout/SearchOverlay";
 import { AccessibilityDrawer } from "@/components/layout/AccessibilityDrawer";
 import { CookieBanner } from "@/components/layout/CookieBanner";
 import { SITE_CONFIG } from "@/content/site";
-import { buildOrganizationJsonLd, buildPageMetadata } from "@/lib/seo";
+import { buildPageMetadata } from "@/lib/seo";
 import { getSeoForRoute } from "@/lib/seo-meta";
 
 const homeSeo = getSeoForRoute("/");
@@ -69,12 +69,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="min-h-screen flex flex-col bg-[#F8FBFF] text-[#071B47] antialiased">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(buildOrganizationJsonLd()),
-          }}
-        />
         <SiteProviders>
           <SiteHeader />
           <main id="main-content" className="flex-1">

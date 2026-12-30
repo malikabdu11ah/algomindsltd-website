@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import type { ShopifyAppItem } from "@/content/types";
 import { getLivePageSpec } from "@/content/live-editorial-registry";
-import { buildFaqJsonLd, buildSoftwareAppJsonLd } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildFaqJsonLd, buildSoftwareAppJsonLd } from "@/lib/seo";
 import { PillButton } from "@/components/ui/PillButton";
 import { LiveLeftFaqSection } from "@/components/sections/LiveSubpageBlocks";
 import { LiveEditorialBodyBlock } from "@/components/sections/LiveEditorialTemplates";
@@ -74,6 +74,18 @@ export function AppDetailView({
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(
+            buildBreadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Best Shopify Apps", path: "/pages/best-shopify-apps" },
+              { name: app.name, path: app.route },
+            ])
+          ),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
             buildSoftwareAppJsonLd({
               name: app.name,
               description: app.summary,
@@ -133,7 +145,9 @@ export function AppDetailView({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={resolvedTourImg}
-                alt={`${app.name} Shopify Admin and storefront tour preview`}
+                alt={`${app.name} Shopify Admin and storefront workflow preview`}
+                width={1200}
+                height={750}
                 className="w-full h-auto block"
               />
               <div className="px-5 py-3.5 bg-[#0C276B] border-t border-white/12 flex items-center justify-between text-xs font-mono-tech text-[#EAF1FF]">

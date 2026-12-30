@@ -36,8 +36,8 @@ export default function CareersPage() {
         />
       ))}
       <LivePageIntro
-        eyebrow="Our careers"
-        title="Join our team and help ambitious brands become household names"
+        eyebrow="AlgoMinds Careers"
+        title="Generative AI Engineer Jobs, Remote & Hybrid Roles"
         display
         isH1
       />

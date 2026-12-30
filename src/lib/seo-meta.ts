@@ -17,6 +17,18 @@ export const NOINDEX_LEGAL_ROUTES = new Set<string>([
   "/pages/privacy-policy-wholesale-goat-b2b-pricing-application",
 ]);
 
+export const NOINDEX_MARKET_DOORWAY_ROUTES = new Set<string>([
+  "/pages/los-angeles-shopify-agency",
+]);
+
+export function isNoIndexRoute(route: string): boolean {
+  return (
+    NOINDEX_LEGAL_ROUTES.has(route) ||
+    NOINDEX_MARKET_DOORWAY_ROUTES.has(route) ||
+    route.startsWith("/blogs/markets/shopify-plus-agency-")
+  );
+}
+
 export const DUPLICATE_REDIRECT_ROUTES: Record<string, string> = {
   "/blogs/shopify-experts": "/blogs/shopify",
   "/blogs/shopify/shopify-shell": "/blogs/shopify/shopify-shell-enterprise-storefront-architecture",
@@ -29,33 +41,33 @@ export const DUPLICATE_REDIRECT_ROUTES: Record<string, string> = {
 export const ROUTE_SEO_META: Record<string, RouteSeoEntry> = {
   // === CORE PAGES ===
   "/": {
-    title: "Shopify Agency in London — Design & Development | AlgoMinds",
+    title: "Shopify Agency London | AlgoMinds",
     description:
-      "AlgoMinds is a UK Shopify agency building custom Shopify Plus stores, SEO-safe migrations, CRO programs, and B2B apps. Book your strategy call now today.",
+      "AlgoMinds is a Shopify agency London brands trust for Shopify Plus builds, migrations, CRO programs, and AI software engineering. Book a call today.",
     ogImage: "/og/home.png",
   },
   "/collections/services": {
-    title: "Shopify Development Services UK | AlgoMinds",
+    title: "Shopify Development Services | AlgoMinds",
     description:
-      "Explore AlgoMinds Shopify development services in the UK: fractional teams, custom builds, migrations, CRO, and Shopify apps. Request your scope today.",
+      "Explore AlgoMinds Shopify development services: custom storefront builds, SEO-safe migrations, CRO, fractional teams, and custom apps. Scope a project.",
     ogImage: "/og/services.png",
   },
   "/pages/ai": {
-    title: "AI Agents for Ecommerce Brands | AlgoMinds",
+    title: "AI Agent Development Company UK | AlgoMinds",
     description:
-      "Deploy AI agents for ecommerce with AlgoMinds: unified business memory, continuous synthetic storefront QA, and dual-reviewed theme fixes. Book a demo.",
+      "Partner with an AI agent development company UK brands rely on for Business Brain memory, synthetic storefront QA, and self-healing fixes. Book demo.",
     ogImage: "/og/ai.png",
   },
   "/pages/pricing": {
-    title: "Shopify Agency Pricing UK — Builds & Plans | AlgoMinds",
+    title: "Shopify Agency Pricing UK | AlgoMinds",
     description:
-      "Compare AlgoMinds Shopify agency pricing across fractional retainers, custom storefront builds, and focused weekly sprints. Schedule your scoping call now.",
+      "Review transparent Shopify agency pricing UK models from AlgoMinds across fractional retainers, storefront builds, and focused weekly sprints. Book now.",
     ogImage: "/og/pricing.png",
   },
   "/pages/contact": {
-    title: "Contact Shopify Agency in London — Start | AlgoMinds",
+    title: "Hire Shopify Agency | AlgoMinds",
     description:
-      "Contact AlgoMinds in the UK and Islamabad to scope a Shopify Plus website build, migration, CRO roadmap, or custom app. Submit your brief or book a call.",
+      "Hire a Shopify agency for custom Shopify Plus builds, platform migrations, CRO programs, custom apps, or AI systems with AlgoMinds. Book your call now.",
     ogImage: "/og/contact.png",
   },
   "/blogs/work": {
@@ -65,87 +77,87 @@ export const ROUTE_SEO_META: Record<string, RouteSeoEntry> = {
     ogImage: "/og/work.png",
   },
   "/blogs/careers": {
-    title: "Shopify Developer & Design Careers UK Team | AlgoMinds",
+    title: "Generative AI Engineer Jobs Remote | AlgoMinds",
     description:
-      "Join AlgoMinds as a senior Shopify engineer, designer, or CRO strategist across our Sevenoaks UK and Islamabad hybrid studios. Apply directly online now.",
+      "Explore generative AI engineer jobs remote and Shopify engineering openings across our UK and Islamabad hybrid team at AlgoMinds. Apply directly online.",
     ogImage: "/og/careers.png",
   },
   "/partners": {
-    title: "Shopify Plus Partner Program — UK & Global | AlgoMinds",
+    title: "White Label Shopify Partner Program | AlgoMinds",
     description:
-      "Join the AlgoMinds Partner Program across reseller, white-label delivery, referral, and Shopify app affiliate models with clear commercial terms. Apply now.",
+      "Join the AlgoMinds white label Shopify partner program across white-label pods, reseller models, referrals, and Shopify app affiliates. Apply today.",
     ogImage: "/og/partners.png",
   },
   "/partners/reseller": {
-    title: "Shopify Reseller Partner Program Worldwide | AlgoMinds",
+    title: "Reseller Partner Program Software | AlgoMinds",
     description:
-      "Resell AlgoMinds Shopify Plus builds, CRO, and B2B apps in your region with protected deal registration, pre-sales support, and territory margin. Apply now.",
+      "Join the AlgoMinds reseller partner program software agencies use to sell Shopify Plus builds, CRO, and B2B apps with registered deal protection. Apply.",
     ogImage: "/og/reseller.png",
   },
   "/partners/white-label": {
-    title: "White-Label Shopify Development Agency Pods | AlgoMinds",
+    title: "White Label Shopify Development | AlgoMinds",
     description:
-      "Scale your studio with invisible white-label Shopify Plus engineering pods under your mutual NDA, Slack, and repos with clean IP handover. Apply today now.",
+      "Scale your studio with white label Shopify development pods under mutual NDA, Slack, and GitHub repositories with senior engineers at AlgoMinds. Apply.",
     ogImage: "/og/white-label.png",
   },
   "/partners/referral": {
-    title: "Shopify Referral Partner Program & Payouts | AlgoMinds",
+    title: "Referral Partner Program Agency | AlgoMinds",
     description:
-      "Refer ecommerce brands needing senior Shopify Plus development to AlgoMinds with 12-month deal protection, zero quotas, and closed-deal fees. Refer today.",
+      "Refer brands to the AlgoMinds referral partner program agency teams trust for 12-month deal protection and closed-deal fees with zero quotas. Refer now.",
     ogImage: "/og/referral.png",
   },
   "/partners/shopify-affiliate": {
-    title: "Shopify App Affiliate Program & Commission | AlgoMinds",
+    title: "Shopify Affiliate Partner Program | AlgoMinds",
     description:
-      "Recommend AlgoMinds B2B Wholesale, Wishlist Planner, Draft Order Invoices, and Bonde Shopify apps to earn recurring revenue share with joint setup. Join now.",
+      "Join the AlgoMinds Shopify affiliate partner track to earn recurring revenue share recommending Shopify Plus apps with joint client onboarding. Join now.",
     ogImage: "/og/shopify-affiliate.png",
   },
   "/campus-ambassador": {
-    title: "Campus Ambassador Program — Student Network | AlgoMinds",
+    title: "Campus Ambassador Program Pakistan | AlgoMinds",
     description:
-      "Join the AlgoMinds Campus Ambassador Program across Pakistan and UK universities to lead tech workshops, hackathons, and career mentorship. Apply online.",
+      "Join the AlgoMinds Campus Ambassador Program Pakistan network for university students connecting campuses with software engineers and mentors. Apply.",
     ogImage: "/og/campus-ambassador.png",
   },
   "/pages/reviews": {
     title: "Shopify Client Reviews & Testimonials UK | AlgoMinds",
     description:
-      "Read verified client feedback from BodyBio, Cousins Maine Lobster, Tillamook Country Smoker, Simms Fishing, and BSD Haus on working with AlgoMinds long term.",
+      "Read client feedback from BodyBio, Cousins Maine Lobster, Tillamook Country Smoker, Simms Fishing, and BSD Haus on working with AlgoMinds long term.",
     ogImage: "/og/work.png",
   },
   "/pages/best-shopify-apps": {
-    title: "Best B2B & Wholesale Shopify Apps UK Suite | AlgoMinds",
+    title: "Best Shopify Apps for B2B Stores | AlgoMinds",
     description:
-      "Explore AlgoMinds public Shopify apps built for wholesale onboarding, B2B wishlists, draft order invoices, subscriptions, and coverage math. Try them free.",
-    ogImage: "/og/services.png",
+      "Compare the best Shopify apps for wholesale onboarding, B2B project wishlists, draft order invoices, and tile coverage calculators from AlgoMinds. Try.",
+    ogImage: "/og/best-shopify-apps.png",
   },
   "/pages/b2b-onboarding-wholesale": {
-    title: "B2B Wholesale Onboarding Shopify App UK | AlgoMinds",
+    title: "Shopify B2B Wholesale App | AlgoMinds",
     description:
-      "Automate Shopify wholesale applications, resale certificate uploads, and one-click B2B company and net-terms provisioning with AlgoMinds. Install today.",
-    ogImage: "/og/services.png",
+      "Automate trade applications, resale certificate uploads, and one-click B2B company pricing using the AlgoMinds Shopify B2B wholesale app. Request setup.",
+    ogImage: "/og/b2b-wholesale-app.png",
   },
   "/pages/b2b-wishlist-project-planner": {
-    title: "B2B Wishlist & Project Planner Shopify App | AlgoMinds",
+    title: "Shopify Wishlist App for B2B | AlgoMinds",
     description:
-      "Let architects and trade buyers organize Shopify products by project room, share spec sheets, and send draft orders cleanly with AlgoMinds. View tour.",
-    ogImage: "/og/services.png",
+      "Give trade buyers a Shopify wishlist app organized by room with shareable spec links, PDF quotes, and draft order checkout via AlgoMinds. View features.",
+    ogImage: "/og/wishlist-app.png",
   },
   "/pages/draft-order-invoices": {
-    title: "Draft Order Invoices & Quotes Shopify App | AlgoMinds",
+    title: "Shopify Draft Order Invoice App | AlgoMinds",
     description:
-      "Turn Shopify draft orders into branded B2B PDF quotes, PO workflows, and self-serve Net-30 invoice payment portals with AlgoMinds. Explore features now.",
-    ogImage: "/og/services.png",
+      "Send branded PDF quotes, PO fields, and payment links with the AlgoMinds Shopify draft order invoice app for B2B merchants. See how workflows run now.",
+    ogImage: "/og/draft-order-invoice-app.png",
   },
   "/pages/tile-paint-calculator": {
-    title: "Tile & Paint Box Coverage Calculator App | AlgoMinds",
+    title: "Tile Calculator Shopify App | AlgoMinds",
     description:
-      "Convert room square footage and cut overage directly into exact tile boxes or two-coat paint gallons inside your Shopify buy box with AlgoMinds. Free.",
-    ogImage: "/og/services.png",
+      "Convert square footage and overage into exact tile boxes or two-coat paint cans with the AlgoMinds tile calculator Shopify app. Test calculator today.",
+    ogImage: "/og/tile-calculator-app.png",
   },
   "/collections/all": {
-    title: "Shopify Services & B2B Apps Catalog UK | AlgoMinds",
+    title: "Complete Shopify Services & Apps Catalog | AlgoMinds",
     description:
-      "Browse the full AlgoMinds catalog of Shopify Plus development services, CRO sprints, migrations, and public B2B Shopify apps. Compare plans and scope.",
+      "Browse the AlgoMinds directory of Shopify Plus development services, CRO sprints, migrations, and B2B Shopify apps. Compare plans and request scope.",
     ogImage: "/og/services.png",
   },
   "/blogs/shopify": {
@@ -155,61 +167,62 @@ export const ROUTE_SEO_META: Record<string, RouteSeoEntry> = {
     ogImage: "/og/default.png",
   },
   "/blogs/markets": {
-    title: "Global Shopify Agency Markets — UK & US | AlgoMinds",
+    title: "Global Shopify Markets Coverage UK & US | AlgoMinds",
     description:
-      "AlgoMinds supports UK, US, and global Shopify Plus ecommerce brands from Sevenoaks and Islamabad with senior theme builds, ERP sync, and CRO. Learn more.",
+      "AlgoMinds supports UK, US, and global Shopify Plus commerce brands with custom theme builds, ERP middleware, B2B portals, and CRO. Book strategy review.",
     ogImage: "/og/default.png",
   },
   "/blogs/shopify-application-development": {
-    title: "Custom Shopify App Development Studies UK | AlgoMinds",
+    title: "Custom Shopify App Case Studies UK | AlgoMinds",
     description:
       "See how AlgoMinds builds custom Shopify Functions, Checkout UI extensions, and ERP apps powering high-volume DTC and B2B stores. Explore cases right now.",
-    ogImage: "/og/services.png",
+    ogImage: "/og/service-apps.png",
   },
   "/blogs/shopify-application-development/health-supplements": {
-    title: "Supplement Shopify App & Quiz Systems UK | AlgoMinds",
+    title: "Shopify for Health Supplement Apps UK | AlgoMinds",
     description:
       "Discover how AlgoMinds builds practitioner portals, quiz discovery engines, and subscription retention apps for health supplement brands. Book a review.",
-    ogImage: "/og/services.png",
+    ogImage: "/og/service-apps.png",
     ogType: "article",
   },
   "/pages/los-angeles-shopify-agency": {
-    title: "Shopify Agency in London & Los Angeles | AlgoMinds",
+    title: "Shopify Plus Agency Los Angeles, CA | AlgoMinds",
     description:
       "Work directly with AlgoMinds senior Shopify Plus strategists, UI designers, and engineers serving UK and California DTC and B2B brands. Schedule a call.",
     ogImage: "/og/default.png",
+    noIndex: true,
   },
 
   // === SERVICES (/products/[slug]) ===
   "/products/shopify-fractional-teams": {
-    title: "Fractional Shopify Teams Agency UK & US | AlgoMinds",
+    title: "Fractional Shopify Teams Retainer | AlgoMinds",
     description:
       "Replace fragmented freelancers with an AlgoMinds senior Shopify Plus squad spanning strategy, design, dev, CRO, and ERP integration. Start your trial.",
-    ogImage: "/og/services.png",
+    ogImage: "/og/service-fractional.png",
   },
   "/products/shopify-websites": {
-    title: "Shopify Website Design & Build UK Studio | AlgoMinds",
+    title: "Custom Shopify Website Design & Build | AlgoMinds",
     description:
       "AlgoMinds designs and builds modular Shopify Plus storefronts engineered for customer trust, brand authority, and paid-traffic conversion. Scope yours.",
-    ogImage: "/og/services.png",
+    ogImage: "/og/service-websites.png",
   },
   "/products/shopify-migration": {
-    title: "Shopify Plus Migration Services UK Agency | AlgoMinds",
+    title: "Shopify Plus Migration Services | AlgoMinds",
     description:
       "Migrate from WooCommerce, Magento, BigCommerce, or Squarespace to Shopify Plus with strict 301 SEO preservation via AlgoMinds. Book strategy review now.",
-    ogImage: "/og/services.png",
+    ogImage: "/og/service-migration.png",
   },
   "/products/custom-shopify-applications": {
-    title: "Custom Shopify App Development UK Agency | AlgoMinds",
+    title: "Custom Shopify App Development | AlgoMinds",
     description:
       "Ship custom Shopify Functions, Polaris admin workflows, calculators, and NetSuite ERP bridges in weekly sprints with AlgoMinds. Scope your custom build.",
-    ogImage: "/og/services.png",
+    ogImage: "/og/service-apps.png",
   },
   "/products/shopify-cro-agency": {
-    title: "Shopify CRO Agency UK — Split Testing Lab | AlgoMinds",
+    title: "Shopify CRO Agency & A/B Testing | AlgoMinds",
     description:
       "Lift conversion rate and average order value with structured A/B testing, PDP design, and funnel analytics from AlgoMinds. Claim your free test audit.",
-    ogImage: "/og/services.png",
+    ogImage: "/og/service-cro.png",
   },
 
   // === CAREERS (/blogs/careers/[slug]) ===
@@ -240,37 +253,37 @@ export const ROUTE_SEO_META: Record<string, RouteSeoEntry> = {
 
   // === VERTICAL HUBS & WORK CASE STUDIES (/blogs/work/[slug]) ===
   "/blogs/work/shopify-websites-for-tile-paint-brands": {
-    title: "Shopify Agency for Tile & Paint Brands UK | AlgoMinds",
+    title: "Shopify for Tile & Paint Brands | AlgoMinds",
     description:
       "Build Shopify stores for tile and paint brands with square-foot box calculators, trade portals, sample workflows, and LTL freight from AlgoMinds. View.",
     ogImage: "/og/work.png",
   },
   "/blogs/work/supplement-health-product-shopify-websites": {
-    title: "Shopify Agency for Supplement Brands UK | AlgoMinds",
+    title: "Shopify for Supplement Brands | AlgoMinds",
     description:
       "Launch high-converting health supplement storefronts on Shopify Plus featuring compliant PDPs, two-click subscriptions, and guided quizzes by AlgoMinds.",
     ogImage: "/og/work.png",
   },
   "/blogs/work/shopify-agency-for-cpg-and-food-brands": {
-    title: "Shopify Agency for Food & CPG Brands UK | AlgoMinds",
+    title: "Shopify for Food & CPG Brands | AlgoMinds",
     description:
       "Scale perishable cold-chain shipping calendars, mix-and-match build-a-box bundles, and retail locators on Shopify Plus with AlgoMinds. Explore our work.",
     ogImage: "/og/work.png",
   },
   "/blogs/work/franchise-web-design-for-food-brands": {
-    title: "Food Franchise Web Design on Shopify Plus | AlgoMinds",
+    title: "Shopify for Food Franchises | AlgoMinds",
     description:
       "Unify multi-market truck schedules, local catering leads, and nationwide cold-chain shipping in one Shopify Plus franchise hub with AlgoMinds builds now.",
     ogImage: "/og/work.png",
   },
   "/blogs/work/shopify-websites-for-automotive-brands": {
-    title: "Shopify Agency for Automotive Parts UK | AlgoMinds",
+    title: "Shopify for Automotive Brands | AlgoMinds",
     description:
       "Power 100k+ YMM vehicle fitment catalogs, multi-warehouse NetSuite inventory sync, and dealer wholesale portals on Shopify Plus with AlgoMinds studio.",
     ogImage: "/og/work.png",
   },
   "/blogs/work/shopify-agency-for-b2b-wholesale-brands": {
-    title: "Shopify B2B & Wholesale Agency UK & Global | AlgoMinds",
+    title: "Shopify for B2B Wholesale Brands | AlgoMinds",
     description:
       "Architect Shopify Plus B2B catalogs, resale certificate onboarding, Net-30 invoices, and ERP order syncs with AlgoMinds. Explore B2B systems right now.",
     ogImage: "/og/work.png",
@@ -468,7 +481,7 @@ export const ROUTE_SEO_META: Record<string, RouteSeoEntry> = {
     title: "Bonde Subscriptions & Bundles App Study | AlgoMinds",
     description:
       "Discover how AlgoMinds built Bonde natively on Shopify Subscription Contracts for zero transaction fees and Mix-and-Match Build-A-Box packs right now.",
-    ogImage: "/og/services.png",
+    ogImage: "/og/bonde-app.png",
     ogType: "article",
   },
 
@@ -792,6 +805,7 @@ export function getCityMarketSeo(city: string, state: string, stateAbbr: string)
     title,
     description: matched,
     ogImage: "/og/default.png",
+    noIndex: true,
   };
 }
 
@@ -807,6 +821,6 @@ export function getSeoForRoute(
       fallback?.description ||
       "AlgoMinds is a Shopify Plus engineering, CRO, migration, and AI enablement agency operating across Sevenoaks UK and Islamabad. Book a call today.",
     ogType: fallback?.ogType,
-    noIndex: NOINDEX_LEGAL_ROUTES.has(path) || path in DUPLICATE_REDIRECT_ROUTES,
+    noIndex: isNoIndexRoute(path) || path in DUPLICATE_REDIRECT_ROUTES,
   };
 }

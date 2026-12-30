@@ -9,6 +9,7 @@ const RAW_CAREERS: CareerRoleItem[] = [
     location: "Sevenoaks (UK) or Islamabad (Hybrid)",
     type: "Full-time · Senior",
     department: "Client Strategy & CRO",
+    datePosted: "2026-12-20",
     summary:
       "Own day-to-day strategy, CRO test hypotheses, roadmap prioritization, and client communication across a focused roster of high-growth Shopify Plus brands scaling from $5M to $100M+.",
     responsibilities: [
@@ -31,6 +32,7 @@ const RAW_CAREERS: CareerRoleItem[] = [
     location: "Sevenoaks (UK) or Islamabad (Hybrid)",
     type: "Full-time · Senior",
     department: "Engineering & Applications",
+    datePosted: "2026-12-17",
     summary:
       "Architect fast Online Store 2.0 / Horizon modular themes, Checkout UI Extensions, Shopify Functions, and TypeScript middleware connecting NetSuite, Dynamics 365, and bespoke calculators.",
     responsibilities: [
@@ -52,6 +54,7 @@ const RAW_CAREERS: CareerRoleItem[] = [
     location: "Islamabad (F-7 Markaz Studio Hybrid)",
     type: "Full-time · Senior",
     department: "Design & Art Direction",
+    datePosted: "2026-12-14",
     summary:
       "Craft showroom-grade editorial eCommerce design systems in Figma that pair brand storytelling with razor-sharp buying journeys for home renovation, supplement, and automotive leaders.",
     responsibilities: [
@@ -73,6 +76,7 @@ const RAW_CAREERS: CareerRoleItem[] = [
     location: "Sevenoaks (UK) or Islamabad (Hybrid)",
     type: "Full-time · Senior",
     department: "Design & Implementation",
+    datePosted: "2026-12-11",
     summary:
       "Algominds partners with established Shopify Plus brands across supplements, home renovation, and enterprise B2B to design and ship high-converting custom websites and modular CRO enhancements.",
     responsibilities: [

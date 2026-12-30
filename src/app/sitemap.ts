@@ -14,7 +14,7 @@ import {
 } from "@/content";
 import { EXTRA_WORK_GRID_CARDS, LIVE_WORK_GRID_CARDS } from "@/content/live-media";
 import { resolveOgImage } from "@/lib/seo";
-import { DUPLICATE_REDIRECT_ROUTES, NOINDEX_LEGAL_ROUTES } from "@/lib/seo-meta";
+import { DUPLICATE_REDIRECT_ROUTES, isNoIndexRoute } from "@/lib/seo-meta";
 
 const CANONICAL_BASE = "https://www.algomindsltd.com";
 
@@ -233,7 +233,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const seen = new Set<string>();
 
   for (const route of STATIC_ROUTES) {
-    if (NOINDEX_LEGAL_ROUTES.has(route)) continue;
+    if (isNoIndexRoute(route)) continue;
     if (route in DUPLICATE_REDIRECT_ROUTES) continue;
     if (seen.has(route)) continue;
     seen.add(route);

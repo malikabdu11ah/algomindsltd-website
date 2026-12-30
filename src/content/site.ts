@@ -43,7 +43,7 @@ export const SITE_CONFIG = {
   social: {
     instagram: "https://www.instagram.com/algomindsltd/",
     youtube: "https://www.youtube.com/@algomindsltd",
-    linkedin: "https://www.linkedin.com/company/algomindsltd/",
+    linkedin: "https://www.linkedin.com/company/algomindslimited/",
   },
   portals: {
     clientPortal: "https://projects.algomindsltd.com/portal",

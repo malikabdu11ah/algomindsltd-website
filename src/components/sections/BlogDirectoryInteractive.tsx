@@ -186,6 +186,22 @@ export function BlogDirectoryInteractive({
             </div>
           )}
         </nav>
+
+        <div className="mt-12 pt-8 border-t border-[#D8E2F0]">
+          <h3 className="ca-eyebrow text-[#0A3395] mb-5 m-0">Complete Article Directory</h3>
+          <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3 m-0 p-0 list-none text-sm">
+            {posts.map((item) => (
+              <li key={`archive-${item.slug}`}>
+                <Link
+                  href={item.route}
+                  className="text-[#1E335C] hover:text-[#0A3395] hover:underline underline-offset-4"
+                >
+                  {item.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

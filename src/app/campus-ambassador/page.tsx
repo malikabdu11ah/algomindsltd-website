@@ -105,7 +105,7 @@ export default function CampusAmbassadorPage() {
             <div className="lg:col-span-7 space-y-6">
               <p className="ca-eyebrow text-[#93C5FD] m-0">AlgoMinds Campus Network</p>
               <h1 className="ca-heading-1 text-white m-0">
-                Campus Ambassador Program. Built for Future Builders.
+                Campus Ambassador Program Pakistan &amp; UK Network.
               </h1>
             </div>
 

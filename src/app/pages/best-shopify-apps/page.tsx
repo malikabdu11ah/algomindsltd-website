@@ -2,7 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SHOPIFY_APPS } from "@/content/apps";
-import { buildPageMetadata, buildSoftwareAppJsonLd } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildPageMetadata, buildSoftwareAppJsonLd } from "@/lib/seo";
 import { getSeoForRoute } from "@/lib/seo-meta";
 import { PillButton } from "@/components/ui/PillButton";
 import { LiveLeftFaqSection } from "@/components/sections/LiveSubpageBlocks";
@@ -40,6 +40,17 @@ const TOUR_CARDS = [
 export default function BestShopifyAppsHubPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Best Shopify Apps", path: "/pages/best-shopify-apps" },
+            ])
+          ),
+        }}
+      />
       {SHOPIFY_APPS.map((app) => (
         <script
           key={app.slug}
@@ -63,7 +74,7 @@ export default function BestShopifyAppsHubPage() {
           <div className="lg:col-span-7 space-y-6">
             <p className="ca-eyebrow text-[#93C5FD]">5.0 ★ Algominds App Studio</p>
             <h1 className="text-[clamp(2.5rem,5vw,4.5rem)] leading-[1.02] tracking-[-0.03em] text-white m-0">
-              The best B2B &amp; wholesale apps for Shopify stores.
+              The best Shopify apps for B2B &amp; wholesale stores.
             </h1>
             <p className="text-[1.125rem] leading-[1.5] text-[#E2ECFF] max-w-[54ch] m-0">
               Four apps, one trade workflow — built inside multi-year Shopify Plus engagements
@@ -84,7 +95,9 @@ export default function BestShopifyAppsHubPage() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/live/all/ca-apps-brand-via-motif.jpg"
-                alt="AlgoMinds Shopify Plus B2B application suite hero showcase"
+                alt="Best Shopify apps for B2B and wholesale storefronts showcase"
+                width={1200}
+                height={750}
                 className="w-full h-full object-cover"
               />
             </div>

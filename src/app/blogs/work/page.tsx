@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { buildPageMetadata } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 import { getSeoForRoute } from "@/lib/seo-meta";
 import { CASE_STUDIES } from "@/content/case-studies";
 import { VERTICAL_HUBS } from "@/content/verticals";
@@ -21,6 +21,17 @@ export const metadata: Metadata = buildPageMetadata({
 export default function WorkDirectoryPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Shopify Case Studies", path: "/blogs/work" },
+            ])
+          ),
+        }}
+      />
       <LivePageIntro
         eyebrow="Shopify services"
         dark
@@ -61,6 +72,12 @@ export default function WorkDirectoryPage() {
                 {hub.shortLabel}
               </Link>
             ))}
+            <Link
+              href="/blogs/work/shopify-agency-for-b2b-wholesale-brands"
+              className="inline-flex items-center min-h-[40px] px-4 rounded-full border border-[#C5D4EB] text-[0.875rem] tracking-[-0.015em] text-[#071B47] hover:bg-[#0A3395] hover:text-white transition-colors"
+            >
+              B2B &amp; Wholesale
+            </Link>
           </nav>
         </div>
       </section>

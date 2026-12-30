@@ -6,9 +6,10 @@ export function AlgoMindsSealBadge({ label }: { label: string }) {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src="/images/brand/algominds-official-wordmark.png"
-        alt="AlgoMinds white lowercase italic wordmark"
+        alt={`AlgoMinds ${label} badge wordmark`}
         width={112}
         height={24}
+        loading="lazy"
         className="h-4 w-auto object-contain block"
       />
       <span className="h-3.5 w-[1px] bg-white/30" aria-hidden="true" />
@@ -26,7 +27,7 @@ export function PartnerOverviewHeroVisual() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/brand/algominds-official-wordmark.png"
-          alt="AlgoMinds white lowercase italic wordmark"
+          alt="AlgoMinds Partner Ecosystem portal header mark"
           width={112}
           height={24}
           className="h-4 w-auto object-contain block"
@@ -41,7 +42,9 @@ export function PartnerOverviewHeroVisual() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/live/all/Screenshot_2026-01-06_at_3.09.50_PM.png"
-            alt="AlgoMinds enterprise commerce design and architecture studio showcase"
+            alt="AlgoMinds white label Shopify partner program studio showcase"
+            width={1120}
+            height={770}
             className="w-full h-full object-cover block"
           />
         </div>
@@ -85,7 +88,7 @@ export function PartnerTrackHeroVisual({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/brand/algominds-official-wordmark.png"
-            alt="AlgoMinds white lowercase italic wordmark"
+            alt="AlgoMinds Reseller Partner track header wordmark"
             width={108}
             height={22}
             className="h-4 w-auto object-contain block"
@@ -99,7 +102,9 @@ export function PartnerTrackHeroVisual({
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/live/all/ca-apps-brand-hero-window.jpg"
-              alt="AlgoMinds commercial partner workspace showcase"
+              alt="AlgoMinds reseller partner program software delivery workspace"
+              width={1120}
+              height={770}
               className="w-full h-full object-cover block"
             />
           </div>
@@ -129,7 +134,7 @@ export function PartnerTrackHeroVisual({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/brand/algominds-official-wordmark.png"
-            alt="AlgoMinds white lowercase italic wordmark"
+            alt="AlgoMinds White-Label Delivery track header wordmark"
             width={108}
             height={22}
             className="h-4 w-auto object-contain block"
@@ -143,7 +148,9 @@ export function PartnerTrackHeroVisual({
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/live/all/ZIA-Homepage-Full_6f8cf8a3-03ff-449c-a1de-c2955bdf4a55.jpg"
-              alt="Shopify Plus custom theme delivered cleanly under agency white-label NDA"
+              alt="White label Shopify development theme engineered cleanly under NDA"
+              width={1120}
+              height={700}
               className="w-full h-full object-cover object-top block"
             />
           </div>
@@ -174,7 +181,7 @@ export function PartnerTrackHeroVisual({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/brand/algominds-official-wordmark.png"
-            alt="AlgoMinds white lowercase italic wordmark"
+            alt="AlgoMinds Referral Partner track header wordmark"
             width={108}
             height={22}
             className="h-4 w-auto object-contain block"
@@ -212,7 +219,7 @@ export function PartnerTrackHeroVisual({
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/brand/algominds-official-wordmark.png"
-          alt="AlgoMinds white lowercase italic wordmark"
+          alt="AlgoMinds Shopify Affiliate header wordmark"
           width={108}
           height={22}
           className="h-4 w-auto object-contain block"
@@ -226,7 +233,9 @@ export function PartnerTrackHeroVisual({
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/partners/b2b-onboarding-preview.png"
-            alt="AlgoMinds B2B Onboarding & Wholesale Shopify app interface showcase"
+            alt="Shopify affiliate partner recurring B2B app commission showcase"
+            width={1120}
+            height={700}
             className="w-full h-full object-cover object-top block"
           />
         </div>
@@ -258,7 +267,7 @@ export function CampusHeroVisual() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/brand/algominds-official-wordmark.png"
-          alt="AlgoMinds white lowercase italic wordmark"
+          alt="AlgoMinds Campus Ambassador Pakistan header logo"
           width={112}
           height={24}
           className="h-4 w-auto object-contain block"
@@ -273,7 +282,9 @@ export function CampusHeroVisual() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/live/work/portfolio-loop-poster.jpg"
-            alt="Student developer and UI/UX storefront engineering showcase built with AlgoMinds"
+            alt="Campus ambassador program Pakistan university workshop and developer showcase"
+            width={1120}
+            height={770}
             className="w-full h-full object-cover block"
           />
         </div>
@@ -316,9 +327,10 @@ export function CampusChapterMapGraphic() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/brand/algominds-official-wordmark.png"
-          alt="AlgoMinds white lowercase italic wordmark"
+          alt="AlgoMinds Pakistan and UK campus map badge"
           width={108}
           height={22}
+          loading="lazy"
           className="h-4 w-auto object-contain block"
         />
         <span className="text-xs font-mono-tech uppercase tracking-[0.06em] text-[#DBEAFE]">

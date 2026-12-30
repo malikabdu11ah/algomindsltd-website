@@ -99,17 +99,23 @@ export function LiveMarqueeHero({
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={card.image}
-                        alt={loopIdx === 1 ? "" : `${card.client} Shopify storefront preview — ${card.tag}`}
-                        loading="eager"
-                        decoding="sync"
+                        alt={loopIdx === 1 ? "" : `${card.client} Shopify storefront showcase — ${card.tag}`}
+                        aria-hidden={loopIdx === 1 ? "true" : undefined}
+                        width={640}
+                        height={480}
+                        loading={loopIdx === 1 ? "lazy" : "eager"}
+                        decoding={loopIdx === 1 ? "async" : "sync"}
                         className="ca-brand-card__bg"
                       />
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={card.logo}
-                        alt={loopIdx === 1 ? "" : `${card.client} brand logo`}
-                        loading="eager"
-                        decoding="sync"
+                        alt={loopIdx === 1 ? "" : `${card.client} ecommerce partner logo`}
+                        aria-hidden={loopIdx === 1 ? "true" : undefined}
+                        width={180}
+                        height={60}
+                        loading={loopIdx === 1 ? "lazy" : "eager"}
+                        decoding={loopIdx === 1 ? "async" : "sync"}
                         className="ca-brand-card__logo"
                       />
                     </div>
@@ -266,9 +272,9 @@ export function LiveWorkStaggeredGrid({
       className={`${dark ? "bg-[#071E54] text-white" : "bg-white text-[#071B47]"} py-12 md:py-[72px]`}
     >
       <div className="ca-inner">
-        <p className={`ca-eyebrow m-0 mb-10 pb-6 border-b ${hairline} ${dark ? "text-[#93C5FD]" : "text-[#475E88]"}`}>
+        <h2 className={`ca-eyebrow m-0 mb-10 pb-6 border-b ${hairline} ${dark ? "text-[#93C5FD]" : "text-[#475E88]"}`}>
           {eyebrow}
-        </p>
+        </h2>
 
         <div
           className={`grid grid-cols-1 md:grid-cols-2 gap-10 ${
@@ -294,8 +300,10 @@ export function LiveWorkStaggeredGrid({
                   <img
                     src={card.backdropImage}
                     alt={`${card.name} backdrop preview`}
-                    loading="eager"
-                    decoding="sync"
+                    width={676}
+                    height={600}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover block"
                   />
                 </div>
@@ -324,6 +332,10 @@ export function LiveWorkStaggeredGrid({
                       <img
                         src={card.revealSrc}
                         alt={`${card.name} live desktop storefront`}
+                        width={600}
+                        height={750}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover ca-work-scroll-img block"
                       />
                     </div>
@@ -515,9 +527,9 @@ export function LivePartnerClientsSection({
             compactIntro ? "mb-8" : "mb-12 md:mb-20"
           }`}
         >
-          <p className={`ca-eyebrow lg:col-span-4 lg:pt-1.5 m-0 ${dark ? "text-[#93C5FD]" : "text-[#475E88]"}`}>
+          <h2 className={`ca-eyebrow lg:col-span-4 lg:pt-1.5 m-0 ${dark ? "text-[#93C5FD]" : "text-[#475E88]"}`}>
             {eyebrow}
-          </p>
+          </h2>
           <div className="lg:col-span-8 flex flex-col items-start gap-6">
             <div
               className={`w-full text-[2rem] md:text-[3rem] leading-[1.1] tracking-[-0.03em] md:indent-[1.78em] ${
@@ -591,7 +603,11 @@ export function LivePartnerClientsSection({
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={client.backdropImage}
-                    alt={`${client.name} partner backdrop`}
+                    alt={`${client.name} partner showcase backdrop`}
+                    width={800}
+                    height={700}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover block"
                   />
                 </div>
@@ -618,6 +634,10 @@ export function LivePartnerClientsSection({
                       <img
                         src={client.revealSrc}
                         alt={`${client.name} product detail page preview`}
+                        width={600}
+                        height={720}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover ca-work-scroll-img block"
                       />
                     </div>

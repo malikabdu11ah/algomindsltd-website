@@ -53,7 +53,7 @@ export default function ResellerPartnerPage() {
         track="reseller"
         breadcrumbLabel="Reseller Partner"
         eyebrow="Reseller Partner"
-        title="Sell AlgoMinds in your market. Keep the client."
+        title="Reseller Partner Program Software & Shopify Plus."
         description="Territory margin, 12-month deal registration, and pre-sales Shopify Plus architects on your calls. You hold the contract; we price, scope, and deliver behind you."
         primaryCtaLabel="Apply as a reseller"
       />

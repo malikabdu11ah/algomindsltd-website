@@ -113,8 +113,8 @@ export function ContactQualificationForm() {
           {/* Live `.ca-contact__head` */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start mb-14 md:mb-16">
             <h1 className="lg:col-span-8 text-[2rem] md:text-[3rem] leading-[1.1] tracking-[-0.03em] text-[#BFDBFE] max-w-[920px] m-0">
-              <strong className="font-normal text-white">Let&apos;s talk.</strong> We diagnose
-              before we prescribe.
+              <strong className="font-normal text-white">Hire a Shopify agency.</strong> We
+              diagnose before we prescribe.
             </h1>
             <p className="ca-eyebrow lg:col-span-4 lg:pt-1.5 lg:text-right text-[#EAF1FF] order-first lg:order-none m-0">
               A senior leader reads every inquiry

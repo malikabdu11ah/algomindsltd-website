@@ -52,7 +52,7 @@ export default function WhiteLabelPartnerPage() {
         track="white-label"
         breadcrumbLabel="White Label Delivery"
         eyebrow="White Label Delivery"
-        title="Your brand on the proposal. Our engineers behind it."
+        title="White Label Shopify Development Behind Your Brand."
         description="Sell as your own studio and deliver with our senior Shopify Plus team. Your NDA, your tools, your process—completely invisible in everything your client sees."
         primaryCtaLabel="Apply for white-label delivery"
       />

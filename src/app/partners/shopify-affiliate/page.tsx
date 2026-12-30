@@ -50,7 +50,7 @@ export default function ShopifyAffiliatePartnerPage() {
         track="shopify-affiliate"
         breadcrumbLabel="App Affiliate"
         eyebrow="Shopify App Affiliate"
-        title="Install Shopify apps. Earn recurring revenue."
+        title="Shopify Affiliate Partner for Recurring App Revenue."
         description="Recommend AlgoMinds Shopify apps across your client stores and earn recurring commission for as long as merchants stay subscribed. Transparent terms, no exclusivity, zero quotas."
         bullets={AFFILIATE_HERO_BULLETS}
         primaryCtaLabel="Apply as an affiliate"

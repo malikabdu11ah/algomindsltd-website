@@ -138,6 +138,7 @@ export const careerRoleSchema = z.object({
   location: z.string(),
   type: z.string(),
   department: z.string(),
+  datePosted: z.string().optional(),
   summary: z.string(),
   responsibilities: z.array(z.string()),
   qualifications: z.array(z.string()),

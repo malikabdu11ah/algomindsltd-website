@@ -490,7 +490,7 @@ export function AiEnablementExperience() {
             <p className="ca-eyebrow text-[#93C5FD]">
               AI business intelligence and consulting for eCommerce brands
             </p>
-            <h1 className="ca-heading-1 text-white">A Brain for your business.</h1>
+            <h1 className="ca-heading-1 text-white">AI Agent Development Company UK.</h1>
             <p className="ca-lead text-[#E2ECFF] max-w-[44ch]">
               One memory for everything your team, your store, your code and your marketing
               platforms know. An all-knowing AI for your business.

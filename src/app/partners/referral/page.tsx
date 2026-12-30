@@ -50,7 +50,7 @@ export default function ReferralPartnerPage() {
         track="referral"
         breadcrumbLabel="Referral Partner"
         eyebrow="Referral Partner"
-        title="Make the introduction. Get paid on closed business."
+        title="Referral Partner Program for Agencies & Consultants."
         description="Send the introduction and stay as involved as you like. No certification, no quota, no exclusivity—just a clear fee on closed engagements and trailing share as accounts grow."
         primaryCtaLabel="Refer a client"
       />

@@ -189,6 +189,10 @@ export function FeaturedWorkSection() {
                     <img
                       src={row.defaultImage}
                       alt={row.defaultAlt}
+                      width={800}
+                      height={700}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover block"
                     />
                   </div>
@@ -221,6 +225,10 @@ export function FeaturedWorkSection() {
                         <img
                           src={row.revealMedia}
                           alt={`${row.name} desktop Shopify storefront design`}
+                          width={600}
+                          height={750}
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-cover ca-work-scroll-img block"
                         />
                       </div>

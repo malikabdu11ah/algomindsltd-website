@@ -10,7 +10,7 @@ import {
   MIGRATION_MARQUEE_CARDS,
 } from "@/content/live-media";
 import type { FaqItem } from "@/content/types";
-import { buildFaqJsonLd, buildPageMetadata, buildServiceJsonLd } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildFaqJsonLd, buildPageMetadata, buildServiceJsonLd } from "@/lib/seo";
 import { getSeoForRoute } from "@/lib/seo-meta";
 import {
   LiveBuildSpectrumSection,
@@ -471,9 +471,14 @@ export default async function ProductServiceDetailPage({
   const jsonLd = buildServiceJsonLd({
     name: service.title,
     description: service.description,
-    priceUsd: service.catalogPrice,
     path: service.route,
   });
+
+  const breadcrumbLd = buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Shopify Development Services", path: "/collections/services" },
+    { name: service.shortTitle, path: service.route },
+  ]);
 
   const activeFaqs =
     slug === "shopify-websites"
@@ -496,6 +501,10 @@ export default async function ProductServiceDetailPage({
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -745,15 +754,20 @@ export default async function ProductServiceDetailPage({
                   <div key={loopIdx} className="ca-brands__row" aria-hidden={loopIdx === 1}>
                     {MIGRATION_MARQUEE_CARDS.map((card, i) => (
                       <div key={`${loopIdx}-${i}`} className="ca-brands__item">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={card.image}
-                          alt={loopIdx === 1 ? "" : `${card.client} migration launch preview — ${card.tag}`}
+                          alt={loopIdx === 1 ? "" : `${card.client} Shopify migration launch preview — ${card.tag}`}
+                          aria-hidden={loopIdx === 1 ? "true" : undefined}
+                          width={640}
+                          height={480}
                           className="ca-brands__img"
                           loading={loopIdx === 0 && i < 4 ? "eager" : "lazy"}
                         />
                         {card.logo && (
                           <div className="ca-brands__logo">
-                            <img src={card.logo} alt="" aria-hidden="true" />
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img src={card.logo} alt="" aria-hidden="true" width={180} height={60} loading="lazy" />
                           </div>
                         )}
                       </div>

@@ -1,6 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
-import { buildPageMetadata } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildPageMetadata } from "@/lib/seo";
 import { getSeoForRoute } from "@/lib/seo-meta";
 import { BLOG_POSTS, getAllBlogTags } from "@/content/blog";
 import { LivePageIntro } from "@/components/sections/LiveSubpageBlocks";
@@ -17,6 +17,17 @@ export default function ShopifyBlogPage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Shopify Growth Blog", path: "/blogs/shopify" },
+            ])
+          ),
+        }}
+      />
       <LivePageIntro
         eyebrow="Blog"
         title="Scaling & Shopify Blog"

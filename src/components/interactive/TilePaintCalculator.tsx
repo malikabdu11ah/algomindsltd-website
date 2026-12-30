@@ -183,9 +183,9 @@ export function TilePaintCalculator() {
       <div className="bg-[#EDF3FC] px-5 md:px-8 py-4 border-b border-[#D8E2F0] flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="ca-eyebrow text-[#0A3395]">Live Storefront Buy-Box Simulator</p>
-          <h3 className="text-lg md:text-xl font-medium text-[#071B47]">
+          <h2 className="text-lg md:text-xl font-medium text-[#071B47]">
             Tile &amp; Paint Coverage Calculator + B2B Wishlist
-          </h3>
+          </h2>
         </div>
 
         <div className="flex items-center gap-2 bg-white p-1 rounded-full border border-[#D8E2F0]">
@@ -261,7 +261,7 @@ export function TilePaintCalculator() {
                 <p className="font-mono-tech text-xs uppercase text-[#0A3395]">
                   {TILE_SKU.collection} · {TILE_SKU.dimensions} · In stock, ships in 2 business days
                 </p>
-                <h4 className="ca-heading-3 text-[#071B47] mt-1">{TILE_SKU.name}</h4>
+                <h3 className="ca-heading-3 text-[#071B47] mt-1">{TILE_SKU.name}</h3>
                 <p className="font-mono-tech text-base text-[#2C426B] mt-1 tabular-nums">
                   {formatUsd(TILE_SKU.pricePerBox)} / box · {formatUsd(TILE_SKU.pricePerSqFt)} / sq
                   ft
@@ -395,7 +395,7 @@ export function TilePaintCalculator() {
                 <p className="font-mono-tech text-xs uppercase text-[#0A3395]">
                   {PAINT_SKU.finish} · {PAINT_SKU.colorName}
                 </p>
-                <h4 className="ca-heading-3 text-[#071B47] mt-1">{PAINT_SKU.name}</h4>
+                <h3 className="ca-heading-3 text-[#071B47] mt-1">{PAINT_SKU.name}</h3>
                 <p className="text-sm text-[#33486E] mt-1">{PAINT_SKU.coverageNote}</p>
               </div>
 
@@ -534,9 +534,9 @@ export function TilePaintCalculator() {
             <div className="px-6 py-5 border-b border-[#D8E2F0] flex items-center justify-between bg-[#EDF3FC]">
               <div>
                 <p className="ca-eyebrow text-[#0A3395]">B2B Wishlist Project Planner</p>
-                <h4 className="text-xl font-medium text-[#071B47] mt-0.5">
+                <h3 className="text-xl font-medium text-[#071B47] mt-0.5">
                   Save finishes by project &amp; room
-                </h4>
+                </h3>
               </div>
               <button
                 type="button"
@@ -655,12 +655,12 @@ export function TilePaintCalculator() {
               {/* Room Spec Preview & Simulated PDF Quote */}
               <div className="border-t border-[#D8E2F0] pt-4 space-y-3">
                 <div className="flex items-center justify-between">
-                  <h5 className="font-medium text-base">
+                  <h4 className="font-medium text-base">
                     {activeProject.name} — Spec Total:{" "}
                     <span className="font-mono-tech font-bold tabular-nums">
                       {formatUsd(calculateProjectTotal(activeProject))}
                     </span>
-                  </h5>
+                  </h4>
                   <button
                     type="button"
                     onClick={() => setShowQuotePreview((v) => !v)}

@@ -154,7 +154,10 @@ export function AlgoMindsSquadOrb() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/brand/algominds-official-wordmark.png"
-            alt=""
+            alt="AlgoMinds Shopify fractional engineering squad emblem"
+            width={116}
+            height={32}
+            loading="lazy"
             className="w-full h-auto max-w-[116px] object-contain block"
           />
         </div>

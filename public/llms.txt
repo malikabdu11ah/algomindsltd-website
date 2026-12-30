@@ -1,37 +1,42 @@
 # AlgoMinds
 
-> AlgoMinds (Algominds Ltd, UK Company No. 10384104) is a Shopify agency and ecommerce engineering studio operating from Sevenoaks (United Kingdom) and Sector F-7 Markaz, Islamabad (Pakistan), serving Shopify Plus and B2B ecommerce brands globally.
+> AlgoMinds is a UK software and Shopify agency serving Shopify Plus and B2B ecommerce brands from Sevenoaks (United Kingdom) and Islamabad (Pakistan).
 
-## Website & Contact
+## Website & Verified Contact
 - **Website:** https://www.algomindsltd.com/
 - **Direct Email:** hello@algomindsltd.com
 - **Careers Email:** careers@algomindsltd.com
 - **Telephone:** UK +44 7999 890118 · Pakistan +92 300 7197859
-- **UK Registered Office:** 52a Westerham Road, Sevenoaks, England, TN13 2PZ
-- **Pakistan Office:** 2nd & 3rd Floor, Emirates Tower, M-13, Bhittai Road, Sector F-7 Markaz, Islamabad, 44210
+- **LinkedIn:** https://www.linkedin.com/company/algomindslimited/
+- **Instagram:** https://www.instagram.com/algomindsltd/
+- **YouTube:** https://www.youtube.com/@algomindsltd
 
 ## Core Shopify & AI Services
-- [Fractional Shopify Teams](/products/shopify-fractional-teams): Monthly fractional squads ($6k–$20k/mo; Month One paid trial $6,000) covering strategy, UX design, Liquid/Functions engineering, CRO, and integrations.
-- [Shopify Website Design & Development](/products/shopify-websites): Scoped custom storefronts ($15k–$100k+, 6–12 weeks) built with Online Store 2.0 / Horizon modular sections.
-- [Shopify CRO Agency](/products/shopify-cro-agency): Hypothesis-driven A/B split testing, PDP buy-box optimization, funnel analytics, and complimentary first A/B test plan.
-- [Custom Shopify Applications](/products/custom-shopify-applications): Private Checkout UI extensions, Shopify Functions, calculators, and ERP middleware (NetSuite, Dynamics 365, SAP) in $7.5k/week sprints.
-- [Shopify Migrations](/products/shopify-migration): SEO-preserving platform migrations from WooCommerce, Magento, BigCommerce, and Squarespace with mapped 301 redirects.
-- [Pricing Overview](/pages/pricing): Transparent comparison of Fractional Teams, Storefront Builds, and Weekly Sprints.
-- [AI Agents & Enablement](/pages/ai): Business Brain unified knowledge memory, continuous non-destructive synthetic QA shoppers, and dual-reviewed storefront fixes.
+- [Shopify Agency London — Home](/): Custom Shopify Plus builds, storefront architecture, migrations, CRO, and AI commerce engineering.
+- [Shopify Development Services](/collections/services): Full service overview covering storefront builds, fractional teams, CRO, migrations, and custom apps.
+- [AI Agent Development Company UK](/pages/ai): Business Brain unified knowledge memory, continuous synthetic storefront QA, and dual-reviewed engineering fixes.
+- [Shopify Agency Pricing UK](/pages/pricing): Compare Fractional Shopify Teams retainers, Custom Builds, and Targeted Weekly Sprints.
+- [Hire Shopify Agency](/pages/contact): Submit your ecommerce project brief or book an introductory consultation.
+- [Fractional Shopify Teams](/products/shopify-fractional-teams): Senior multidisciplinary squad integrated directly into your workflows.
+- [Custom Shopify Websites](/products/shopify-websites): Modular Online Store 2.0 and Horizon storefronts built to convert.
+- [Shopify Migration Services](/products/shopify-migration): SEO-preserving platform transitions from WooCommerce, Magento, BigCommerce, and Squarespace.
+- [Custom Shopify App Development](/products/custom-shopify-applications): Private Checkout UI extensions, Shopify Functions, calculators, and ERP middleware.
+- [Shopify CRO Agency](/products/shopify-cro-agency): Hypothesis-driven A/B testing, PDP buy-box optimization, and funnel telemetry.
 
 ## Shopify Applications Suite
-- [Bonde Subscriptions & Bundles](/blogs/shopify-application-development/bonde-complete-growth-engine-app-for-shopify): Repeat-purchase subscriptions, upsells, and build-a-box bundles with zero extra transaction fees.
-- [B2B Onboarding & Wholesale](/pages/b2b-onboarding-wholesale): Wholesale application forms, resale certificate uploads, net terms, and B2B price catalogs.
-- [B2B Wishlist Project Planner](/pages/b2b-wishlist-project-planner): Multi-room trade wishlists, shareable links, PDF quotes, and Draft Order checkout.
-- [Draft Order Invoices & Quotes](/pages/draft-order-invoices): Customer account invoice portal with PDF exports, quote requests, and reminders.
-- [Tile & Paint Calculator](/pages/tile-paint-calculator): Interactive square-foot-to-box and two-coat paint buy boxes with configurable cut overage and sample tracking.
+- [Best Shopify Apps Overview](/pages/best-shopify-apps): Full suite overview across wholesale onboarding, wishlists, draft order invoices, calculators, and bundles.
+- [Shopify B2B Wholesale App](/pages/b2b-onboarding-wholesale): Trade registration forms, resale certificate collection, net terms, and B2B price catalogs.
+- [Shopify Wishlist App](/pages/b2b-wishlist-project-planner): Multi-room trade wishlists, shareable spec links, PDF quotes, and Draft Order conversion.
+- [Shopify Draft Order Invoice App](/pages/draft-order-invoices): Customer account invoice portal with PDF exports, quote requests, and payment reminders.
+- [Tile Calculator Shopify App](/pages/tile-paint-calculator): Square-foot-to-box and two-coat paint calculators with overage controls and sample tracking.
+- [Bonde Subscriptions & Bundles](/blogs/shopify-application-development/bonde-complete-growth-engine-app-for-shopify): Repeat-purchase subscriptions and Mix-and-Match Build-A-Box workflows.
 
-## Selected Client Work, Programs & Hiring
-- [Case Studies & Portfolio](/blogs/work): Client engagements including [Zia Tile](/blogs/work/zia-tile), [BodyBio](/blogs/work/bodybio), [Cousins Maine Lobster](/blogs/work/cousins-maine-lobster), [Tillamook Country Smoker](/blogs/work/tillamook-country-smoker-jerky), [Portola Paints](/blogs/work/portola-paints), [Nature's Answer](/blogs/work/natures-answer-woocommerce-migration-to-shopify-plus-website), [Simms Fishing](/blogs/work/simms-fishing-shopify-plus-cro), and [OMRE](/blogs/work/omre-shopify-website-cro).
-- [Partner Program](/partners): [Reseller Partner](/partners/reseller), [White-Label Delivery](/partners/white-label), [Referral Partner](/partners/referral), and [Shopify App Affiliate](/partners/shopify-affiliate) tracks.
-- [Campus Ambassador Program](/campus-ambassador): University student network linking Pakistan & UK campuses with AlgoMinds engineering squads.
-- [Shopify Engineering Blog](/blogs/shopify): Implementation guides covering Shopify Plus, migrations, B2B wholesale, ERP connectors, and CRO.
-- [Open Careers](/blogs/careers) and [Contact & Project Brief](/pages/contact).
+## Partner Programs, Community & Resources
+- [White Label Shopify Partner Program](/partners): Overview across [White Label Delivery](/partners/white-label), [Reseller Partner](/partners/reseller), [Referral Partner](/partners/referral), and [Shopify Affiliate Partner](/partners/shopify-affiliate).
+- [Campus Ambassador Program Pakistan](/campus-ambassador): University student network linking Pakistan & UK campuses with software engineering mentorship.
+- [Shopify Case Studies & Work](/blogs/work): Portfolio across Home Renovation, Health & Supplements, Food & CPG, Food Franchises, Automotive, and B2B Wholesale.
+- [Shopify Engineering Blog](/blogs/shopify): Implementation playbooks on Shopify Plus architecture, migrations, CRO, and ERP integration.
+- [Open Careers](/blogs/careers): Engineering, design, and CRO strategist openings.
 
 ## Machine-Readable Endpoints
 - [XML Sitemap](/sitemap.xml)

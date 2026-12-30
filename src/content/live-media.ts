@@ -392,12 +392,12 @@ export const LIVE_MORE_PROJECTS: LiveMoreProjectItem[] = [
   },
   {
     name: "Plura",
-    route: "/blogs/work",
+    route: "/blogs/work/plura-coffee",
     previewImage: "/images/live/pages/8ead32e52f8748108e81141d22129987.thumbnail.0000000000.jpg",
   },
   {
     name: "Impact Canopy",
-    route: "/blogs/work",
+    route: "/blogs/work/impact-canopy",
     previewImage: "/images/live/pages/impact-canopy-homepage-main-image.jpg",
   },
   {
@@ -407,7 +407,7 @@ export const LIVE_MORE_PROJECTS: LiveMoreProjectItem[] = [
   },
   {
     name: "Bramble Kids",
-    route: "/blogs/work",
+    route: "/blogs/work/bramble-kids",
     previewImage: "/images/live/pages/Screenshot_2025-08-21_at_12.19.43_PM.png",
   },
   {
@@ -427,13 +427,23 @@ export const LIVE_MORE_PROJECTS: LiveMoreProjectItem[] = [
   },
   {
     name: "Johnny Fairways",
-    route: "/blogs/work",
+    route: "/blogs/work/johnny-fairways-shopify-build-case-study",
     previewImage: "/images/live/pages/jf-banner_24ebe782-79ea-4e0d-add4-7bbda50eea6a.jpg",
   },
   {
     name: "STONSHO",
-    route: "/blogs/work/shopify-websites-for-automotive-brands",
+    route: "/blogs/work/stonsho-shopify-plus-website",
     previewImage: "/images/live/pages/StoNSho-Desktop-Homepage.png",
+  },
+  {
+    name: "Method Race Wheels",
+    route: "/blogs/work/method-race-wheels",
+    previewImage: "/images/live/marquee/method-race-wheels-bg.jpg",
+  },
+  {
+    name: "Cousins Fried Seafood",
+    route: "/blogs/work/cousins-fried-seafood",
+    previewImage: "/images/live/pages/cml-work-preview.jpg",
   },
   {
     name: "Simms Fishing Products",

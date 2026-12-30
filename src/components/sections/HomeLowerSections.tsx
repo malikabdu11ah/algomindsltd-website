@@ -263,12 +263,20 @@ export function HomeLowerSections() {
                         src={card.artBg}
                         alt=""
                         aria-hidden="true"
+                        width={640}
+                        height={480}
+                        loading="lazy"
+                        decoding="async"
                         className="absolute inset-0 w-full h-full object-cover"
                       />
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={card.image}
                         alt={card.imageAlt}
+                        width={640}
+                        height={480}
+                        loading="lazy"
+                        decoding="async"
                         className="absolute inset-0 m-auto w-auto h-auto max-w-[86%] max-h-[86%] rounded-lg shadow-[0_20px_48px_#00000073] transition-transform duration-500 group-hover:scale-[1.03]"
                       />
                     </>
@@ -277,6 +285,10 @@ export function HomeLowerSections() {
                     <img
                       src={card.image}
                       alt={card.imageAlt}
+                      width={640}
+                      height={420}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                     />
                   )}

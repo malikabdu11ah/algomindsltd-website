@@ -290,7 +290,9 @@ export function LiveArticleView({
                   >
                     <img
                       src={heroMedia}
-                      alt={`${spec.h1} storefront showcase`}
+                      alt={`${spec.h1} Shopify editorial showcase`}
+                      width={1200}
+                      height={675}
                       className="w-full h-full object-cover block"
                     />
                   </div>
@@ -402,6 +404,31 @@ export function LiveArticleView({
                 </article>
               ))}
             </div>
+            <div className="mt-14 pt-10 border-t border-[#D8E2F0] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="space-y-1">
+                <p className="ca-eyebrow text-[#0A3395] m-0">Related Services</p>
+                <p className="text-sm text-[#33486E] m-0">
+                  Apply this playbook with AlgoMinds engineering and conversion teams.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3 text-sm font-medium text-[#071B47]">
+                <Link href="/collections/services" className="underline underline-offset-4 hover:text-[#0A3395]">
+                  Shopify Development Services
+                </Link>
+                <Link href="/products/shopify-migration" className="underline underline-offset-4 hover:text-[#0A3395]">
+                  Shopify Migrations
+                </Link>
+                <Link href="/products/shopify-cro-agency" className="underline underline-offset-4 hover:text-[#0A3395]">
+                  Shopify CRO Audits
+                </Link>
+                <Link href="/pages/ai" className="underline underline-offset-4 hover:text-[#0A3395]">
+                  AI Agent Development
+                </Link>
+                <Link href="/pages/contact" className="underline underline-offset-4 hover:text-[#0A3395]">
+                  Hire AlgoMinds
+                </Link>
+              </div>
+            </div>
           </div>
         </section>
       )}
@@ -450,6 +477,8 @@ export function LiveCaseView({
                   <img
                     src={heroMedia}
                     alt={`${spec.h1} featured ecommerce storefront`}
+                    width={1200}
+                    height={675}
                     className="w-full h-full object-cover block"
                   />
                 ) : (
@@ -594,13 +623,13 @@ export function LiveVerticalHubView({
             {/* 3-Card Staggered Visual Collage Stage */}
             <div className="lg:col-span-5 relative aspect-[5/4] w-full max-w-[540px] mx-auto">
               <div className="absolute left-0 top-0 w-[62%] aspect-[4/5] rounded-xl overflow-hidden shadow-2xl border border-white/15">
-                <img src={img1} alt={`${title} vertical storefront preview 1`} className="w-full h-full object-cover" />
+                <img src={img1} alt={`${title} vertical storefront preview 1`} width={600} height={750} className="w-full h-full object-cover" />
               </div>
               <div className="absolute right-0 top-[20%] w-[52%] aspect-[4/5] rounded-xl overflow-hidden shadow-2xl border border-white/15 z-10">
-                <img src={img2} alt={`${title} vertical storefront preview 2`} className="w-full h-full object-cover" />
+                <img src={img2} alt={`${title} vertical storefront preview 2`} width={500} height={625} className="w-full h-full object-cover" />
               </div>
               <div className="absolute left-[14%] bottom-0 w-[50%] aspect-[5/4] rounded-xl overflow-hidden shadow-2xl border border-white/15 z-20">
-                <img src={img3} alt={`${title} vertical storefront preview 3`} className="w-full h-full object-cover" />
+                <img src={img3} alt={`${title} vertical storefront preview 3`} width={500} height={400} className="w-full h-full object-cover" />
               </div>
             </div>
           </div>
